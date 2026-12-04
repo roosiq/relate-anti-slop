@@ -1,0 +1,77 @@
+{
+  "version": "claim-coverage-v0.1",
+  "note": "Disclosed probe set for the hand-curated unsupported-figure lexicon. Not a validation set: no human-resolved verdicts.",
+  "n_claims": 6,
+  "claims_flagged": 6,
+  "claim_recall": 1.0,
+  "n_controls": 5,
+  "control_false_positives": 0,
+  "claims": [
+    {
+      "text": "Improves productivity by 300%.",
+      "n": 1,
+      "spans": [
+        "Improves productivity by 300%"
+      ]
+    },
+    {
+      "text": "Cuts costs by 85% for every team.",
+      "n": 1,
+      "spans": [
+        "Cuts costs by 85%"
+      ]
+    },
+    {
+      "text": "Boosts conversion 47% with no downside.",
+      "n": 1,
+      "spans": [
+        "Boosts conversion 47%"
+      ]
+    },
+    {
+      "text": "10x faster than the leading alternative.",
+      "n": 1,
+      "spans": [
+        "10x faster"
+      ]
+    },
+    {
+      "text": "Delivers up to 60% more efficient workflows.",
+      "n": 3,
+      "spans": [
+        "60% more",
+        "Delivers up to 60%",
+        "up to 60%"
+      ]
+    },
+    {
+      "text": "Generates 3x more throughput per engineer.",
+      "n": 1,
+      "spans": [
+        "3x more"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "text": "The 2026-12-03 build produced 503 nodes and 535 relationships.",
+      "n": 0
+    },
+    {
+      "text": "We measured 1,150 desk workers; 40% reported receiving workslop last month, at an estimated $186 per employee per month.",
+      "n": 0
+    },
+    {
+      "text": "Accuracy against human-resolved outcomes is untested.",
+      "n": 0
+    },
+    {
+      "text": "The team shipped the migration on Friday.",
+      "n": 0
+    },
+    {
+      "text": "A hedged estimate: this may improve throughput by roughly 10% in some deployments.",
+      "n": 0
+    }
+  ]
+}

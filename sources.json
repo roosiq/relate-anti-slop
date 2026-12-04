@@ -1,0 +1,2349 @@
+{
+  "parent_verified": [
+    {
+      "id": "S001",
+      "ledger_id": 1,
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "domain": "developers.google.com",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S002",
+      "ledger_id": 2,
+      "url": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/rigorous-testing",
+      "domain": "google.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S003",
+      "ledger_id": 3,
+      "url": "https://www.365iwebdesign.co.uk/news/2026/02/08/top-10-listicle-trap-google-penalties-seo",
+      "domain": "365iwebdesign.co.uk",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S004",
+      "ledger_id": 4,
+      "url": "https://support.google.com/websearch/answer/10622781?hl=en",
+      "domain": "support.google.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S005",
+      "ledger_id": 5,
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-update-march-2024",
+      "domain": "blog.google",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S006",
+      "ledger_id": 6,
+      "url": "https://c2pa.org",
+      "domain": "c2pa.org",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S007",
+      "ledger_id": 7,
+      "url": "https://spec.c2pa.org/specifications/specifications/1.4/specs/C2PA_Specification.html",
+      "domain": "spec.c2pa.org",
+      "source_class": "standard",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S008",
+      "ledger_id": 8,
+      "url": "https://contentauthenticity.org/how-it-works",
+      "domain": "contentauthenticity.org",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S009",
+      "ledger_id": 9,
+      "url": "https://www.linkedin.com/pulse/c2pa-21-strengthening-content-credentials-digital-dominique-guinard-sozie",
+      "domain": "linkedin.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S010",
+      "ledger_id": 10,
+      "url": "https://cloudinary.com/blog/c2pa-standard-implementation",
+      "domain": "cloudinary.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S011",
+      "ledger_id": 11,
+      "url": "https://deepmind.google/models/synthid",
+      "domain": "deepmind.google",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S012",
+      "ledger_id": 12,
+      "url": "https://synthid-detector.com",
+      "domain": "synthid-detector.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S013",
+      "ledger_id": 13,
+      "url": "https://www.technologyreview.com/2024/10/23/1106105/google-deepmind-is-making-its-ai-text-watermark-open-source",
+      "domain": "technologyreview.com",
+      "source_class": "press",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S014",
+      "ledger_id": 14,
+      "url": "https://www.stork.ai/blog/googles-unhackable-ai-was-just-broken",
+      "domain": "stork.ai",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S015",
+      "ledger_id": 15,
+      "url": "https://www.linkedin.com/posts/google_time-has-named-google-synthid-one-of-the-activity-7516505617285627904-8ckB",
+      "domain": "linkedin.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S016",
+      "ledger_id": 16,
+      "url": "https://sota.io/blog/eu-ai-act-article-50-transparency-obligations-ai-generated-content-developer-guide",
+      "domain": "sota.io",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S017",
+      "ledger_id": 17,
+      "url": "https://www.orrick.com/en/Insights/2026/08/EU-AI-Act-Transparency-Obligations-for-AI-Generated-Content-Article-50",
+      "domain": "orrick.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S018",
+      "ledger_id": 18,
+      "url": "https://alev-b.com/en/blog/eu-ai-act-artikel-50-transparenzpflichten-august-2026",
+      "domain": "alev-b.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S019",
+      "ledger_id": 19,
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+      "domain": "ai-act-service-desk.ec.europa.eu",
+      "source_class": "regulator",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S020",
+      "ledger_id": 20,
+      "url": "https://www.firstier.ai/help/compliance/eu-ai-act-article-50",
+      "domain": "firstier.ai",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S021",
+      "ledger_id": 21,
+      "url": "https://theconversation.com/we-pitted-chatgpt-against-tools-for-detecting-ai-written-text-and-the-results-are-troubling-199774",
+      "domain": "theconversation.com",
+      "source_class": "press",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S022",
+      "ledger_id": 22,
+      "url": "https://www.linkedin.com/top-content/artificial-intelligence/ai-in-coding-and-development/open-source-tools-for-autonomous-ai-software-engineering",
+      "domain": "linkedin.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S023",
+      "ledger_id": 23,
+      "url": "https://www.zerogpt.com",
+      "domain": "zerogpt.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S024",
+      "ledger_id": 24,
+      "url": "https://www.bloomberg.com/news/articles/2026-09-29/openai-targets-30-billion-in-new-funding-at-1-4-trillion-value",
+      "domain": "bloomberg.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S025",
+      "ledger_id": 25,
+      "url": "https://x.com/sama/status/1889755723078443244",
+      "domain": "x.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S026",
+      "ledger_id": 26,
+      "url": "https://quantslant.com/ai-detectors-non-native-english-writers",
+      "domain": "quantslant.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S027",
+      "ledger_id": 27,
+      "url": "https://arxiv.org/pdf/2304.02819",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S028",
+      "ledger_id": 28,
+      "url": "https://writemask.com/blog/human-generated-text",
+      "domain": "writemask.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S029",
+      "ledger_id": 29,
+      "url": "https://www.cell.com/patterns/fulltext/S2666-3899(23)00130-7",
+      "domain": "cell.com",
+      "source_class": "paper",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S030",
+      "ledger_id": 30,
+      "url": "https://academichumanizer.ai/blog/non-native-english-writer-ai-detection-case",
+      "domain": "academichumanizer.ai",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S031",
+      "ledger_id": 31,
+      "url": "https://proceedings.mlr.press/v202/mitchell23a/mitchell23a.pdf",
+      "domain": "proceedings.mlr.press",
+      "source_class": "paper",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S032",
+      "ledger_id": 32,
+      "url": "https://arxiv.org/abs/2301.11305",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S033",
+      "ledger_id": 33,
+      "url": "https://github.com/eric-mitchell/detect-gpt",
+      "domain": "github.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S034",
+      "ledger_id": 34,
+      "url": "http://cdnjs.deepai.org/publication/detectgpt-zero-shot-machine-generated-text-detection-using-probability-curvature",
+      "domain": "cdnjs.deepai.org",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S035",
+      "ledger_id": 35,
+      "url": "https://www.alphaxiv.org/abs/2301.11305",
+      "domain": "alphaxiv.org",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S036",
+      "ledger_id": 36,
+      "url": "https://proceedings.mlr.press/v235/hans24a.html",
+      "domain": "proceedings.mlr.press",
+      "source_class": "paper",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S037",
+      "ledger_id": 37,
+      "url": "https://arxiv.org/pdf/2401.12070",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S038",
+      "ledger_id": 38,
+      "url": "https://jabolo.de/en/Optics/Binoculars-Spotting-Scopes",
+      "domain": "jabolo.de",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S039",
+      "ledger_id": 39,
+      "url": "https://contextoverflow.com/p/no6",
+      "domain": "contextoverflow.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S040",
+      "ledger_id": 40,
+      "url": "https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity",
+      "domain": "hbr.org",
+      "source_class": "press",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S041",
+      "ledger_id": 41,
+      "url": "https://www.aitrainingplus.com/post/ai-isn-t-the-problem-misalignment-is",
+      "domain": "aitrainingplus.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S042",
+      "ledger_id": 42,
+      "url": "https://www.cnbc.com/make-it/2025/09/23/ai-generated-workslop-is-destroying-productivity-and-teams-researchers-say.html",
+      "domain": "cnbc.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S043",
+      "ledger_id": 43,
+      "url": "https://www.linkedin.com/posts/codecool_ai-generated-workslop-is-destroying-productivity-activity-7381259706469801985-wogP",
+      "domain": "linkedin.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S044",
+      "ledger_id": 44,
+      "url": "https://kristinluck.com/the-workslop-epidemic-how-ai-is-crushing-productivity-one-polished-report-at-a-time",
+      "domain": "kristinluck.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S045",
+      "ledger_id": 45,
+      "url": "https://digital.gov/guides/plain-language",
+      "domain": "digital.gov",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S046",
+      "ledger_id": 46,
+      "url": "http://plainlanguage.gov",
+      "domain": "plainlanguage.gov",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S047",
+      "ledger_id": 47,
+      "url": "https://www.ssa.gov/agency/plain-language",
+      "domain": "ssa.gov",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S048",
+      "ledger_id": 48,
+      "url": "https://wid.org/wp-content/uploads/2022/03/FederalPLGuidelines.pdf",
+      "domain": "wid.org",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S049",
+      "ledger_id": 49,
+      "url": "https://static1.squarespace.com/static/5a28285251a58438b72de48f/t/5a283eff652dea6f2792fe49/1512587008121/CongruencyofWGTDandFederalPlainLanguageTrainingMandate.pdf",
+      "domain": "static1.squarespace.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S050",
+      "ledger_id": 50,
+      "url": "https://www.iso.org/standard/78907.html",
+      "domain": "iso.org",
+      "source_class": "standard",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S051",
+      "ledger_id": 51,
+      "url": "https://dema-solutions.com/en/iso-24495-1-plain-language-standard",
+      "domain": "dema-solutions.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S052",
+      "ledger_id": 52,
+      "url": "https://www.technickenormy.cz/bs-iso-24495-1-2023-plain-language-governing-principles-and-guidelines",
+      "domain": "technickenormy.cz",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S053",
+      "ledger_id": 53,
+      "url": "https://standards.iteh.ai/catalog/standards/iso/5266c5b6-e44a-4e68-9600-82b2a8932fc2/iso-24495-1-2023",
+      "domain": "standards.iteh.ai",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S054",
+      "ledger_id": 54,
+      "url": "https://www.iplfederation.org/standard-translations",
+      "domain": "iplfederation.org",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S055",
+      "ledger_id": 55,
+      "url": "https://dev.to/coldcasetech/wikipedia-bars-llm-written-articles-since-march-2026-as-ai-cleanup-continues-5eep",
+      "domain": "dev.to",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S056",
+      "ledger_id": 56,
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup/Guide_and_resources",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S057",
+      "ledger_id": 57,
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Artificial_intelligence",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S058",
+      "ledger_id": 58,
+      "url": "https://en.wikipedia.org/wiki/Wikipedia_talk:WikiProject_AI_Cleanup/Archive_10",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S059",
+      "ledger_id": 59,
+      "url": "https://www.linkedin.com/posts/irfanhyder_ai-slop-has-resulted-in-en-shit-ification-activity-7444588779409133569-yro7",
+      "domain": "linkedin.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S060",
+      "ledger_id": 60,
+      "url": "https://chatgpt.com/chat",
+      "domain": "chatgpt.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S061",
+      "ledger_id": 61,
+      "url": "https://news.ycombinator.com/item?id=33861846",
+      "domain": "news.ycombinator.com",
+      "source_class": "community",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S062",
+      "ledger_id": 62,
+      "url": "https://genai.stackexchange.com/questions/2726/what-does-chatgpt-mean-by-temporarily-limited-access-to-your-conversations-to-p",
+      "domain": "genai.stackexchange.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S063",
+      "ledger_id": 63,
+      "url": "https://www.theverge.com/2022/12/5/23493932/chatgpt-ai-generated-answers-temporarily-banned-stack-overflow-llms-dangers",
+      "domain": "theverge.com",
+      "source_class": "press",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S064",
+      "ledger_id": 64,
+      "url": "https://otvet.mail.ru/question/270232312",
+      "domain": "otvet.mail.ru",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S065",
+      "ledger_id": 65,
+      "url": "https://www.youtube.com/watch?v=dtF8tpo3IOM",
+      "domain": "youtube.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S066",
+      "ledger_id": 66,
+      "url": "https://cybernews.com/security/curl-maintainer-stenberg-says-ai-help-fix-dozens-of-bugs",
+      "domain": "cybernews.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S067",
+      "ledger_id": 67,
+      "url": "https://www.teapawt.org/bagder",
+      "domain": "teapawt.org",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S068",
+      "ledger_id": 68,
+      "url": "https://www.youtube.com/watch?v=6n2eDcRjSsk",
+      "domain": "youtube.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S069",
+      "ledger_id": 69,
+      "url": "https://www.miamammausalinux.org/2026/11/saturdays-talks-ma-davvero-serve-riscrivere-curl-o-tutto-in-rust",
+      "domain": "miamammausalinux.org",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S070",
+      "ledger_id": 70,
+      "url": "https://www.effortmark.co.uk/readability-formulas-seven-reasons-to-avoid-them-and-what-to-do-instead",
+      "domain": "effortmark.co.uk",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S071",
+      "ledger_id": 71,
+      "url": "https://en.wikipedia.org/wiki/Wikipedia_talk:Verifiability/Archive_75",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S072",
+      "ledger_id": 72,
+      "url": "https://www.uxmatters.com/authors/archives/2010/03/caroline_jarrett.php",
+      "domain": "uxmatters.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S073",
+      "ledger_id": 73,
+      "url": "https://www.linkedin.com/top-content/career/resume-tips/common-issues-in-technical-resumes",
+      "domain": "linkedin.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S074",
+      "ledger_id": 74,
+      "url": "https://readabilityformulas.com",
+      "domain": "readabilityformulas.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S075",
+      "ledger_id": 75,
+      "url": "https://en.wikipedia.org/wiki/AI_slop",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S076",
+      "ledger_id": 76,
+      "url": "https://youraislopboresme.com",
+      "domain": "youraislopboresme.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S077",
+      "ledger_id": 77,
+      "url": "https://harrypedia.com/what-is-ai-slop",
+      "domain": "harrypedia.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S078",
+      "ledger_id": 78,
+      "url": "https://nymag.com/intelligencer/article/ai-generated-content-internet-online-slop-spam.html",
+      "domain": "nymag.com",
+      "source_class": "press",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S079",
+      "ledger_id": 79,
+      "url": "https://www.meltwater.com/en/blog/ai-slop-consumer-sentiment-social-listening-analysis",
+      "domain": "meltwater.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S080",
+      "ledger_id": 80,
+      "url": "https://glaze.cs.uchicago.edu",
+      "domain": "glaze.cs.uchicago.edu",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S081",
+      "ledger_id": 81,
+      "url": "https://aiinovationhub.com/nightshade-and-glaze-v2-0-ai-training",
+      "domain": "aiinovationhub.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S082",
+      "ledger_id": 82,
+      "url": "https://sherafy.com/glaze-nightshade-ai-art-protection",
+      "domain": "sherafy.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S083",
+      "ledger_id": 83,
+      "url": "https://aibusinessbrains.com/nightshade-ai",
+      "domain": "aibusinessbrains.com",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S084",
+      "ledger_id": 84,
+      "url": "https://www.technologyreview.com/2024/11/13/1106837/ai-data-posioning-nightshade-glaze-art-university-of-chicago-exploitation",
+      "domain": "technologyreview.com",
+      "source_class": "press",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S085",
+      "ledger_id": 85,
+      "url": "https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md",
+      "domain": "github.com",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S086",
+      "ledger_id": 86,
+      "url": "https://news.lavx.hu/article/ghostty-s-ai-policy-a-pragmatic-approach-to-managing-ai-assisted-contributions",
+      "domain": "news.lavx.hu",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S087",
+      "ledger_id": 87,
+      "url": "https://originality.ai/blog/ai-detection-studies-round-up",
+      "domain": "originality.ai",
+      "source_class": "vendor",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S088",
+      "ledger_id": 88,
+      "url": "https://blog.vibecoder.me/what-ghostty-banning-ai-code-teaches-us",
+      "domain": "blog.vibecoder.me",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S089",
+      "ledger_id": 89,
+      "url": "https://openresource.dev/guide/ai/contribution-policy",
+      "domain": "openresource.dev",
+      "source_class": "other",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S090",
+      "ledger_id": 90,
+      "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
+      "domain": "openai.com",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S091",
+      "ledger_id": 91,
+      "url": "https://help.openai.com/en/articles/8313351-how-can-educators-leverage-ai-detection-tools-like-turnitin-and-gptzero",
+      "domain": "help.openai.com",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S092",
+      "ledger_id": 92,
+      "url": "https://arxiv.org/abs/2304.02819",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S093",
+      "ledger_id": 93,
+      "url": "https://developers.google.com/search/blog/2022/08/google-search-update-august-2022",
+      "domain": "developers.google.com",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S094",
+      "ledger_id": 94,
+      "url": "https://meta.stackoverflow.com/questions/421831/temporary-policy-generative-ai-banned",
+      "domain": "meta.stackoverflow.com",
+      "source_class": "community",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S095",
+      "ledger_id": 95,
+      "url": "https://c2pa.org/specifications",
+      "domain": "c2pa.org",
+      "source_class": "official_policy",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S096",
+      "ledger_id": 96,
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S097",
+      "ledger_id": 97,
+      "url": "https://www.wired.com/story/ai-slop-is-ruining-reddit-for-everyone",
+      "domain": "wired.com",
+      "source_class": "press",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": "S098",
+      "ledger_id": 98,
+      "url": "https://www.theverge.com/2024/4/1/24117984/ai-generated-content-ban-clarkesworld-neil-clarke",
+      "domain": "theverge.com",
+      "source_class": "press",
+      "provenance": "parent-verified",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "second_pass_verified": [
+    {
+      "id": "S099",
+      "ledger_id": 99,
+      "url": "https://gptzero.me/news/perplexity-and-burstiness-what-is-it",
+      "domain": "gptzero.me",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S100",
+      "ledger_id": 100,
+      "url": "https://arxiv.org/abs/2401.12070",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S101",
+      "ledger_id": 101,
+      "url": "https://github.com/ahans30/Binoculars",
+      "domain": "github.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S102",
+      "ledger_id": 102,
+      "url": "https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report",
+      "domain": "guides.turnitin.com",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S103",
+      "ledger_id": 103,
+      "url": "https://www.turnitin.com/solutions/topics/ai-writing/",
+      "domain": "turnitin.com",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S104",
+      "ledger_id": 104,
+      "url": "https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/",
+      "domain": "vanderbilt.edu",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S105",
+      "ledger_id": 105,
+      "url": "https://gowinston.ai/",
+      "domain": "gowinston.ai",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S106",
+      "ledger_id": 106,
+      "url": "https://arxiv.org/abs/2402.14873",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S107",
+      "ledger_id": 107,
+      "url": "https://www.pangram.com/blog/all-about-false-positives-in-ai-detectors",
+      "domain": "pangram.com",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S108",
+      "ledger_id": 108,
+      "url": "https://arxiv.org/abs/2310.14724",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S109",
+      "ledger_id": 109,
+      "url": "https://arxiv.org/abs/2303.11156",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S110",
+      "ledger_id": 110,
+      "url": "https://arxiv.org/abs/2303.13408",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S111",
+      "ledger_id": 111,
+      "url": "https://arxiv.org/abs/2405.07940",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S112",
+      "ledger_id": 112,
+      "url": "http://www.cell.com/patterns/fulltext/S2666-3899(23",
+      "domain": "cell.com",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S113",
+      "ledger_id": 113,
+      "url": "https://arxiv.org/abs/2602.13042",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S114",
+      "ledger_id": 114,
+      "url": "https://arxiv.org/abs/2310.05130",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A"
+    },
+    {
+      "id": "S115",
+      "ledger_id": 115,
+      "url": "https://arxiv.org/abs/2301.10226",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S116",
+      "ledger_id": 116,
+      "url": "https://arxiv.org/abs/2306.04634",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S117",
+      "ledger_id": 117,
+      "url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid/",
+      "domain": "deepmind.google",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S118",
+      "ledger_id": 118,
+      "url": "https://spec.c2pa.org/specifications/specifications/2.4/index.html",
+      "domain": "spec.c2pa.org",
+      "source_class": "standard",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S119",
+      "ledger_id": 119,
+      "url": "https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html",
+      "domain": "spec.c2pa.org",
+      "source_class": "standard",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S120",
+      "ledger_id": 120,
+      "url": "https://c2pa.org/c2pa-welcomes-first-advertising-holding-company-to-steering-committee/",
+      "domain": "c2pa.org",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S121",
+      "ledger_id": 121,
+      "url": "https://c2pa.org/c2pa-welcomes-tiktok-to-steering-committee/",
+      "domain": "c2pa.org",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S122",
+      "ledger_id": 122,
+      "url": "https://news.adobe.com/news/2024/10/aca-announcement",
+      "domain": "news.adobe.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S123",
+      "ledger_id": 123,
+      "url": "https://blog.google/products-and-platforms/products/search/about-this-image-google-search/",
+      "domain": "blog.google",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S124",
+      "ledger_id": 124,
+      "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+      "domain": "digital-strategy.ec.europa.eu",
+      "source_class": "regulator",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S125",
+      "ledger_id": 125,
+      "url": "https://artificialintelligenceact.eu/article/50/",
+      "domain": "artificialintelligenceact.eu",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S126",
+      "ledger_id": 126,
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB942",
+      "domain": "leginfo.legislature.ca.gov",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S127",
+      "ledger_id": 127,
+      "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2023/10/30/fact-sheet-president-biden-issues-executive-order-on-safe-secure-and-trustworthy-artificial-intelligence/",
+      "domain": "whitehouse.gov",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S128",
+      "ledger_id": 128,
+      "url": "https://leg.colorado.gov/bills/hb24-1147",
+      "domain": "leg.colorado.gov",
+      "source_class": "regulator",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S129",
+      "ledger_id": 129,
+      "url": "https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/",
+      "domain": "about.fb.com",
+      "source_class": "official_policy",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B,E"
+    },
+    {
+      "id": "S130",
+      "ledger_id": 130,
+      "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+      "domain": "about.fb.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B,E"
+    },
+    {
+      "id": "S131",
+      "ledger_id": 131,
+      "url": "https://blog.youtube/news-and-events/disclosing-ai-generated-content/",
+      "domain": "blog.youtube",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B,E"
+    },
+    {
+      "id": "S132",
+      "ledger_id": 132,
+      "url": "https://newsroom.tiktok.com/more-ways-to-spot-shape-and-understand-ai-generated-material?lang=en-150",
+      "domain": "newsroom.tiktok.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "B"
+    },
+    {
+      "id": "S133",
+      "ledger_id": 133,
+      "url": "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+      "domain": "developers.google.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S134",
+      "ledger_id": 134,
+      "url": "https://developers.google.com/search/updates",
+      "domain": "developers.google.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S135",
+      "ledger_id": 135,
+      "url": "https://developers.google.com/search/blog/2022/08/helpful-content-update",
+      "domain": "developers.google.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S136",
+      "ledger_id": 136,
+      "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+      "domain": "developers.google.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S137",
+      "ledger_id": 137,
+      "url": "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content",
+      "domain": "developers.google.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S138",
+      "ledger_id": 138,
+      "url": "https://www.amsive.com/insights/seo/googles-helpful-content-update-ranking-system-what-happened-and-what-changed-in-2024/",
+      "domain": "amsive.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S139",
+      "ledger_id": 139,
+      "url": "https://developers.google.com/search/blog/2022/12/google-raters-guidelines-e-e-a-t",
+      "domain": "developers.google.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S140",
+      "ledger_id": 140,
+      "url": "https://services.google.com/fh/files/misc/hsw-sqrg.pdf",
+      "domain": "services.google.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S141",
+      "ledger_id": 141,
+      "url": "https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf",
+      "domain": "static.googleusercontent.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S142",
+      "ledger_id": 142,
+      "url": "https://blog.google/products-and-platforms/products/search/google-about-this-image-update-july-2024/",
+      "domain": "blog.google",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S143",
+      "ledger_id": 143,
+      "url": "https://support.google.com/websearch/answer/14177408?hl=en",
+      "domain": "support.google.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S144",
+      "ledger_id": 144,
+      "url": "https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a",
+      "domain": "bing.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S145",
+      "ledger_id": 145,
+      "url": "https://www.searchenginejournal.com/bing-adds-geo-to-official-guidelines-expands-ai-abuse-definitions/568442/",
+      "domain": "searchenginejournal.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S146",
+      "ledger_id": 146,
+      "url": "https://kdp.amazon.com/en_US/help/topic/G200672390",
+      "domain": "kdp.amazon.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S147",
+      "ledger_id": 147,
+      "url": "https://support.google.com/googleplay/android-developer/answer/14094294?hl=en",
+      "domain": "support.google.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S148",
+      "ledger_id": 148,
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "domain": "developer.apple.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S149",
+      "ledger_id": 149,
+      "url": "https://originality.ai/ai-content-in-google-search-results",
+      "domain": "originality.ai",
+      "source_class": "vendor",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S150",
+      "ledger_id": 150,
+      "url": "https://developers.google.com/search/blog/2024/11/site-reputation-abuse",
+      "domain": "developers.google.com",
+      "source_class": "official_policy",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S151",
+      "ledger_id": 151,
+      "url": "https://www.google.com/intl/en_us/search/howsearchworks/our-approach/honest-results/",
+      "domain": "google.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "C"
+    },
+    {
+      "id": "S152",
+      "ledger_id": 152,
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Writing_articles_with_large_language_models",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S153",
+      "ledger_id": 153,
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup/Policies",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S154",
+      "ledger_id": 154,
+      "url": "https://www.theverge.com/report/756810/wikipedia-ai-slop-policies-community-speedy-deletion",
+      "domain": "theverge.com",
+      "source_class": "press",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D,F"
+    },
+    {
+      "id": "S155",
+      "ledger_id": 155,
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S156",
+      "ledger_id": 156,
+      "url": "https://en.wikipedia.org/wiki/Wikipedia%3ASigns_of_AI_writing",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S157",
+      "ledger_id": 157,
+      "url": "https://meta.stackoverflow.com/questions/421831/policy-generative-ai-e-g-chatgpt-is-banned",
+      "domain": "meta.stackoverflow.com",
+      "source_class": "community",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D,E"
+    },
+    {
+      "id": "S158",
+      "ledger_id": 158,
+      "url": "https://openai.com/blog/chatgpt/",
+      "domain": "openai.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D,E"
+    },
+    {
+      "id": "S159",
+      "ledger_id": 159,
+      "url": "https://stackoverflow.com/help/gen-ai-policy",
+      "domain": "stackoverflow.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S160",
+      "ledger_id": 160,
+      "url": "https://stackoverflow.com/help/ai-policy",
+      "domain": "stackoverflow.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D,E"
+    },
+    {
+      "id": "S161",
+      "ledger_id": 161,
+      "url": "https://stackoverflow.com/help/referencing",
+      "domain": "stackoverflow.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S162",
+      "ledger_id": 162,
+      "url": "https://info.arxiv.org/help/moderation/index.html",
+      "domain": "info.arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S163",
+      "ledger_id": 163,
+      "url": "https://info.dev.arxiv.org/help/moderation/index.html",
+      "domain": "info.dev.arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S164",
+      "ledger_id": 164,
+      "url": "https://2023.aclweb.org/blog/ACL-2023-policy/",
+      "domain": "2023.aclweb.org",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S165",
+      "ledger_id": 165,
+      "url": "https://icml.cc/Conferences/2023/llm-policy",
+      "domain": "icml.cc",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S166",
+      "ledger_id": 166,
+      "url": "https://aclrollingreview.org/responsibleNLPresearch/",
+      "domain": "aclrollingreview.org",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S167",
+      "ledger_id": 167,
+      "url": "https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics",
+      "domain": "aclweb.org",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S168",
+      "ledger_id": 168,
+      "url": "https://neurips.cc/Conferences/2025/LLM",
+      "domain": "neurips.cc",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S169",
+      "ledger_id": 169,
+      "url": "https://www.nature.com/articles/d41586-023-00191-1",
+      "domain": "nature.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S170",
+      "ledger_id": 170,
+      "url": "https://icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+      "domain": "icmje.org",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S171",
+      "ledger_id": 171,
+      "url": "https://jmla.pitt.edu/ojs/jmla/AIsubmissionpolicy",
+      "domain": "jmla.pitt.edu",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S172",
+      "ledger_id": 172,
+      "url": "https://doi.org/10.1080/08989621.2023.2168535",
+      "domain": "doi.org",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S173",
+      "ledger_id": 173,
+      "url": "https://clarkesworldmagazine.com/submissions/",
+      "domain": "clarkesworldmagazine.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S174",
+      "ledger_id": 174,
+      "url": "http://neil-clarke.com/a-concerning-trend/",
+      "domain": "neil-clarke.com",
+      "source_class": "other",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S175",
+      "ledger_id": 175,
+      "url": "https://clarkesworldmagazine.com/clarke_08_25/",
+      "domain": "clarkesworldmagazine.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D,F"
+    },
+    {
+      "id": "S176",
+      "ledger_id": 176,
+      "url": "https://clarkesworldmagazine.com/clarke_05_24/",
+      "domain": "clarkesworldmagazine.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S177",
+      "ledger_id": 177,
+      "url": "https://www.theverge.com/2023/2/25/23613752/ai-generated-short-stories-literary-magazines-clarkesworld-science-fiction",
+      "domain": "theverge.com",
+      "source_class": "press",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S178",
+      "ledger_id": 178,
+      "url": "https://www.reddit.com/r/videos/comments/1cg9nud/announcing_a_ban_on_ai_generated_videos_with_a/",
+      "domain": "reddit.com",
+      "source_class": "community",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S179",
+      "ledger_id": 179,
+      "url": "https://news.cornell.edu/stories/2025/10/ai-generated-content-triple-threat-reddit-moderators",
+      "domain": "news.cornell.edu",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D,F"
+    },
+    {
+      "id": "S180",
+      "ledger_id": 180,
+      "url": "https://arstechnica.com/gadgets/2025/02/reddit-mods-are-fighting-to-keep-ai-slop-off-subreddits-they-could-use-help/",
+      "domain": "arstechnica.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S181",
+      "ledger_id": 181,
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/reddits-r-opensource-bans-ai-made-and-ai-focused-projects-also-bans-non-english-speakers-sweeping-new-rules-spark-backlash-over-linux-kernel-contributions-and-solo-developers",
+      "domain": "tomshardware.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S182",
+      "ledger_id": 182,
+      "url": "https://www.reddit.com/r/opensource/",
+      "domain": "reddit.com",
+      "source_class": "community",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S183",
+      "ledger_id": 183,
+      "url": "https://openletter.mousetail.nl/",
+      "domain": "openletter.mousetail.nl",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S184",
+      "ledger_id": 184,
+      "url": "https://meta.stackexchange.com/questions/389811/moderation-strike-stack-overflow-inc-cannot-consistently-ignore-mistreat-an",
+      "domain": "meta.stackexchange.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S185",
+      "ledger_id": 185,
+      "url": "https://www.vice.com/en/article/stack-overflow-moderators-are-striking-to-stop-garbage-ai-content-from-flooding-the-site/",
+      "domain": "vice.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S186",
+      "ledger_id": 186,
+      "url": "https://stackoverflow.com/",
+      "domain": "stackoverflow.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D,E"
+    },
+    {
+      "id": "S187",
+      "ledger_id": 187,
+      "url": "https://stackoverflow.com/help/site-moderators",
+      "domain": "stackoverflow.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S188",
+      "ledger_id": 188,
+      "url": "https://techcrunch.com/2026/01/21/irony-alert-hallucinated-citations-found-in-papers-from-neurips-the-prestigious-ai-conference/",
+      "domain": "techcrunch.com",
+      "source_class": "press",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S189",
+      "ledger_id": 189,
+      "url": "https://gptzero.me/",
+      "domain": "gptzero.me",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "A,D"
+    },
+    {
+      "id": "S190",
+      "ledger_id": 190,
+      "url": "https://neurips.cc/virtual/2025/loc/san-diego/papers.html?filter=titles",
+      "domain": "neurips.cc",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S191",
+      "ledger_id": 191,
+      "url": "https://fortune.com/2026/01/21/neurips-ai-conferences-research-papers-hallucinations/?sge456",
+      "domain": "fortune.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S192",
+      "ledger_id": 192,
+      "url": "https://www.science.org/doi/10.1126/science.adg7879",
+      "domain": "science.org",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "D"
+    },
+    {
+      "id": "S193",
+      "ledger_id": 193,
+      "url": "https://daniel.haxx.se/blog/2025/07/14/death-by-a-thousand-slops/",
+      "domain": "daniel.haxx.se",
+      "source_class": "other",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S194",
+      "ledger_id": 194,
+      "url": "https://daniel.haxx.se/blog/2025/08/18/ai-slop-attacks-on-the-curl-project/",
+      "domain": "daniel.haxx.se",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S195",
+      "ledger_id": 195,
+      "url": "https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/",
+      "domain": "daniel.haxx.se",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S196",
+      "ledger_id": 196,
+      "url": "https://raw.githubusercontent.com/ghostty-org/ghostty/main/AI_POLICY.md",
+      "domain": "raw.githubusercontent.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S197",
+      "ledger_id": 197,
+      "url": "https://raw.githubusercontent.com/ghostty-org/ghostty/main/CONTRIBUTING.md",
+      "domain": "raw.githubusercontent.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S198",
+      "ledger_id": 198,
+      "url": "https://wiki.gentoo.org/wiki/Project:Council/AI_policy",
+      "domain": "wiki.gentoo.org",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S199",
+      "ledger_id": 199,
+      "url": "https://book.servo.org/policy/ai-usage.html",
+      "domain": "book.servo.org",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S200",
+      "ledger_id": 200,
+      "url": "https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies",
+      "domain": "docs.github.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S201",
+      "ledger_id": 201,
+      "url": "https://docs.github.com/en/copilot/responsible-use/chat",
+      "domain": "docs.github.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S202",
+      "ledger_id": 202,
+      "url": "https://github.blog/open-source/maintainers/how-pull-request-limits-are-cutting-down-the-noise/",
+      "domain": "github.blog",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S203",
+      "ledger_id": 203,
+      "url": "https://github.blog/open-source/maintainers/your-contributors-are-ai-first-now-is-your-project/",
+      "domain": "github.blog",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S204",
+      "ledger_id": 204,
+      "url": "https://socket.dev/blog/ai-agent-submits-pr-to-matplotlib-publishes-angry-blog-post-after-rejection",
+      "domain": "socket.dev",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S205",
+      "ledger_id": 205,
+      "url": "https://www.theverge.com/2022/9/21/23364696/getty-images-ai-ban-generated-artwork-illustration-copyright",
+      "domain": "theverge.com",
+      "source_class": "press",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S206",
+      "ledger_id": 206,
+      "url": "https://newsroom.gettyimages.com/en/getty-images/leading-media-organizations-call-for-global-ai-policy-to-protect-editorial-integrity",
+      "domain": "newsroom.gettyimages.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S207",
+      "ledger_id": 207,
+      "url": "https://newsroom.gettyimages.com/en/getty-images/nearly-90-of-consumers-want-transparency-on-ai-images-finds-getty-images-report",
+      "domain": "newsroom.gettyimages.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S208",
+      "ledger_id": 208,
+      "url": "https://submit.shutterstock.com/help/en/articles/10594622-content-policy-updates-ai-generated-content",
+      "domain": "submit.shutterstock.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S209",
+      "ledger_id": 209,
+      "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/ai-content-labeling-faq.html",
+      "domain": "helpx.adobe.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S210",
+      "ledger_id": 210,
+      "url": "https://arxiv.org/abs/2302.04222",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S211",
+      "ledger_id": 211,
+      "url": "https://arxiv.org/abs/2310.13828",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S212",
+      "ledger_id": 212,
+      "url": "https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html",
+      "domain": "spec.c2pa.org",
+      "source_class": "standard",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S213",
+      "ledger_id": 213,
+      "url": "https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html",
+      "domain": "spec.c2pa.org",
+      "source_class": "standard",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S214",
+      "ledger_id": 214,
+      "url": "https://newsroom.tiktok.com/new-labels-for-disclosing-ai-generated-content?lang=en",
+      "domain": "newsroom.tiktok.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S215",
+      "ledger_id": 215,
+      "url": "https://arxiv.org/abs/2210.02437",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S216",
+      "ledger_id": 216,
+      "url": "https://arxiv.org/abs/2308.14970",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S217",
+      "ledger_id": 217,
+      "url": "https://arxiv.org/abs/2505.09633",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S218",
+      "ledger_id": 218,
+      "url": "https://arxiv.org/html/2412.00571",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S219",
+      "ledger_id": 219,
+      "url": "https://arxiv.org/pdf/2311.04378",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S220",
+      "ledger_id": 220,
+      "url": "https://arxiv.org/pdf/2507.10236",
+      "domain": "arxiv.org",
+      "source_class": "paper",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S221",
+      "ledger_id": 221,
+      "url": "https://www.shutterstock.com/cs/press/20435",
+      "domain": "shutterstock.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S222",
+      "ledger_id": 222,
+      "url": "https://support.google.com/youtube/answer/16440338?hl=en",
+      "domain": "support.google.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S223",
+      "ledger_id": 223,
+      "url": "https://newsroom.tiktok.com/partnering-with-our-industry-to-advance-ai-transparency-and-literacy",
+      "domain": "newsroom.tiktok.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "E"
+    },
+    {
+      "id": "S224",
+      "ledger_id": 224,
+      "url": "https://www.toslop.com/",
+      "domain": "toslop.com",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S225",
+      "ledger_id": 225,
+      "url": "https://slopmop.lol/about.html",
+      "domain": "slopmop.lol",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S226",
+      "ledger_id": 226,
+      "url": "https://docs.pangram.com/",
+      "domain": "docs.pangram.com",
+      "source_class": "vendor",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S227",
+      "ledger_id": 227,
+      "url": "https://harbour.cat/library/plain-language",
+      "domain": "harbour.cat",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S228",
+      "ledger_id": 228,
+      "url": "https://www.betterup.com/workslop",
+      "domain": "betterup.com",
+      "source_class": "other",
+      "provenance": "parent-verified (second pass, re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S229",
+      "ledger_id": 229,
+      "url": "https://brenebrown.com/articles/2018/10/15/clear-is-kind-unclear-is-unkind/",
+      "domain": "brenebrown.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S230",
+      "ledger_id": 230,
+      "url": "https://musings.themyntcollective.co/p/clarity-is-kindness",
+      "domain": "musings.themyntcollective.co",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S231",
+      "ledger_id": 231,
+      "url": "https://www.doi.gov/plainlanguage",
+      "domain": "doi.gov",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S232",
+      "ledger_id": 232,
+      "url": "https://www.fda.gov/about-fda/plain-writing-its-law/plain-writing-act-2010",
+      "domain": "fda.gov",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S233",
+      "ledger_id": 233,
+      "url": "https://www.iplfederation.org/iso-standard/",
+      "domain": "iplfederation.org",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S234",
+      "ledger_id": 234,
+      "url": "https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S235",
+      "ledger_id": 235,
+      "url": "https://www.uxmatters.com/mt/archives/2019/07/readability-formulas-7-reasons-to-avoid-them-and-what-to-do-instead.php",
+      "domain": "uxmatters.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S236",
+      "ledger_id": 236,
+      "url": "https://thedecisionlab.com/reference-guide/psychology/cognitive-load-theory",
+      "domain": "thedecisionlab.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S237",
+      "ledger_id": 237,
+      "url": "https://www.sixpagermemo.com/blog/what-is-an-amazon-six-pager",
+      "domain": "sixpagermemo.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S238",
+      "ledger_id": 238,
+      "url": "https://uk.news.yahoo.com/ai-companies-asking-employees-flag-053144040.html",
+      "domain": "uk.news.yahoo.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S239",
+      "ledger_id": 239,
+      "url": "https://www.wired.com/story/ai-generated-medium-posts-content-moderation/",
+      "domain": "wired.com",
+      "source_class": "press",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S240",
+      "ledger_id": 240,
+      "url": "https://corporateslop.com/",
+      "domain": "corporateslop.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S241",
+      "ledger_id": 241,
+      "url": "https://github.com/AgriciDaniel/anti-slop",
+      "domain": "github.com",
+      "source_class": "official_policy",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S242",
+      "ledger_id": 242,
+      "url": "https://en.wikipedia.org/wiki/Pangram_(AI_detector",
+      "domain": "en.wikipedia.org",
+      "source_class": "community",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S243",
+      "ledger_id": 243,
+      "url": "https://www.pangram.com/use-cases/publishing",
+      "domain": "pangram.com",
+      "source_class": "vendor",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    },
+    {
+      "id": "S244",
+      "ledger_id": 244,
+      "url": "https://eqbench.com/about.html",
+      "domain": "eqbench.com",
+      "source_class": "other",
+      "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+      "accessed": "2026-12-03",
+      "stream": "F"
+    }
+  ],
+  "child_leads": []
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "title": "",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 2,
+      "url": "https://www.betterup.com/workslop",
+      "title": "",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 3,
+      "url": "https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity",
+      "title": "",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 4,
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+      "title": "",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 5,
+      "url": "https://www.iso.org/standard/78907.html",
+      "title": "",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 6,
+      "url": "https://gptzero.me/news/perplexity-and-burstiness-what-is-it",
+      "title": "",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 7,
+      "url": "https://arxiv.org/abs/2303.13408",
+      "title": "",
+      "accessed": "2026-12-03"
+    },
+    {
+      "id": 8,
+      "url": "http://plainlanguage.gov",
+      "title": "",
+      "accessed": "2026-12-03"
+    }
+  ]
+}

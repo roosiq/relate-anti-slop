@@ -1,0 +1,499 @@
+{
+  "audit_version": "accuracy-and-value-v0.1",
+  "date": "2026-12-03",
+  "question": "accuracy and value of the ambiguity/diagnose tool, not just code validity",
+  "unit_of_resolution": "per-draft (developer draft)",
+  "adjudicator_type": "agent-adjudicated \u2014 NOT human-reviewed",
+  "verdict": "ABSTAIN on construct validity and on value created; the detector-accuracy findings stand unchanged. ADDED: a measurable, fail-closed guidance intervention outcome on text-level ambiguity.",
+  "accuracy_vs_resolved_outcomes": null,
+  "result": "untested",
+  "untested_reason": "No human-resolved verdicts, no (draft, stated intent, resolved outcome) triples, no held-out source-diverse calibration, no protected final set, no >=2,000 provenance-backed instances. The 26 real examples are complaint excerpts about slop, not the artifacts that caused the harm; their axis labels are research classifications, not resolved outcomes. A numeric placeholder would fabricate evidence.",
+  "measurements": {
+    "trivial_baseline_confounds": {
+      "note": "balanced accuracy separating axis==reader_burden on 26 examples (14 positives / 12 negatives). Chance = 0.500.",
+      "detector_fires": {
+        "BA": 0.512,
+        "sensitivity": 0.357,
+        "specificity": 0.667,
+        "TP": 5,
+        "P": 14,
+        "TN": 8,
+        "N": 12
+      },
+      "first_person_trivial": {
+        "BA": 0.554
+      },
+      "has_action_verb_trivial": {
+        "BA": 0.661
+      },
+      "n_words_over_median_trivial": {
+        "BA": 0.423
+      },
+      "n_sentences_over_1_trivial": {
+        "BA": 0.315
+      },
+      "finding": "Two trivial baselines beat the detector (0.661 and 0.554 vs 0.512). The lane separates the label's definition, not the construct."
+    },
+    "generic_checklist_value": {
+      "baseline": "a tool that always asks 3 fixed questions (who / when / which items) with no spans",
+      "clear_control": {
+        "n": 3,
+        "diagnose_findings": 1,
+        "generic_questions": 9,
+        "interpretation": "diagnose is 9x quieter on clean drafts \u2014 its one measurable advantage is low false alarms, not finding burden"
+      },
+      "reader_burden": {
+        "n": 14,
+        "diagnose_findings": 11,
+        "docs_with_zero_findings": 9,
+        "generic_questions": 42,
+        "interpretation": "the tool is silent on 9 of 14 documents that carry the target"
+      },
+      "slop_not_burden": {
+        "n": 9,
+        "diagnose_findings": 7,
+        "generic_questions": 27,
+        "interpretation": "7 findings on complaint prose are measurement artifacts (noise)"
+      },
+      "finding": "Value is specificity (not bothering a developer when the draft is clean), not sensitivity."
+    },
+    "finding_level_adjudication": {
+      "n_ambiguity_surface_findings": 19,
+      "classes": {
+        "actionable_draft_ambiguity": 9,
+        "false_positive": 1,
+        "complaint_prose_artifact": 9
+      },
+      "precision_on_this_corpus": 0.474,
+      "note": "All 9 actionable findings come from the authored reader_burden_challenge.v1.jsonl fixtures (8) plus one real quoted manifesto line (1). ZERO come from the workplace complaint prose (HBR/ZDNET/HN/Reddit) that motivated the work. Classification is explicit and reproducible: challenge-* docs = draft-like commitments; c_email = already-resolved false positive; everything else = complaint prose. Agent-adjudicated, not human-reviewed.",
+      "rows": [
+        {
+          "doc": "c_email",
+          "kind": "owner",
+          "span": "i",
+          "status": "vague",
+          "rule": "action:owner_weak",
+          "class": "false_positive"
+        },
+        {
+          "doc": "rb_challenge_obvious",
+          "kind": "deadline",
+          "span": "soon",
+          "status": "vague",
+          "rule": "action:date_vague",
+          "class": "actionable_draft_ambiguity"
+        },
+        {
+          "doc": "rb_challenge_obvious",
+          "kind": "owner",
+          "span": "stakeholders",
+          "status": "vague",
+          "rule": "action:owner_weak",
+          "class": "actionable_draft_ambiguity"
+        },
+        {
+          "doc": "rb_challenge_obvious",
+          "kind": "quantity",
+          "span": "several",
+          "status": "hard_gap",
+          "rule": "quantity:unresolved",
+          "class": "actionable_draft_ambiguity"
+        },
+        {
+          "doc": "rb_challenge_passive",
+          "kind": "deadline",
+          "span": "soon",
+          "status": "vague",
+          "rule": "action:date_vague",
+          "class": "actionable_draft_ambiguity"
+        },
+        {
+          "doc": "rb_challenge_passive",
+          "kind": "owner",
+          "span": "<unstated>",
+          "status": "hard_gap",
+          "rule": "action:owner_missing",
+          "class": "actionable_draft_ambiguity"
+        },
+        {
+          "doc": "rb_challenge_passive",
+          "kind": "quantity",
+          "span": "several",
+          "status": "hard_gap",
+          "rule": "quantity:unresolved",
+          "class": "actionable_draft_ambiguity"
+        },
+        {
+          "doc": "rb_challenge_short",
+          "kind": "deadline",
+          "span": "<unstated>",
+          "status": "hard_gap",
+          "rule": "action:date_missing",
+          "class": "actionable_draft_ambiguity"
+        },
+        {
+          "doc": "rb_challenge_short",
+          "kind": "owner",
+          "span": "we",
+          "status": "vague",
+          "rule": "action:owner_weak",
+          "class": "actionable_draft_ambiguity"
+        },
+        {
+          "doc": "rb_lobbed_doc",
+          "kind": "referent",
+          "span": "They",
+          "status": "hard_gap",
+          "rule": "reference:unresolved_opening",
+          "class": "actionable_draft_ambiguity"
+        },
+        {
+          "doc": "rb_redo_zdnet",
+          "kind": "deadline",
+          "span": "<unstated>",
+          "status": "hard_gap",
+          "rule": "action:date_missing",
+          "class": "complaint_prose_artifact"
+        },
+        {
+          "doc": "rb_redo_zdnet",
+          "kind": "owner",
+          "span": "i",
+          "status": "vague",
+          "rule": "action:owner_weak",
+          "class": "complaint_prose_artifact"
+        },
+        {
+          "doc": "s_looks_official",
+          "kind": "referent",
+          "span": "It",
+          "status": "hard_gap",
+          "rule": "reference:unresolved_opening",
+          "class": "complaint_prose_artifact"
+        },
+        {
+          "doc": "s_stopped_reading",
+          "kind": "quantity",
+          "span": "some",
+          "status": "hard_gap",
+          "rule": "quantity:unresolved",
+          "class": "complaint_prose_artifact"
+        },
+        {
+          "doc": "s_stopped_reading",
+          "kind": "referent",
+          "span": "They",
+          "status": "hard_gap",
+          "rule": "reference:unresolved_opening",
+          "class": "complaint_prose_artifact"
+        },
+        {
+          "doc": "s_style_tics",
+          "kind": "deadline",
+          "span": "going forward",
+          "status": "vague",
+          "rule": "action:date_vague",
+          "class": "complaint_prose_artifact"
+        },
+        {
+          "doc": "s_style_tics",
+          "kind": "owner",
+          "span": "we",
+          "status": "vague",
+          "rule": "action:owner_weak",
+          "class": "complaint_prose_artifact"
+        },
+        {
+          "doc": "s_style_tics",
+          "kind": "referent",
+          "span": "It",
+          "status": "hard_gap",
+          "rule": "reference:unresolved_opening",
+          "class": "complaint_prose_artifact"
+        },
+        {
+          "doc": "s_style_tics",
+          "kind": "referent",
+          "span": "It",
+          "status": "hard_gap",
+          "rule": "reference:unresolved_opening",
+          "class": "complaint_prose_artifact"
+        },
+        {
+          "doc": "s_style_tics",
+          "kind": "gloss",
+          "span": "alignment",
+          "status": "hard_gap",
+          "rule": "slop:surface_register_declared_proxy",
+          "class": "slop_axis_excluded_by_design"
+        },
+        {
+          "doc": "s_style_tics",
+          "kind": "gloss",
+          "span": "going forward",
+          "status": "hard_gap",
+          "rule": "slop:surface_register_declared_proxy",
+          "class": "slop_axis_excluded_by_design"
+        }
+      ],
+      "actionable_findings_from_authored_challenge_file": 8,
+      "actionable_findings_from_real_quoted_prose": 1,
+      "actionable_findings_from_workplace_complaint_prose": 0
+    },
+    "standin_mechanical_recall": {
+      "label": "STAND-IN \u2014 authored fixtures, NOT accuracy evidence",
+      "known_slots": 9,
+      "caught": 8,
+      "complaint_categories_with_no_lane": [
+        "redo_work (P7: 0 findings)",
+        "task_mismatch (P8: 0 findings)"
+      ],
+      "probes": [
+        {
+          "id": "P1",
+          "expected": [
+            "deadline",
+            "owner",
+            "quantity"
+          ],
+          "detected": [
+            "deadline",
+            "owner",
+            "quantity"
+          ],
+          "caught": 3,
+          "expected_n": 3
+        },
+        {
+          "id": "P2",
+          "expected": [
+            "deadline",
+            "owner"
+          ],
+          "detected": [
+            "deadline",
+            "owner"
+          ],
+          "caught": 2,
+          "expected_n": 2
+        },
+        {
+          "id": "P3",
+          "expected": [
+            "referent"
+          ],
+          "detected": [
+            "referent"
+          ],
+          "caught": 1,
+          "expected_n": 1
+        },
+        {
+          "id": "P4",
+          "expected": [],
+          "detected": [],
+          "caught": 0,
+          "expected_n": 0
+        },
+        {
+          "id": "P5",
+          "expected": [
+            "deadline",
+            "owner",
+            "referent"
+          ],
+          "detected": [
+            "deadline",
+            "owner"
+          ],
+          "caught": 2,
+          "expected_n": 3
+        },
+        {
+          "id": "P6",
+          "expected": [],
+          "detected": [
+            "deadline",
+            "owner"
+          ],
+          "caught": 0,
+          "expected_n": 0
+        },
+        {
+          "id": "P7",
+          "expected": [],
+          "detected": [],
+          "caught": 0,
+          "expected_n": 0
+        },
+        {
+          "id": "P8",
+          "expected": [],
+          "detected": [],
+          "caught": 0,
+          "expected_n": 0
+        }
+      ],
+      "note": "A fixture authored by and for the same rule engine cannot expose under-scoping; this is a smoke test only. P5 missed the referent slot; P6 misfired on a proportion/distill request. Recall 8/9 is measured on self-authored slots, NOT on human-resolved outcomes.",
+      "wall_of_text_distill_meaning_misfire": "P6 fired 2 spurious owner/deadline findings instead of recognising a distill-meaning / proportion problem"
+    },
+    "guidance_intervention_outcome": {
+      "status": "MEASURED \u2014 text-level proxy only, NOT human-verified improvement",
+      "yardstick": "Given a draft and the parsing output, does the developer produce a draft with fewer unresolved obligations, without the tool inventing a claim?",
+      "how_measured": "re-parse the revised draft with the same deterministic lane and compare open burden-axis slots before/after; require the faithful-revision proof",
+      "worked_example": {
+        "draft": "Several things need to be handled soon.",
+        "developer_answers": {
+          "quantity": "Three migration items",
+          "deadline": "by Friday"
+        },
+        "revision": "Three migration items need to be handled by Friday.",
+        "open_slots_before": 3,
+        "open_slots_after": 1,
+        "net_improvement": 2,
+        "resolved": [
+          [
+            "deadline",
+            "soon"
+          ],
+          [
+            "quantity",
+            "several"
+          ]
+        ],
+        "newly_introduced": [],
+        "improvement_verified": true,
+        "faithful": true,
+        "still_unresolved": [
+          "owner (asked, not invented)"
+        ]
+      },
+      "standin_set": {
+        "n_standin_drafts": 6,
+        "mean_net_improvement": 1.17,
+        "verified_count": 4,
+        "faithful_count": 6,
+        "newly_introduced_total": 2,
+        "fail_closed_cases": [
+          {
+            "id": "F1",
+            "before": 3,
+            "after": 3,
+            "verified": false
+          },
+          {
+            "id": "F2",
+            "before": 2,
+            "after": 2,
+            "verified": false
+          }
+        ],
+        "all_fail_closed_cases_correctly_rejected": true,
+        "rows": [
+          {
+            "id": "D1",
+            "before": 3,
+            "after": 1,
+            "net": 2,
+            "verified": true,
+            "faithful": true,
+            "newly_introduced": 0
+          },
+          {
+            "id": "D2",
+            "before": 2,
+            "after": 2,
+            "net": 0,
+            "verified": false,
+            "faithful": true,
+            "newly_introduced": 1
+          },
+          {
+            "id": "D3",
+            "before": 1,
+            "after": 0,
+            "net": 1,
+            "verified": true,
+            "faithful": true,
+            "newly_introduced": 0
+          },
+          {
+            "id": "D4",
+            "before": 2,
+            "after": 1,
+            "net": 1,
+            "verified": true,
+            "faithful": true,
+            "newly_introduced": 0
+          },
+          {
+            "id": "D5",
+            "before": 2,
+            "after": 1,
+            "net": 1,
+            "verified": false,
+            "faithful": true,
+            "newly_introduced": 1
+          },
+          {
+            "id": "D6",
+            "before": 3,
+            "after": 1,
+            "net": 2,
+            "verified": true,
+            "faithful": true,
+            "newly_introduced": 0
+          }
+        ]
+      },
+      "fail_closed": "a vague supplied answer (e.g. \"soon-ish\") leaves open slots unchanged and reports improvement_verified=False rather than claiming success",
+      "honest_limit": "Measures ambiguity reduction in the text, on authored developer-like drafts. It does NOT measure whether the developer produced a better document in the world, whether the supplied values are true, or whether any reader benefited. Value created remains null / untested.",
+      "known_lane_defect": "WEAK_OWNERS includes 'team', so a concrete supplied owner such as 'the platform team' is re-flagged as weak on re-parse. 2 of 6 STAND-IN cases were therefore correctly REJECTED rather than falsely claimed as improvements. The tool now emits a 'Lane limitation' explanation and keeps improvement_verified strict \u2014 the bar was not lowered to make the numbers look better.",
+      "verified_but_not_claimed": "4 of 6 STAND-IN drafts verified; 6 of 6 revisions faithful; 2 of 6 rejected by the strict gate",
+      "adjudicator_type": "machine-measured (deterministic re-parse), NOT human-reviewed"
+    }
+  },
+  "corpus_inventory": {
+    "available": [
+      {
+        "path": "/home/ryan/relate-reader-burden/fixtures.json",
+        "n": 26,
+        "content": "complaint excerpts + authored challenge sentences",
+        "adjudication": "research axis labels, not resolved outcomes",
+        "boundary": "durable research artifact"
+      },
+      {
+        "path": "/home/ryan/slop-wiki/ledger.json",
+        "n": 245,
+        "content": "method/claim source URLs",
+        "adjudication": "no per-draft outcomes",
+        "boundary": "durable research artifact"
+      },
+      {
+        "path": "/home/ryan/relate-anti-slop/value-created-diagnostic.json",
+        "n": 1,
+        "content": "the abstention record itself",
+        "adjudication": "null / untested",
+        "boundary": "durable research artifact"
+      }
+    ],
+    "search_performed": "find /home/ryan for *challenge*.jsonl, *verdict*.json, *gold*.json \u2014 only unrelated worktree-merge and ontology-swarm gold files exist",
+    "resolved_outcome_corpus_exists": false,
+    "structural_gap": "No locally available corpus resolves value created or reader burden per draft. Further retrieval lanes will not change the abstention state."
+  },
+  "data_required": [
+    ">=2,000 provenance-backed (draft, stated intent, resolved outcome) instances with https resolution URL and date",
+    "held-out source-diverse calibration and a protected final evaluation set",
+    "predeclared abstention states and an absolute quality floor",
+    "independent human adjudication with a written rubric; agent-adjudicated is not human-reviewed",
+    "a value measure independent of the text features that define slop"
+  ],
+  "honest_limits": [
+    "Balanced accuracy 0.512 is measured against research axis labels on complaint excerpts, NOT against resolved outcomes on developer drafts.",
+    "Code validity (8/8 tests, 22/22 assertions, 10/10 repeatability) says nothing about construct validity.",
+    "The tool was evaluated on the wrong input distribution: its intended input is a developer draft; the only real corpus is complaint prose.",
+    "No independent reviewer was dispatched for this audit; the finding-level adjudication is agent-adjudicated.",
+    "The verbatim flag means verbatim-from-source, not real-world provenance: the challenge fixtures are authored."
+  ],
+  "guidance_axis_added": "2026-12-03"
+}

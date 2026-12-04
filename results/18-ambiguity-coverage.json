@@ -1,0 +1,14 @@
+[
+  {
+    "construct": "ambiguity",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "name": "Ambiguity clarification (executed lane)",
+    "part_of": [
+      "C3"
+    ]
+  }
+]

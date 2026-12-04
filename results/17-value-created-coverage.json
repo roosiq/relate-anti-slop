@@ -1,0 +1,11 @@
+[
+  {
+    "abstention_reasons": [
+      "Requires (draft, stated intent, resolved outcome) triples; no such corpus exists. Correlation with slop is untested (null), see value-created-diagnostic.json."
+    ],
+    "construct": "C7",
+    "n_methods": 0,
+    "name": "value_created",
+    "verdict": "ABSTAIN"
+  }
+]

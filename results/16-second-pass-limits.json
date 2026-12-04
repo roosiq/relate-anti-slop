@@ -1,0 +1,147 @@
+[
+  {
+    "evidence_sources": [
+      "S110",
+      "S037",
+      "S036",
+      "S032",
+      "S031"
+    ],
+    "limit": "L11",
+    "method": "M01",
+    "verified_limitation": "Paraphrase attacks collapse detection (DIPPER: DetectGPT 70.3% to 4.6% at 1% FPR)"
+  },
+  {
+    "evidence_sources": [
+      "S110",
+      "S105",
+      "S104",
+      "S092",
+      "S091",
+      "S090",
+      "S087"
+    ],
+    "limit": "L11",
+    "method": "M02",
+    "verified_limitation": "Paraphrase attacks collapse detection (DIPPER: DetectGPT 70.3% to 4.6% at 1% FPR)"
+  },
+  {
+    "evidence_sources": [
+      "S129",
+      "S119",
+      "S008",
+      "S007",
+      "S006"
+    ],
+    "limit": "L12",
+    "method": "M04",
+    "verified_limitation": "C2PA makes no truth judgement and only validates assertions"
+  },
+  {
+    "evidence_sources": [
+      "S019"
+    ],
+    "limit": "L12",
+    "method": "M05",
+    "verified_limitation": "C2PA makes no truth judgement and only validates assertions"
+  },
+  {
+    "evidence_sources": [
+      "S129",
+      "S013",
+      "S011"
+    ],
+    "limit": "L13",
+    "method": "M03",
+    "verified_limitation": "Content Credentials and invisible markers can be stripped on re-upload or editing"
+  },
+  {
+    "evidence_sources": [
+      "S129",
+      "S119",
+      "S008",
+      "S007",
+      "S006"
+    ],
+    "limit": "L13",
+    "method": "M04",
+    "verified_limitation": "Content Credentials and invisible markers can be stripped on re-upload or editing"
+  },
+  {
+    "evidence_sources": [
+      "S150",
+      "S149",
+      "S005",
+      "S001"
+    ],
+    "limit": "L14",
+    "method": "M06",
+    "verified_limitation": "Vendor effectiveness numbers are self-reported; independent measurement rebounded to 17-19%"
+  },
+  {
+    "evidence_sources": [
+      "S228",
+      "S078",
+      "S040"
+    ],
+    "limit": "L15",
+    "method": "M10",
+    "verified_limitation": "Workslop cost figures come from a self-reported vendor survey"
+  },
+  {
+    "evidence_sources": [
+      "S110",
+      "S105",
+      "S104",
+      "S092",
+      "S091",
+      "S090",
+      "S087"
+    ],
+    "limit": "L16",
+    "method": "M02",
+    "verified_limitation": "Commercial vendors market ~99% accuracy while independent evaluations show fragility"
+  },
+  {
+    "evidence_sources": [
+      "S129",
+      "S119",
+      "S008",
+      "S007",
+      "S006"
+    ],
+    "limit": "L17",
+    "method": "M04",
+    "verified_limitation": "C2PA 2.4 soft-binding recovery anticipates metadata separation from the asset"
+  },
+  {
+    "evidence_sources": [
+      "S193",
+      "S085"
+    ],
+    "limit": "L18",
+    "method": "M08",
+    "verified_limitation": "Maintainer burden quantified: about 20% of curl security submissions were AI slop in 2025"
+  },
+  {
+    "evidence_sources": [
+      "S226",
+      "S225",
+      "S224",
+      "S087",
+      "S075"
+    ],
+    "limit": "L19",
+    "method": "M12",
+    "verified_limitation": "Construct separation corroborated by vendors in their own words"
+  },
+  {
+    "evidence_sources": [
+      "S225",
+      "S224"
+    ],
+    "limit": "L19",
+    "method": "M14",
+    "verified_limitation": "Construct separation corroborated by vendors in their own words"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "n": 9,
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source_class": "community"
+  },
+  {
+    "n": 20,
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source_class": "official_policy"
+  },
+  {
+    "n": 68,
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source_class": "other"
+  },
+  {
+    "n": 19,
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source_class": "paper"
+  },
+  {
+    "n": 5,
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source_class": "press"
+  },
+  {
+    "n": 2,
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source_class": "regulator"
+  },
+  {
+    "n": 3,
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source_class": "standard"
+  },
+  {
+    "n": 10,
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source_class": "vendor"
+  },
+  {
+    "n": 8,
+    "provenance": "parent-verified",
+    "source_class": "community"
+  },
+  {
+    "n": 12,
+    "provenance": "parent-verified",
+    "source_class": "official_policy"
+  },
+  {
+    "n": 59,
+    "provenance": "parent-verified",
+    "source_class": "other"
+  },
+  {
+    "n": 7,
+    "provenance": "parent-verified",
+    "source_class": "paper"
+  },
+  {
+    "n": 8,
+    "provenance": "parent-verified",
+    "source_class": "press"
+  },
+  {
+    "n": 1,
+    "provenance": "parent-verified",
+    "source_class": "regulator"
+  },
+  {
+    "n": 2,
+    "provenance": "parent-verified",
+    "source_class": "standard"
+  },
+  {
+    "n": 1,
+    "provenance": "parent-verified",
+    "source_class": "vendor"
+  },
+  {
+    "n": 2,
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source_class": "official_policy"
+  },
+  {
+    "n": 3,
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source_class": "other"
+  },
+  {
+    "n": 2,
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source_class": "paper"
+  },
+  {
+    "n": 1,
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source_class": "standard"
+  },
+  {
+    "n": 2,
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source_class": "vendor"
+  }
+]

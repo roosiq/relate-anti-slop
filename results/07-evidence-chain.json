@@ -1,0 +1,458 @@
+[
+  {
+    "method": "M01",
+    "name": "Statistical / zero-shot text detection",
+    "provenance": "parent-verified",
+    "source": "S031",
+    "source_class": "paper",
+    "url": "https://proceedings.mlr.press/v202/mitchell23a/mitchell23a.pdf"
+  },
+  {
+    "method": "M01",
+    "name": "Statistical / zero-shot text detection",
+    "provenance": "parent-verified",
+    "source": "S032",
+    "source_class": "paper",
+    "url": "https://arxiv.org/abs/2301.11305"
+  },
+  {
+    "method": "M01",
+    "name": "Statistical / zero-shot text detection",
+    "provenance": "parent-verified",
+    "source": "S036",
+    "source_class": "paper",
+    "url": "https://proceedings.mlr.press/v235/hans24a.html"
+  },
+  {
+    "method": "M01",
+    "name": "Statistical / zero-shot text detection",
+    "provenance": "parent-verified",
+    "source": "S037",
+    "source_class": "paper",
+    "url": "https://arxiv.org/pdf/2401.12070"
+  },
+  {
+    "method": "M01",
+    "name": "Statistical / zero-shot text detection",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S110",
+    "source_class": "paper",
+    "url": "https://arxiv.org/abs/2303.13408"
+  },
+  {
+    "method": "M02",
+    "name": "Commercial AI detectors",
+    "provenance": "parent-verified",
+    "source": "S087",
+    "source_class": "vendor",
+    "url": "https://originality.ai/blog/ai-detection-studies-round-up"
+  },
+  {
+    "method": "M02",
+    "name": "Commercial AI detectors",
+    "provenance": "parent-verified",
+    "source": "S090",
+    "source_class": "official_policy",
+    "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text"
+  },
+  {
+    "method": "M02",
+    "name": "Commercial AI detectors",
+    "provenance": "parent-verified",
+    "source": "S091",
+    "source_class": "official_policy",
+    "url": "https://help.openai.com/en/articles/8313351-how-can-educators-leverage-ai-detection-tools-like-turnitin-and-gptzero"
+  },
+  {
+    "method": "M02",
+    "name": "Commercial AI detectors",
+    "provenance": "parent-verified",
+    "source": "S092",
+    "source_class": "paper",
+    "url": "https://arxiv.org/abs/2304.02819"
+  },
+  {
+    "method": "M02",
+    "name": "Commercial AI detectors",
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source": "S104",
+    "source_class": "vendor",
+    "url": "https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/"
+  },
+  {
+    "method": "M02",
+    "name": "Commercial AI detectors",
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source": "S105",
+    "source_class": "vendor",
+    "url": "https://gowinston.ai/"
+  },
+  {
+    "method": "M02",
+    "name": "Commercial AI detectors",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S110",
+    "source_class": "paper",
+    "url": "https://arxiv.org/abs/2303.13408"
+  },
+  {
+    "method": "M03",
+    "name": "Generation-time watermarking (SynthID)",
+    "provenance": "parent-verified",
+    "source": "S011",
+    "source_class": "official_policy",
+    "url": "https://deepmind.google/models/synthid"
+  },
+  {
+    "method": "M03",
+    "name": "Generation-time watermarking (SynthID)",
+    "provenance": "parent-verified",
+    "source": "S013",
+    "source_class": "press",
+    "url": "https://www.technologyreview.com/2024/10/23/1106105/google-deepmind-is-making-its-ai-text-watermark-open-source"
+  },
+  {
+    "method": "M03",
+    "name": "Generation-time watermarking (SynthID)",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S129",
+    "source_class": "official_policy",
+    "url": "https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/"
+  },
+  {
+    "method": "M04",
+    "name": "Content Credentials / C2PA provenance",
+    "provenance": "parent-verified",
+    "source": "S006",
+    "source_class": "official_policy",
+    "url": "https://c2pa.org"
+  },
+  {
+    "method": "M04",
+    "name": "Content Credentials / C2PA provenance",
+    "provenance": "parent-verified",
+    "source": "S007",
+    "source_class": "standard",
+    "url": "https://spec.c2pa.org/specifications/specifications/1.4/specs/C2PA_Specification.html"
+  },
+  {
+    "method": "M04",
+    "name": "Content Credentials / C2PA provenance",
+    "provenance": "parent-verified",
+    "source": "S008",
+    "source_class": "official_policy",
+    "url": "https://contentauthenticity.org/how-it-works"
+  },
+  {
+    "method": "M04",
+    "name": "Content Credentials / C2PA provenance",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S119",
+    "source_class": "standard",
+    "url": "https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html"
+  },
+  {
+    "method": "M04",
+    "name": "Content Credentials / C2PA provenance",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S129",
+    "source_class": "official_policy",
+    "url": "https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/"
+  },
+  {
+    "method": "M05",
+    "name": "Mandatory disclosure (EU AI Act Art. 50)",
+    "provenance": "parent-verified",
+    "source": "S019",
+    "source_class": "regulator",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+  },
+  {
+    "method": "M06",
+    "name": "Search spam policy and ranking demotion",
+    "provenance": "parent-verified",
+    "source": "S001",
+    "source_class": "official_policy",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+  },
+  {
+    "method": "M06",
+    "name": "Search spam policy and ranking demotion",
+    "provenance": "parent-verified",
+    "source": "S005",
+    "source_class": "official_policy",
+    "url": "https://blog.google/products-and-platforms/products/search/google-search-update-march-2024"
+  },
+  {
+    "method": "M06",
+    "name": "Search spam policy and ranking demotion",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S149",
+    "source_class": "vendor",
+    "url": "https://originality.ai/ai-content-in-google-search-results"
+  },
+  {
+    "method": "M06",
+    "name": "Search spam policy and ranking demotion",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S150",
+    "source_class": "official_policy",
+    "url": "https://developers.google.com/search/blog/2024/11/site-reputation-abuse"
+  },
+  {
+    "method": "M07",
+    "name": "Community and editorial gates",
+    "provenance": "parent-verified",
+    "source": "S056",
+    "source_class": "community",
+    "url": "https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup/Guide_and_resources"
+  },
+  {
+    "method": "M07",
+    "name": "Community and editorial gates",
+    "provenance": "parent-verified",
+    "source": "S061",
+    "source_class": "community",
+    "url": "https://news.ycombinator.com/item?id=33861846"
+  },
+  {
+    "method": "M07",
+    "name": "Community and editorial gates",
+    "provenance": "parent-verified",
+    "source": "S063",
+    "source_class": "press",
+    "url": "https://www.theverge.com/2022/12/5/23493932/chatgpt-ai-generated-answers-temporarily-banned-stack-overflow-llms-dangers"
+  },
+  {
+    "method": "M07",
+    "name": "Community and editorial gates",
+    "provenance": "parent-verified",
+    "source": "S096",
+    "source_class": "community",
+    "url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing"
+  },
+  {
+    "method": "M07",
+    "name": "Community and editorial gates",
+    "provenance": "parent-verified",
+    "source": "S097",
+    "source_class": "press",
+    "url": "https://www.wired.com/story/ai-slop-is-ruining-reddit-for-everyone"
+  },
+  {
+    "method": "M08",
+    "name": "Open-source contribution policy",
+    "provenance": "parent-verified",
+    "source": "S085",
+    "source_class": "official_policy",
+    "url": "https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md"
+  },
+  {
+    "method": "M08",
+    "name": "Open-source contribution policy",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S193",
+    "source_class": "other",
+    "url": "https://daniel.haxx.se/blog/2025/07/14/death-by-a-thousand-slops/"
+  },
+  {
+    "method": "M09",
+    "name": "Plain language and writing craft",
+    "provenance": "parent-verified",
+    "source": "S045",
+    "source_class": "official_policy",
+    "url": "https://digital.gov/guides/plain-language"
+  },
+  {
+    "method": "M09",
+    "name": "Plain language and writing craft",
+    "provenance": "parent-verified",
+    "source": "S050",
+    "source_class": "standard",
+    "url": "https://www.iso.org/standard/78907.html"
+  },
+  {
+    "method": "M09",
+    "name": "Plain language and writing craft",
+    "provenance": "parent-verified",
+    "source": "S072",
+    "source_class": "other",
+    "url": "https://www.uxmatters.com/authors/archives/2010/03/caroline_jarrett.php"
+  },
+  {
+    "method": "M10",
+    "name": "Workslop process norms",
+    "provenance": "parent-verified",
+    "source": "S040",
+    "source_class": "press",
+    "url": "https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity"
+  },
+  {
+    "method": "M10",
+    "name": "Workslop process norms",
+    "provenance": "parent-verified",
+    "source": "S078",
+    "source_class": "press",
+    "url": "https://nymag.com/intelligencer/article/ai-generated-content-internet-online-slop-spam.html"
+  },
+  {
+    "method": "M10",
+    "name": "Workslop process norms",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S228",
+    "source_class": "other",
+    "url": "https://www.betterup.com/workslop"
+  },
+  {
+    "method": "M11",
+    "name": "Media input protection (Glaze / Nightshade)",
+    "provenance": "parent-verified",
+    "source": "S080",
+    "source_class": "other",
+    "url": "https://glaze.cs.uchicago.edu"
+  },
+  {
+    "method": "M11",
+    "name": "Media input protection (Glaze / Nightshade)",
+    "provenance": "parent-verified",
+    "source": "S084",
+    "source_class": "press",
+    "url": "https://www.technologyreview.com/2024/11/13/1106837/ai-data-posioning-nightshade-glaze-art-university-of-chicago-exploitation"
+  },
+  {
+    "method": "M12",
+    "name": "Slop-likeness scoring",
+    "provenance": "parent-verified",
+    "source": "S075",
+    "source_class": "community",
+    "url": "https://en.wikipedia.org/wiki/AI_slop"
+  },
+  {
+    "method": "M12",
+    "name": "Slop-likeness scoring",
+    "provenance": "parent-verified",
+    "source": "S087",
+    "source_class": "vendor",
+    "url": "https://originality.ai/blog/ai-detection-studies-round-up"
+  },
+  {
+    "method": "M12",
+    "name": "Slop-likeness scoring",
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source": "S224",
+    "source_class": "vendor",
+    "url": "https://www.toslop.com/"
+  },
+  {
+    "method": "M12",
+    "name": "Slop-likeness scoring",
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source": "S225",
+    "source_class": "vendor",
+    "url": "https://slopmop.lol/about.html"
+  },
+  {
+    "method": "M12",
+    "name": "Slop-likeness scoring",
+    "provenance": "parent-verified (second pass, re-fetched)",
+    "source": "S226",
+    "source_class": "vendor",
+    "url": "https://docs.pangram.com/"
+  },
+  {
+    "method": "M14",
+    "name": "Surface register proxy (executed lane)",
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source": "S224",
+    "source_class": "vendor",
+    "url": "https://www.toslop.com/"
+  },
+  {
+    "method": "M14",
+    "name": "Surface register proxy (executed lane)",
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source": "S225",
+    "source_class": "vendor",
+    "url": "https://slopmop.lol/about.html"
+  },
+  {
+    "method": "M15",
+    "name": "Human review and abstention",
+    "provenance": "parent-verified",
+    "source": "S091",
+    "source_class": "official_policy",
+    "url": "https://help.openai.com/en/articles/8313351-how-can-educators-leverage-ai-detection-tools-like-turnitin-and-gptzero"
+  },
+  {
+    "method": "M15",
+    "name": "Human review and abstention",
+    "provenance": "parent-verified",
+    "source": "S092",
+    "source_class": "paper",
+    "url": "https://arxiv.org/abs/2304.02819"
+  },
+  {
+    "method": "M16",
+    "name": "Ambiguity clarification (executed lane)",
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source": "S224",
+    "source_class": "vendor",
+    "url": "https://www.toslop.com/"
+  },
+  {
+    "method": "M16",
+    "name": "Ambiguity clarification (executed lane)",
+    "provenance": "child-verified (stream-fetched; not parent re-fetched)",
+    "source": "S225",
+    "source_class": "vendor",
+    "url": "https://slopmop.lol/about.html"
+  },
+  {
+    "method": "M17",
+    "name": "Published-copy claim audit (executed lane)",
+    "provenance": "parent-verified",
+    "source": "S001",
+    "source_class": "official_policy",
+    "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+  },
+  {
+    "method": "M17",
+    "name": "Published-copy claim audit (executed lane)",
+    "provenance": "parent-verified",
+    "source": "S019",
+    "source_class": "regulator",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+  },
+  {
+    "method": "M17",
+    "name": "Published-copy claim audit (executed lane)",
+    "provenance": "parent-verified",
+    "source": "S046",
+    "source_class": "official_policy",
+    "url": "http://plainlanguage.gov"
+  },
+  {
+    "method": "M17",
+    "name": "Published-copy claim audit (executed lane)",
+    "provenance": "parent-verified",
+    "source": "S050",
+    "source_class": "standard",
+    "url": "https://www.iso.org/standard/78907.html"
+  },
+  {
+    "method": "M18",
+    "name": "Plain-language style check (executed lane)",
+    "provenance": "parent-verified",
+    "source": "S046",
+    "source_class": "official_policy",
+    "url": "http://plainlanguage.gov"
+  },
+  {
+    "method": "M18",
+    "name": "Plain-language style check (executed lane)",
+    "provenance": "parent-verified",
+    "source": "S050",
+    "source_class": "standard",
+    "url": "https://www.iso.org/standard/78907.html"
+  }
+]

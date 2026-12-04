@@ -1,0 +1,26 @@
+[
+  {
+    "abstains": true,
+    "id": "AF06",
+    "label": "AuditFinding",
+    "metric": "accuracy_vs_resolved_outcomes",
+    "status": "ABSTAIN",
+    "value": null
+  },
+  {
+    "abstains": true,
+    "id": "AF09",
+    "label": "AuditFinding",
+    "metric": "value_created_correlation",
+    "status": "ABSTAIN",
+    "value": null
+  },
+  {
+    "abstains": true,
+    "id": "M22",
+    "label": "Method",
+    "metric": null,
+    "status": "ABSTAIN",
+    "value": null
+  }
+]

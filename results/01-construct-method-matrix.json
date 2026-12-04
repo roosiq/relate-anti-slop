@@ -1,0 +1,114 @@
+[
+  {
+    "claim_strength": "direct",
+    "construct": "ambiguity",
+    "executable": true,
+    "method": "M16",
+    "method_name": "Ambiguity clarification (executed lane)"
+  },
+  {
+    "claim_strength": "proxy",
+    "construct": "authorship_probability",
+    "executable": false,
+    "method": "M01",
+    "method_name": "Statistical / zero-shot text detection"
+  },
+  {
+    "claim_strength": "claimed",
+    "construct": "authorship_probability",
+    "executable": false,
+    "method": "M02",
+    "method_name": "Commercial AI detectors"
+  },
+  {
+    "claim_strength": "direct",
+    "construct": "distribution_integrity",
+    "executable": false,
+    "method": "M06",
+    "method_name": "Search spam policy and ranking demotion"
+  },
+  {
+    "claim_strength": "declared",
+    "construct": "distribution_integrity",
+    "executable": false,
+    "method": "M08",
+    "method_name": "Open-source contribution policy"
+  },
+  {
+    "claim_strength": "direct",
+    "construct": "provenance_origin",
+    "executable": false,
+    "method": "M03",
+    "method_name": "Generation-time watermarking (SynthID)"
+  },
+  {
+    "claim_strength": "direct",
+    "construct": "provenance_origin",
+    "executable": false,
+    "method": "M04",
+    "method_name": "Content Credentials / C2PA provenance"
+  },
+  {
+    "claim_strength": "declared",
+    "construct": "provenance_origin",
+    "executable": false,
+    "method": "M05",
+    "method_name": "Mandatory disclosure (EU AI Act Art. 50)"
+  },
+  {
+    "claim_strength": "direct",
+    "construct": "published_copy_claims",
+    "executable": true,
+    "method": "M17",
+    "method_name": "Published-copy claim audit (executed lane)"
+  },
+  {
+    "claim_strength": "direct",
+    "construct": "reader_burden",
+    "executable": true,
+    "method": "M09",
+    "method_name": "Plain language and writing craft"
+  },
+  {
+    "claim_strength": "declared",
+    "construct": "reader_burden",
+    "executable": false,
+    "method": "M10",
+    "method_name": "Workslop process norms"
+  },
+  {
+    "claim_strength": "proxy",
+    "construct": "reader_burden",
+    "executable": true,
+    "method": "M13",
+    "method_name": "Burden slot extraction (executed lane)"
+  },
+  {
+    "claim_strength": "human_judgement",
+    "construct": "slop_likeness",
+    "executable": false,
+    "method": "M07",
+    "method_name": "Community and editorial gates"
+  },
+  {
+    "claim_strength": "proxy",
+    "construct": "slop_likeness",
+    "executable": true,
+    "method": "M12",
+    "method_name": "Slop-likeness scoring"
+  },
+  {
+    "claim_strength": "declared_proxy",
+    "construct": "slop_likeness",
+    "executable": true,
+    "method": "M14",
+    "method_name": "Surface register proxy (executed lane)"
+  },
+  {
+    "claim_strength": "direct",
+    "construct": "writing_plainness",
+    "executable": true,
+    "method": "M18",
+    "method_name": "Plain-language style check (executed lane)"
+  }
+]

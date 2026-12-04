@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>anti-slop — documentation</title>
+<meta name="description" content="anti-slop checks the file you are writing before it ships.">
+<link rel="stylesheet" href="/styles.css">
+<link rel="canonical" href="__SITE_ORIGIN__/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="anti-slop — documentation">
+<meta property="og:description" content="anti-slop checks the draft you are writing and flags slop.">
+<meta property="og:url" content="__SITE_ORIGIN__/">
+<meta property="og:image" content="__SITE_ORIGIN__/assets/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+</head>
+<body>
+<div class="docs-shell">
+  <aside class="docs-sidebar" aria-label="Documentation navigation">
+    <div class="sidebar-brand">
+      <a class="brand-text" href="/">anti-slop</a>
+    </div>
+    <p class="toc-label">On this page</p>
+    <nav aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#install">Install on your machine</a>
+      <a href="#example">Worked example</a>
+      <a href="#reference">Reference</a>
+      <a href="#run">Run it on your page</a>
+      <a href="#limits">Limits and abstentions</a>
+      <a href="#status">Status</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </aside>
+
+  <main class="docs-main">
+    <header class="docs-head">
+      <p class="eyebrow">Documentation</p>
+      <h1>anti-slop</h1>
+      <p class="lede">anti-slop checks the file you are writing before it ships. It flags the slop: unsourced numbers, buzzwords like "leverage" and "seamless", empty slogans. It asks one question per flagged line. A second pass swaps hard-to-read words for plainer ones.</p>
+      <p class="plain-words"><strong>In plain words:</strong> It marks filler lines and asks one question each. It does not guess who wrote the text, decide what is true, or say what the text achieved.</p>
+      <dl class="meta-grid">
+        <div><dt>Runtime</dt><dd>Python 3, local</dd></div>
+        <div><dt>Store</dt><dd>Single saved file</dd></div>
+        <div><dt>Availability</dt><dd>Local prototype</dd></div>
+        <div><dt>Validation</dt><dd>Unmeasured</dd></div>
+      </dl>
+    </header>
+
+    <section id="overview" class="docs-section">
+      <h2>Overview</h2>
+      <p>Run the check on the file you're editing. anti-slop returns the exact slop lines with one question each. You keep final cut.</p>
+      <h3>What it reads</h3>
+      <p>Landing pages, product pages, docs, release notes. Command-line text or a file.</p>
+      <h3>What it returns</h3>
+      <p>The exact line, its category, one question. Answers in a saved file.</p>
+      <h3>Where the rules live</h3>
+      <p>Hand-curated word lists; questions from a saved graph. Reads are read-only.</p>
+    </section>
+
+    <section id="install" class="docs-section">
+      <h2>Install on your machine</h2>
+      <p>Prerequisites: Python 3 and <code>relate</code> on PATH. Everything needed to rebuild the store is in the checkout.</p>
+      <h3>Check the prerequisites</h3>
+      <pre class="code"><code>cd /path/to/relate-anti-slop
+relate --version
+python3 build.py</code></pre>
+      <p>Drop <code>UNSLOP.md</code> into an agent's command or skill folder. No plugin ships. The build writes a directory store and one portable file.</p>
+    </section>
+
+    <section id="example" class="docs-section worked-example">
+      <h2>Worked example</h2>
+      <p>A captured run. The first line is slop; anti-slop names one span.</p>
+      <div class="example-grid">
+        <div class="example-panel">
+          <p class="card-label">Before</p>
+          <pre class="code"><code>Our platform boosts productivity by 300%.</code></pre>
+          <p class="muted">One question:</p>
+          <pre class="code"><code>1. [unsupported] `boosts productivity by 300%`
+   What measurement contract backs this figure?</code></pre>
+        </div>
+        <div class="example-panel">
+          <p class="card-label">After</p>
+          <pre class="code"><code>In a four-week trial with 30 teams, median task
+time fell 12%. The trial had no control group.</code></pre>
+          <p class="muted">The number now has a population and a time window. Run it again: quiet.</p>
+          <pre class="code"><code>Nothing flagged. No unsupported claim shapes found.</code></pre>
+        </div>
+      </div>
+      <p class="muted">Captured run: <code>research/site-worked-example.txt</code>. The check asks; you answer.</p>
+    </section>
+
+    <section id="reference" class="docs-section">
+      <h2>Reference</h2>
+      <h3>The slop it catches</h3>
+      <table class="ref-table">
+        <thead><tr><th>Shape</th><th>Example</th><th>Question</th></tr></thead>
+        <tbody>
+          <tr><td>Unsourced number</td><td><code>improves productivity by 300%</code></td><td>What's behind it?</td></tr>
+          <tr><td>Unsupported claim</td><td><code>detects AI</code>, <code>guaranteed</code></td><td>What supports it?</td></tr>
+          <tr><td>Vague promise</td><td><code>everything you need</code></td><td>Which thing?</td></tr>
+          <tr><td>Fake certainty</td><td><code>always</code>, <code>100%</code></td><td>What's behind it?</td></tr>
+          <tr><td>Empty slogan</td><td><code>Ready to reimagine work?</code></td><td>What action?</td></tr>
+        </tbody>
+      </table>
+      <h3>Command modes</h3>
+      <table class="ref-table">
+        <thead><tr><th>Mode</th><th>Reads</th><th>Returns</th></tr></thead>
+        <tbody>
+          <tr><td><code>--mode published</code></td><td>Slop</td><td>Ranked lines, one question</td></tr>
+          <tr><td><code>--mode style</code></td><td>Hard wording</td><td>Plainer version</td></tr>
+          <tr><td><code>--mode ambiguity</code></td><td>Missing owner/date</td><td>Questions, revision</td></tr>
+        </tbody>
+      </table>
+      <h3>Files</h3>
+      <table class="ref-table">
+        <thead><tr><th>Path</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td><code>diagnose.py</code></td><td>CLI</td></tr>
+          <tr><td><code>anti-slop.rl</code></td><td>Portable store</td></tr>
+          <tr><td><code>methods.json</code></td><td>Guidance</td></tr>
+          <tr><td><code>queries/</code></td><td>Named queries</td></tr>
+          <tr><td><code>research/</code></td><td>Research</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="run" class="docs-section">
+      <h2>Run it on your page</h2>
+      <p>Run these from an agent command. Each reads the saved store and prints to stdout.</p>
+      <pre class="code"><code>python3 diagnose.py --mode published --file ./copy.html
+python3 diagnose.py --mode style --file ./copy.html
+python3 diagnose.py --mode ambiguity --file ./draft.txt
+relate info -d ./anti-slop.rl --json</code></pre>
+      <h3>Fail-closed behaviour</h3>
+      <p>A missing store ends the run with an error. Reads are read-only.</p>
+    </section>
+
+    <section id="limits" class="docs-section">
+      <h2>Limits and abstentions</h2>
+      <p>You keep final cut. The check reads words only.</p>
+      <table class="ref-table">
+        <thead><tr><th>You decide</th><th>Check</th></tr></thead>
+        <tbody>
+          <tr><td>Truth</td><td>Words only.</td></tr>
+          <tr><td>Authorship</td><td>Left open.</td></tr>
+          <tr><td>Results</td><td>Left to you.</td></tr>
+          <tr><td>Accuracy</td><td>Unmeasured.</td></tr>
+          <tr><td>All slop</td><td>Fixed list; misses things.</td></tr>
+        </tbody>
+      </table>
+      <p>Full status on the <a href="/status">draft-only page</a>.</p>
+    </section>
+
+    <section id="status" class="docs-section">
+      <h2>Status</h2>
+      <table class="status-table">
+        <thead><tr><th>State</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><span class="badge badge-done">Done</span></td><td>Run it on the file, get the filler lines, edit them. Works offline.</td></tr>
+          <tr><td><span class="badge badge-stand">Stand-in</span></td><td>Hand-written lists; example pages from this project.</td></tr>
+          <tr><td><span class="badge badge-open">Open</span></td><td>Web address, public repo, hackathon entry, editor wiring. Not implemented, never relabelled DONE, never simulated.</td></tr>
+          <tr><td><span class="badge badge-closed">Closed</span></td><td>No authorship, truth or value judgement.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="sources" class="docs-section">
+      <h2>Sources</h2>
+      <ol class="sources">
+        <li><a href="http://plainlanguage.gov">plainlanguage.gov</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/AI_slop">Wikipedia &mdash; AI slop</a></li>
+        <li><a href="https://www.euronews.com/2025/11/26/ai-slop-macquarie-dictionarys-word-of-the-year-is-a-sad-reflection-of-modern-anxieties">Macquarie / Euronews &mdash; Word of the Year</a></li>
+        <li><a href="https://gounslop.com/signs-of-ai-writing">gounslop &mdash; AI tells</a></li>
+        <li><a href="https://rangeroftherealms.com/notes/on-slop/">On Slop &mdash; generic output</a></li>
+      </ol>
+    </section>
+
+    <footer class="docs-footer">
+      <span class="mono">anti-slop</span>
+    </footer>
+  </main>
+</div>
+
+<div class="pending-register" hidden aria-hidden="true">
+  <span data-pending="custom-domain"></span>
+  <span data-pending="target-domain"></span>
+  <span data-pending="publication-status"></span>
+</div>
+</body>
+</html>

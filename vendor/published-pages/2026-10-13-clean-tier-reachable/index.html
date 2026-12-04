@@ -1,0 +1,93 @@
+<h1>A flat 0 out of 100 is labelled "Low slop signal"</h1>
+
+<p>We checked five ordinary, plainly written messages against the live
+checker: where a report was filed, that a meeting moved to Thursday, a lunch
+list, a reminder to submit hours, and a thank-you for a file. Not one
+contained anything you could call corporate slop.</p>
+
+<p>All five scored in the clean band. Two of them scored exactly zero.</p>
+
+<p>Every one of them was shown to the reader as <strong>Low slop
+signal</strong>.</p>
+
+<h2>Why this is the finding</h2>
+
+<p>The score itself is doing its job. It separated plainly written prose from
+corporate prose cleanly and repeatedly: 0, 0, 3, 6, and 18 out of 100, where
+ordinary work email lands in the 20s. The measurement is sound.</p>
+
+<p>The label is not. The checker's tier list gives the cleanest possible
+result and the mildly suspect result the same words:</p>
+
+<pre>low:   'Low slop signal'
+clean: 'Low slop signal'</pre>
+
+<p>So a reader who writes the plainest sentence they can &mdash; the copy
+machine is out of paper, there is paper in the closet &mdash; and gets a 0
+out of 100 is told there is a low slop signal. That is an accusation attached
+to a clean result, and it lands hardest on exactly the reader least likely to
+expect any finding at all.</p>
+
+<h2>What a reader should conclude</h2>
+
+<p>0 out of 100 means no corporate slop was found. It does not mean a little
+bit of slop. If you see "Low slop signal" next to a very low score, the
+label is wrong, not your writing.</p>
+
+<h2>The fix, exactly</h2>
+
+<p>One line in the client's tier list. In
+<code>corporateslop/src/main.js</code>, the <code>SIGNAL_LINES</code> map
+(line 8) currently reads:</p>
+
+<pre>const SIGNAL_LINES = { severe: 'Severe slop signal',
+  high: 'High slop signal', moderate: 'Moderate slop signal',
+  low: 'Low slop signal', clean: 'Low slop signal' }</pre>
+
+<p>Give <code>clean</code> its own words and stop describing the bottom band
+as a positive slop finding:</p>
+
+<pre>const SIGNAL_LINES = { severe: 'Severe slop signal',
+  high: 'High slop signal', moderate: 'Moderate slop signal',
+  low: 'Slight slop signal', clean: 'No slop signal detected' }</pre>
+
+<p>Two changes, no scoring logic touched: <code>clean</code> stops borrowing
+<code>low</code>'s line, and <code>low</code> stops reading as a slop finding
+when it means "bottom third of the band".</p>
+
+<h2>How this was measured</h2>
+
+<ul>
+<li>Five texts, each over twenty words, no buzzwords, no corporate cadence,
+  the kind of thing a person actually writes at work. All five were accepted
+  by the checker's own length gate, so none of this is hidden behind a
+  rejection.</li>
+<li>Scores: 0, 0, 3, 6, 18 out of 100 &mdash; all in the clean band, minimum
+  zero.</li>
+<li>For comparison, ordinary work email from earlier testing lands 21 to 26,
+  in the low band. The checker separates these groups by a wide margin.</li>
+<li>Repeated runs of the same text vary by about two points, which does not
+  touch a tier boundary here.</li>
+</ul>
+
+<h2>What this corrects</h2>
+
+<p>Earlier notes on this checker treated the clean band as nearly
+unreachable, based on routine work email landing in the low 20s. That
+sampling only tested work email, which is the mildest corporate register
+there is. Plainly written prose &mdash; supply rooms, lunch lists, parking
+floors &mdash; reaches zero easily.</p>
+
+<p>So the clean band is reachable and the scorer discriminates well. The
+problem was never the measurement. It is that the interface has no way to say
+"clean", so it says "low slop signal" instead.</p>
+
+<h2>Limits</h2>
+
+<ul>
+<li>Five samples, not a survey. They were chosen to be as plain as possible,
+  so they bound the optimistic end of what clean means; they do not
+  establish what a typical reader will see.</li>
+<li>The checker's score moves a point or two between runs on identical text.
+  Tier boundaries, not exact scores, are what this relies on.</li>
+</ul>

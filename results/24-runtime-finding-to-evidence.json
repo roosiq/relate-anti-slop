@@ -1,0 +1,210 @@
+[
+  {
+    "construct": "C8",
+    "guidance": "G2",
+    "kind": "deadline",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R1",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "<unstated>"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G1",
+    "kind": "owner",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R1",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "we"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G3",
+    "kind": "quantity",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R1",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "some"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G4",
+    "kind": "referent",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R1",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "It"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G2",
+    "kind": "deadline",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R2",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "soon"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G1",
+    "kind": "owner",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R2",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "<unstated>"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G3",
+    "kind": "quantity",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R2",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "several"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G2",
+    "kind": "deadline",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R3",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "soon"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G1",
+    "kind": "owner",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R3",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "<unstated>"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G3",
+    "kind": "quantity",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R3",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "several"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G2",
+    "kind": "deadline",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R4",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "soon"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G1",
+    "kind": "owner",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R4",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "<unstated>"
+  },
+  {
+    "construct": "C8",
+    "guidance": "G3",
+    "kind": "quantity",
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "run": "R4",
+    "source": [
+      "S225",
+      "S224"
+    ],
+    "span": "several"
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "axis": "readability",
+    "axis_id": "readability",
+    "decision": "out_of_scope",
+    "pattern": "H01",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "readability",
+    "axis_id": "readability",
+    "decision": "out_of_scope",
+    "pattern": "H02",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "readability",
+    "axis_id": "readability",
+    "decision": "adopt",
+    "pattern": "H03",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "readability",
+    "axis_id": "readability",
+    "decision": "adopt",
+    "pattern": "H04",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "readability",
+    "axis_id": "readability",
+    "decision": "adopt",
+    "pattern": "H05",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "readability",
+    "axis_id": "readability",
+    "decision": "adopt",
+    "pattern": "H06",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "out_of_scope",
+    "pattern": "R01",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "R02",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "out_of_scope",
+    "pattern": "R03",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "adopt",
+    "pattern": "R04",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "adopt",
+    "pattern": "R05",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "adopt",
+    "pattern": "R06",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "adopt",
+    "pattern": "R07",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "adopt",
+    "pattern": "R08",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "R09",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "R10",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "W01",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "W02",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "W03",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "W04",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "W05",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "adopt",
+    "pattern": "W06",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "adopt",
+    "pattern": "W07",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "adopt",
+    "pattern": "W08",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "W09",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "W10",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "propose",
+    "pattern": "W11",
+    "precedent": "PR01"
+  },
+  {
+    "axis": "claim_support",
+    "axis_id": "claim_support",
+    "decision": "out_of_scope",
+    "pattern": "W12",
+    "precedent": "PR01"
+  }
+]

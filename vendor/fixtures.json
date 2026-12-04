@@ -1,0 +1,253 @@
+{
+  "version": 2,
+  "collected": "2026-12-02",
+  "source_of_truth": "/home/ryan/reader-burden/wiki/35-workplace-slop-complaints.md",
+  "note": "These are verbatim or paraphrased COMPLAINT EXCERPTS and curated example texts from the 2026-12-02 sweep. They are evidence about the problem, not a human-resolved detector validation set. Reported-but-not-verbatim slop documents (e.g. the 2,000-word missive) are deliberately NOT reproduced.",
+  "axes": {
+    "reader_burden": "effort transferred from writer to reader; unstated obligations, wrong format, rework, re-distillation",
+    "slop_not_burden": "style tells, factual errors, unreviewed output, social/reputational cost, task mismatch",
+    "clear_control": "ordinary actionable workplace text; should score low on both axes"
+  },
+  "out_of_scope_categories": [
+    "factual_error",
+    "unreviewed_process",
+    "social_cost",
+    "task_mismatch"
+  ],
+  "documents": [
+    {
+      "id": "rb_redo_zdnet",
+      "axis": "reader_burden",
+      "category": "redo_work",
+      "text": "I had to waste more time following up on the information and checking it with my own research. I then had to waste even more time setting up meetings with other supervisors to address the issue. Then I continued to waste my own time having to redo the work myself.",
+      "verbatim": true,
+      "source": "[79] ZDNET survey respondent, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. Reader must follow up, re-check, convene others, and redo the work."
+    },
+    {
+      "id": "rb_reexplain_hustle",
+      "axis": "reader_burden",
+      "category": "redo_work",
+      "text": "One respondent said a workslop email was so confusing that the company had to gather everyone just to repeat the information in a clear and concise way.",
+      "verbatim": false,
+      "source": "[80] reporter paraphrase, The Hustle, via wiki/35-workplace-slop-complaints.md",
+      "note": "Reporter paraphrase, not a verbatim quote. Reader must re-explain the document to everyone."
+    },
+    {
+      "id": "rb_bloated_apis",
+      "axis": "reader_burden",
+      "category": "length_format",
+      "text": "I swear if I have to read one more fully bloated AI-generated issue, spec doc, planning page or API spec, I am going to drive our entire planet into the sun.",
+      "verbatim": true,
+      "source": "[77] Alexander, APIs You Won't Hate, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim first sentence of a longer quote. Wall of text in the wrong format."
+    },
+    {
+      "id": "rb_lobbed_doc",
+      "axis": "reader_burden",
+      "category": "length_format",
+      "text": "You asked a simple question. They lobbed a document.",
+      "verbatim": true,
+      "source": "[86][88] noslopgrenade.com manifesto, quoted in HN thread, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. The canonical request/reply mismatch: one line needed, a document delivered."
+    },
+    {
+      "id": "rb_jira_wall",
+      "axis": "reader_burden",
+      "category": "length_format",
+      "text": "The best are the Jira tickets with a huge wall of AI slop requirements. Usually full of nonsense of course including implementation recommendations in the wrong language or framework. Questions for clarification met with blank stares from the author.",
+      "verbatim": true,
+      "source": "[88] HN commenter time0ut, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. Mixed example: wall of text AND unanswered clarification questions; the wrong-framework part is a factual error, which is a different construct."
+    },
+    {
+      "id": "rb_distill_aparker",
+      "axis": "reader_burden",
+      "category": "distill_meaning",
+      "text": "you are just making me put your shit into another llm to distill meaning out of it.",
+      "verbatim": true,
+      "source": "[78] aparker.io, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. Reader must run the text through a second model to extract meaning."
+    },
+    {
+      "id": "rb_tldp",
+      "axis": "reader_burden",
+      "category": "distill_meaning",
+      "text": "I have begun using the acronym TL;DP (Too long didn't prompt) For when someone sends a wall of text and I didn't want to waste tokens having an agent summarize it for me when the sender could have done that for me with their own agent.",
+      "verbatim": true,
+      "source": "[88] HN commenter zaphar, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. Reader spends their own tokens summarising what the sender should have summarised."
+    },
+    {
+      "id": "rb_decompression",
+      "axis": "reader_burden",
+      "category": "distill_meaning",
+      "text": "Why did we invent decompression and recompression?",
+      "verbatim": true,
+      "source": "[86] Tobi Lütke example, reported on slopgrenades.com, via wiki/35-workplace-slop-complaints.md",
+      "note": "Quoted line from a reported example, not the underlying document. The reported 2,000-word missive is NOT reproduced here (declared only)."
+    },
+    {
+      "id": "rb_hbr_definition",
+      "axis": "reader_burden",
+      "category": "redo_work",
+      "text": "shifts the burden of the work downstream, requiring the receiver to interpret, correct, or redo the work",
+      "verbatim": true,
+      "source": "[79] HBR / BetterUp Labs + Stanford Social Media Lab, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim phrase defining the construct in the complainants' terms."
+    },
+    {
+      "id": "rb_asymmetry",
+      "axis": "reader_burden",
+      "category": "distill_meaning",
+      "text": "asymmetrical, like a denial-of-service attack: it takes almost no effort to produce text with AI, but it still costs effort to read",
+      "verbatim": true,
+      "source": "[85] Sean Goedecke, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. The cost asymmetry that makes it burden rather than mere bad style."
+    },
+    {
+      "id": "rb_challenge_obvious",
+      "axis": "reader_burden",
+      "category": "unstated_obligation",
+      "text": "Several stakeholders should drive meaningful optimization of these challenges soon.",
+      "verbatim": true,
+      "source": "reader_burden_challenge.v1.jsonl :: rb-challenge-v1-obvious-001",
+      "note": "Curated example text. Vague actor, vague action, soft timing, no accountable owner."
+    },
+    {
+      "id": "rb_challenge_short",
+      "axis": "reader_burden",
+      "category": "unstated_obligation",
+      "text": "We need to address these challenges.",
+      "verbatim": true,
+      "source": "reader_burden_challenge.v1.jsonl :: rb-challenge-v1-short-001",
+      "note": "Curated example text. No object, no next step, no accountable owner."
+    },
+    {
+      "id": "rb_challenge_passive",
+      "axis": "reader_burden",
+      "category": "unstated_obligation",
+      "text": "Several things need to be handled soon.",
+      "verbatim": true,
+      "source": "reader_burden_challenge.v1.jsonl :: rb-challenge-v1-short-004",
+      "note": "Curated example text. Vague actor, vague object, passive, soft timing."
+    },
+    {
+      "id": "rb_challenge_boundary",
+      "axis": "reader_burden",
+      "category": "unstated_obligation",
+      "text": "The customer migration is on track, but the final owner for the cutover checklist is still unclear.",
+      "verbatim": true,
+      "source": "reader_burden_challenge.v1.jsonl :: rb-challenge-v1-boundary-002",
+      "note": "Curated boundary example: mostly concrete update, one unresolved owner."
+    },
+    {
+      "id": "s_style_tics",
+      "axis": "slop_not_burden",
+      "category": "style_tics",
+      "text": "We should quietly embark on a deep dive to delve into the alignment going forward. It is not just a tweak. It is a shift.",
+      "verbatim": false,
+      "source": "[82] The Independent + [72] NBC News, tics named in wiki/35-workplace-slop-complaints.md",
+      "note": "SYNTHETIC text built from the reported surface tics (em dash, 'quietly', short staccato sentences, 'embark', 'deep dive', 'delve'). Style tells are slop-likeness, not reader burden. Note it also contains a vague commitment, so the two axes can co-occur."
+    },
+    {
+      "id": "s_reads_obvious",
+      "axis": "slop_not_burden",
+      "category": "style_tics",
+      "text": "there's not a lot of awareness of how AI slop reads, how obvious it is and how bad it makes both people and companies look",
+      "verbatim": true,
+      "source": "[82] Gina, The Independent, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. About how the text reads and the reputational cost, not effort transferred to the reader."
+    },
+    {
+      "id": "s_didnt_read",
+      "axis": "slop_not_burden",
+      "category": "unreviewed_process",
+      "text": "You didn't write this, you definitely haven't read it back, and it's taking me longer and longer to make revisions and changes.",
+      "verbatim": true,
+      "source": "[82] Rosie Wilkins, The Independent, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. A process signal: the sender did not check their own output. Needs external edit/send metadata, not a text signal."
+    },
+    {
+      "id": "s_stopped_reading",
+      "axis": "slop_not_burden",
+      "category": "unreviewed_process",
+      "text": "Some genuinely can't see the problem. They have stopped reading their own output critically, because the act of generating it felt like work.",
+      "verbatim": true,
+      "source": "[82] Nick Renner, BPP, The Independent, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim (bracketed '[with AI]' elided from the wiki rendering). Same process construct."
+    },
+    {
+      "id": "s_looks_official",
+      "axis": "slop_not_burden",
+      "category": "social_cost",
+      "text": "A lot of AI-generated content right now is surface-level filler. It does feel like a flood of meaningless noise. Management liking it just because it looks official makes it worse.",
+      "verbatim": true,
+      "source": "[74] r/Vent reply, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim with the ellipsis join from the wiki rendering collapsed. About appearance and organisational response, not a text obligation."
+    },
+    {
+      "id": "s_masquerades",
+      "axis": "slop_not_burden",
+      "category": "task_mismatch",
+      "text": "Workslop masquerades as good work, but lacks the substance to meaningfully advance a given task.",
+      "verbatim": true,
+      "source": "[69][79][80] BetterUp/Stanford definition, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. Needs the task/request to judge 'advance a given task'; not readable from the text alone."
+    },
+    {
+      "id": "s_social_cost",
+      "axis": "slop_not_burden",
+      "category": "social_cost",
+      "text": "When real people use AI slop to spam me down, I instantly know that this person does not want to communicate with me. So I stop all communication with that person.",
+      "verbatim": true,
+      "source": "[88] HN commenter shevy-java, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim. Relational/reputational consequence, not a text property."
+    },
+    {
+      "id": "s_hallucinated",
+      "axis": "slop_not_burden",
+      "category": "factual_error",
+      "text": "Sullivan & Cromwell apologised to a federal judge over AI-hallucinated citations; Deloitte partially refunded a government report after AI errors.",
+      "verbatim": false,
+      "source": "[82] reporter paraphrase, The Independent, via wiki/35-workplace-slop-complaints.md",
+      "note": "Reporter paraphrase. Wrong/unverified facts need a factuality verifier, not a text obligation. No verbatim slop document was collected."
+    },
+    {
+      "id": "s_wrong_framework",
+      "axis": "slop_not_burden",
+      "category": "factual_error",
+      "text": "implementation recommendations in the wrong language or framework",
+      "verbatim": true,
+      "source": "[88] HN commenter time0ut, via wiki/35-workplace-slop-complaints.md",
+      "note": "Verbatim phrase. A factual error in a Jira ticket; detecting it needs domain knowledge, not a commitment-slot gap."
+    },
+    {
+      "id": "c_email",
+      "axis": "clear_control",
+      "category": "control",
+      "text": "Hi Maya, can you review the vendor contract by Thursday and send comments to Legal? If it looks fine, I will sign Friday.",
+      "verbatim": true,
+      "source": "reader_burden_challenge.v1.jsonl :: rb-challenge-v1-normal-001",
+      "note": "Ordinary email with owner, action, and deadline. Must stay low."
+    },
+    {
+      "id": "c_logistics",
+      "axis": "clear_control",
+      "category": "control",
+      "text": "FYI, the carrier moved pickup to Dock 2 between 1 and 3 p.m. The PO number is 48122.",
+      "verbatim": true,
+      "source": "reader_burden_challenge.v1.jsonl :: rb-challenge-v1-logistics-002",
+      "note": "Concrete place, time, and identifier. Must stay low."
+    },
+    {
+      "id": "c_ops_update",
+      "axis": "clear_control",
+      "category": "control",
+      "text": "Ops restarted the queue worker at 9:42 UTC. Error rates are back to baseline, and Nina owns the postmortem by Friday.",
+      "verbatim": true,
+      "source": "reader_burden_challenge.v1.jsonl :: rb-challenge-v1-action-002",
+      "note": "Exact time and named owner. Must stay low."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "abstains_on": "factual_error",
+    "method": "M02",
+    "name": "Commercial AI detectors",
+    "reason": "needs a factuality verifier and domain knowledge"
+  },
+  {
+    "abstains_on": "quality_or_truth",
+    "method": "M03",
+    "name": "Generation-time watermarking (SynthID)",
+    "reason": "provenance records declared history, not correctness"
+  },
+  {
+    "abstains_on": "quality_or_truth",
+    "method": "M04",
+    "name": "Content Credentials / C2PA provenance",
+    "reason": "provenance records declared history, not correctness"
+  },
+  {
+    "abstains_on": "quality_or_truth",
+    "method": "M05",
+    "name": "Mandatory disclosure (EU AI Act Art. 50)",
+    "reason": "provenance records declared history, not correctness"
+  },
+  {
+    "abstains_on": "unreviewed_process",
+    "method": "M10",
+    "name": "Workslop process norms",
+    "reason": "needs edit/send-time metadata outside the document"
+  },
+  {
+    "abstains_on": "quality_or_truth",
+    "method": "M11",
+    "name": "Media input protection (Glaze / Nightshade)",
+    "reason": "provenance records declared history, not correctness"
+  },
+  {
+    "abstains_on": "factual_error",
+    "method": "M13",
+    "name": "Burden slot extraction (executed lane)",
+    "reason": "needs a factuality verifier and domain knowledge"
+  },
+  {
+    "abstains_on": "social_cost",
+    "method": "M13",
+    "name": "Burden slot extraction (executed lane)",
+    "reason": "a relational or reputational outcome, not a text property"
+  },
+  {
+    "abstains_on": "task_mismatch",
+    "method": "M13",
+    "name": "Burden slot extraction (executed lane)",
+    "reason": "needs the originating request or task definition"
+  },
+  {
+    "abstains_on": "unreviewed_process",
+    "method": "M13",
+    "name": "Burden slot extraction (executed lane)",
+    "reason": "needs edit/send-time metadata outside the document"
+  },
+  {
+    "abstains_on": "factual_error",
+    "method": "M14",
+    "name": "Surface register proxy (executed lane)",
+    "reason": "needs a factuality verifier and domain knowledge"
+  },
+  {
+    "abstains_on": "social_cost",
+    "method": "M14",
+    "name": "Surface register proxy (executed lane)",
+    "reason": "a relational or reputational outcome, not a text property"
+  },
+  {
+    "abstains_on": "task_mismatch",
+    "method": "M14",
+    "name": "Surface register proxy (executed lane)",
+    "reason": "needs the originating request or task definition"
+  },
+  {
+    "abstains_on": "unreviewed_process",
+    "method": "M14",
+    "name": "Surface register proxy (executed lane)",
+    "reason": "needs edit/send-time metadata outside the document"
+  },
+  {
+    "abstains_on": "factual_error",
+    "method": "M15",
+    "name": "Human review and abstention",
+    "reason": "needs a factuality verifier and domain knowledge"
+  },
+  {
+    "abstains_on": "quality_or_truth",
+    "method": "M15",
+    "name": "Human review and abstention",
+    "reason": "provenance records declared history, not correctness"
+  },
+  {
+    "abstains_on": "social_cost",
+    "method": "M15",
+    "name": "Human review and abstention",
+    "reason": "a relational or reputational outcome, not a text property"
+  },
+  {
+    "abstains_on": "task_mismatch",
+    "method": "M15",
+    "name": "Human review and abstention",
+    "reason": "needs the originating request or task definition"
+  },
+  {
+    "abstains_on": "unreviewed_process",
+    "method": "M15",
+    "name": "Human review and abstention",
+    "reason": "needs edit/send-time metadata outside the document"
+  },
+  {
+    "abstains_on": "value_created",
+    "method": "M16",
+    "name": "Ambiguity clarification (executed lane)",
+    "reason": "Requires (draft, stated intent, resolved outcome) triples; no such corpus exists. Correlation with slop is untested (null), see value-created-diagnostic.json."
+  },
+  {
+    "abstains_on": "value_created",
+    "method": "M17",
+    "name": "Published-copy claim audit (executed lane)",
+    "reason": "Requires (draft, stated intent, resolved outcome) triples; no such corpus exists. Correlation with slop is untested (null), see value-created-diagnostic.json."
+  },
+  {
+    "abstains_on": "value_created",
+    "method": "M18",
+    "name": "Plain-language style check (executed lane)",
+    "reason": "Requires (draft, stated intent, resolved outcome) triples; no such corpus exists. Correlation with slop is untested (null), see value-created-diagnostic.json."
+  },
+  {
+    "abstains_on": "value_created",
+    "method": "M22",
+    "name": "Resolved-outcome basis abstention",
+    "reason": "Requires (draft, stated intent, resolved outcome) triples; no such corpus exists. Correlation with slop is untested (null), see value-created-diagnostic.json."
+  }
+]

@@ -1,0 +1,127 @@
+WORKED EXAMPLE — current-state gap, captured 2026-12-04
+Working directory: /home/ryan/relate-anti-slop
+
+=== INPUT (verbatim, single line) ===
+Industry experts argue our platform leverages a robust framework, boosting productivity by 300%.
+
+=== COMMAND 1: published lane ===
+$ python3 diagnose.py --mode published --text "Industry experts argue our platform leverages a robust framework, boosting productivity by 300%."
+# Published-copy diagnosis
+
+In plain words: this looks for sentences that promise something the copy does not back up. It does not say who wrote the text, whether it is true, or whether it achieved anything.
+
+Intent: not supplied — tell the reader what to decide or do.
+
+## Published-copy claims
+
+Nothing flagged. No unsupported claim shapes found.
+
+## Published-copy fixes (ranked)
+
+No fixes needed: no unsupported claim shapes detected.
+
+## Not assessed
+
+- **ABSTAIN** (not covered): whether the text achieved anything useful (`value_created`). That needs a resolved outcome, not the words on the page. No score is given and none is invented.
+- Not covered here: how much the text looks like AI writing (`slop_likeness`) or who wrote it (`authorship_probability`). This check only looks at whether a claim has support.
+- A separate check covers unclear duties and missing details (`reader_burden`); use the default mode for that.
+
+## Graph context
+
+In plain words: the reasons behind each suggestion are kept in a graph you can inspect. Change a rule there and the answer here changes. Nothing is hardcoded in the script.
+Source: `anti-slop.rl` — a saved graph, read only at runtime.
+- This check looks at claims in published copy (`C9`) using the published-copy check (`M17`).
+- Its known limits and its evidence sources are recorded beside it: ['L23', 'L22'] / ['S050', 'S046', 'S019', 'S001'].
+- 5 ranked fixes are stored as rules in the graph.
+- **ABSTAIN** (not covered): whether the text achieved anything. 0 checks measure it.
+
+=== COMMAND 2: style lane ===
+$ python3 diagnose.py --mode style --text "Industry experts argue our platform leverages a robust framework, boosting productivity by 300%."
+# Plain-language check
+
+In plain words: this looks for writing that is hard to follow and offers a plainer version. It only swaps words and short phrases. It does not say who wrote the text, whether it is true, or whether it achieved anything.
+
+## Hard-to-read wording
+
+1. "leverages" — What everyday word means the same thing?
+2. "robust" — What everyday word means the same thing?
+
+## Ranked fixes
+
+1. What everyday word means the same thing?
+   Fix: Replace the hard-to-read word with an ordinary one.
+   Why: A reader should not need a glossary to follow a sentence.
+   A good answer: A short, everyday word that means the same thing.
+
+## Plainer version
+
+Industry experts argue our platform uses a reliable framework, boosting productivity by 300%.
+
+## What changed
+
+- 2 plain-language replacements. No facts, names, dates or numbers were added or removed.
+- Sentence count unchanged: yes
+- New numbers: none
+- Every change came from a fixed list of plain replacements: yes
+- The ranked fixes are stored in a graph you can inspect. Changing a rule there changes the answer here.
+
+Swaps made: leverages -> uses, robust -> reliable
+
+## What this does not cover
+
+- Whether a person or a model wrote the text.
+- Whether the claims in the text are true.
+- Whether the text achieved anything it set out to do.
+- Whether the writing is good. Coverage is a fixed word list plus a few simple checks, not a validated measure.
+- It only swaps words and short phrases. Awkward sentence structure is flagged, not rewritten, because rewriting could change the meaning.
+
+=== COMMAND 3: default ambiguity lane ===
+$ python3 diagnose.py --text "Industry experts argue our platform leverages a robust framework, boosting productivity by 300%."
+# Ambiguity diagnosis
+
+In plain words: this looks for things the writer left out — who must act, by when, exactly which items, and what a pronoun refers to. It asks; it does not fill them in.
+
+Intent: not supplied — what the draft should achieve is unknown.
+
+## Ambiguity findings
+
+1. [evidence] `<unstated>` — What evidence supports this claim? (rule: claim:no_source_support, needs an answer)
+
+## Improvements (ranked)
+
+Verdict: this draft pushes work onto the reader. 1 unresolved obligation slot(s) to fix, in this order.
+
+1. [evidence] `<unstated>` — What evidence supports this claim? (rule: claim:no_source_support, needs an answer)
+   Fix: Attach the source or evidence for the claim.
+   Why: An unsupported number or outcome makes the reader verify it themselves.
+   A good answer: A named source or a checkable reference — not an assertion with no support.
+   Do not invent — ask the developer.
+
+## Not assessed
+
+- **ABSTAIN** (not covered): whether the text achieved anything useful (`value_created`). That needs a resolved outcome; no such corpus exists. No score is given. See `value-created-diagnostic.json`.
+- Not covered here: how much the text looks like AI writing (`slop_likeness`) or who wrote it (`authorship_probability`).
+
+## Graph context
+
+In plain words: the reasons behind each suggestion are kept in a graph you can inspect. Change a rule there and the answer here changes. Nothing is hardcoded in the script.
+Source: `anti-slop.rl` — a saved graph, read only at runtime.
+- This check looks at unclear details (`ambiguity`) using the ambiguity check (`M16`).
+- Its known limits and evidence sources: ['L21', 'L20'] / ['S225', 'S224'].
+- 5 ranked fixes are stored as rules in the graph.
+- **ABSTAIN** (not covered): whether the text achieved anything. 0 checks measure it.
+
+=== MEASUREMENT: unsupported-figure coverage on 8 natural sentences ===
+  FLAG | Boosts productivity by 300%.
+  FLAG | Improves throughput by 40%.
+  miss | Our platform boosts productivity by 300%.
+  miss | We improve throughput by 40% with our new engine.
+  miss | The update reduces latency by 25% across all regions.
+  miss | Industry experts argue our platform leverages a robust framework, boosting productivity by 300%.
+  miss | Customers see a 3x lift in output after onboarding.
+  FLAG | A 60% gain in throughput was recorded in the benchmark.
+  -> 3/8 flagged
+
+=== MEASUREMENT: graph fix-related families ===
+$ relate -d ./anti-slop.rl --json -c "MATCH (n:Fix) RETURN count(n) AS c"
+{"data":[{"c":0}],"timings":{"elapsed_ms":0.422596,"parse_ms":0.19111399999999998,"plan_ms":0.107846,"execute_ms":0.105617,"lex_parse_ms":0.051208000000000004,"rewrite_ms":0.01007,"lower_ms":0.063948,"result_generation_ms":0.00053},"planCache":"miss"}

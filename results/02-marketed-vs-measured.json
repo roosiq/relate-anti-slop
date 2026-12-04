@@ -1,0 +1,44 @@
+[
+  {
+    "family": "detection",
+    "measures": "authorship_probability",
+    "method": "M01",
+    "name": "Statistical / zero-shot text detection",
+    "sold_as": "slop_likeness"
+  },
+  {
+    "family": "watermarking",
+    "measures": "provenance_origin",
+    "method": "M03",
+    "name": "Generation-time watermarking (SynthID)",
+    "sold_as": "authorship_probability"
+  },
+  {
+    "family": "regulation",
+    "measures": "provenance_origin",
+    "method": "M05",
+    "name": "Mandatory disclosure (EU AI Act Art. 50)",
+    "sold_as": "authorship_probability"
+  },
+  {
+    "family": "editorial",
+    "measures": "slop_likeness",
+    "method": "M07",
+    "name": "Community and editorial gates",
+    "sold_as": "authorship_probability"
+  },
+  {
+    "family": "scoring",
+    "measures": "slop_likeness",
+    "method": "M12",
+    "name": "Slop-likeness scoring",
+    "sold_as": "authorship_probability"
+  },
+  {
+    "family": "scoring",
+    "measures": "slop_likeness",
+    "method": "M14",
+    "name": "Surface register proxy (executed lane)",
+    "sold_as": "reader_burden"
+  }
+]

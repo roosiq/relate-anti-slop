@@ -1,0 +1,17 @@
+[
+  {
+    "example_axis": "reader_burden",
+    "finding_construct": "reader_burden",
+    "n": 6
+  },
+  {
+    "example_axis": "slop_not_burden",
+    "finding_construct": "reader_burden",
+    "n": 5
+  },
+  {
+    "example_axis": "slop_not_burden",
+    "finding_construct": "slop_likeness",
+    "n": 2
+  }
+]

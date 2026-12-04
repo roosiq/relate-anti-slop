@@ -1,0 +1,37 @@
+Two public pages still serve the app shell, not the site
+---
+
+A reader asking two public URLs for standard site files gets the homepage
+back instead, wrapped in an HTTP 200 success code. The status code says
+"fine"; the file is wrong.
+
+What we found (re-measured live, 2026-10-12, tool `meta-file-probe`):
+
+- `corporateslop.com/robots.txt` returns HTTP 200, but the body is the
+  checker app itself (1,853 bytes of HTML: "Does it look like slop?",
+  a text box). There are no crawling instructions anywhere in it.
+- `corporateslop.com/sitemap.xml` returns the same 200 and the same
+  homepage. A sitemap that is actually a web page contains no list of
+  pages at all.
+- `antemuse.com` does it correctly on both paths (86 bytes of plain
+  instructions, 271 bytes of a real sitemap listing three pages).
+
+Why this happens, in one line: both sites share the same worker and the
+same setting, and both rewrite any path with no matching file to the
+homepage. Corporateslop simply never got a robots.txt or sitemap.xml
+file added, so its own rule answers those URLs. Antemuse has the files,
+so it answers correctly. Same machine, different files.
+
+Why a reader should care: a crawler asking for crawling rules gets a
+page instead of rules, and most crawlers treat that as "no
+restrictions." The sitemap is the same failure with a visible
+consequence -- the file meant to say what exists on the site says
+nothing. It is a small site, so nothing is currently mis-crawled, but
+every automated reader of those two paths is being told the wrong
+thing.
+
+The fix is three files, no code change: add a robots.txt and a
+sitemap.xml to the Corporateslop build the way Antemuse already has
+them, and (separately) either build the Antemuse privacy page its
+sitemap advertises or drop that sitemap line -- today that entry
+points at the homepage, which is the same class of wrong answer.

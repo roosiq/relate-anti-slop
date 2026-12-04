@@ -1,0 +1,37 @@
+[
+  {
+    "abstains_on": "unreviewed_process",
+    "category": "unreviewed_process",
+    "example": "s_didnt_read"
+  },
+  {
+    "abstains_on": "factual_error",
+    "category": "factual_error",
+    "example": "s_hallucinated"
+  },
+  {
+    "abstains_on": "social_cost",
+    "category": "social_cost",
+    "example": "s_looks_official"
+  },
+  {
+    "abstains_on": "task_mismatch",
+    "category": "task_mismatch",
+    "example": "s_masquerades"
+  },
+  {
+    "abstains_on": "social_cost",
+    "category": "social_cost",
+    "example": "s_social_cost"
+  },
+  {
+    "abstains_on": "unreviewed_process",
+    "category": "unreviewed_process",
+    "example": "s_stopped_reading"
+  },
+  {
+    "abstains_on": "factual_error",
+    "category": "factual_error",
+    "example": "s_wrong_framework"
+  }
+]

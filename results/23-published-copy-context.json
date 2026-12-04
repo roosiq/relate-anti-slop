@@ -1,0 +1,18 @@
+[
+  {
+    "construct": "published_copy_claims",
+    "construct_id": "C9",
+    "evidence": [
+      "S050",
+      "S046",
+      "S019",
+      "S001"
+    ],
+    "limits": [
+      "L23",
+      "L22"
+    ],
+    "method": "M17",
+    "method_name": "Published-copy claim audit (executed lane)"
+  }
+]

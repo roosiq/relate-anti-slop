@@ -1,0 +1,128 @@
+[
+  {
+    "assumptions": [
+      "Labelled ground truth exists"
+    ],
+    "method": "M01",
+    "name": "Statistical / zero-shot text detection"
+  },
+  {
+    "assumptions": [
+      "Labelled ground truth exists",
+      "A human reviewer makes the final call"
+    ],
+    "method": "M02",
+    "name": "Commercial AI detectors"
+  },
+  {
+    "assumptions": [
+      "The producer cooperates (embeds/signs/declares)"
+    ],
+    "method": "M03",
+    "name": "Generation-time watermarking (SynthID)"
+  },
+  {
+    "assumptions": [
+      "The producer cooperates (embeds/signs/declares)"
+    ],
+    "method": "M04",
+    "name": "Content Credentials / C2PA provenance"
+  },
+  {
+    "assumptions": [
+      "The producer cooperates (embeds/signs/declares)"
+    ],
+    "method": "M05",
+    "name": "Mandatory disclosure (EU AI Act Art. 50)"
+  },
+  {
+    "assumptions": [
+      "A human reviewer makes the final call"
+    ],
+    "method": "M06",
+    "name": "Search spam policy and ranking demotion"
+  },
+  {
+    "assumptions": [
+      "A human reviewer makes the final call"
+    ],
+    "method": "M07",
+    "name": "Community and editorial gates"
+  },
+  {
+    "assumptions": [
+      "A human reviewer makes the final call"
+    ],
+    "method": "M08",
+    "name": "Open-source contribution policy"
+  },
+  {
+    "assumptions": [
+      "A human reviewer makes the final call"
+    ],
+    "method": "M09",
+    "name": "Plain language and writing craft"
+  },
+  {
+    "assumptions": [
+      "The original request or task is available",
+      "A human reviewer makes the final call"
+    ],
+    "method": "M10",
+    "name": "Workslop process norms"
+  },
+  {
+    "assumptions": [
+      "Evidence outside the text is available",
+      "The original request or task is available"
+    ],
+    "method": "M13",
+    "name": "Burden slot extraction (executed lane)"
+  },
+  {
+    "assumptions": [
+      "A human reviewer makes the final call"
+    ],
+    "method": "M15",
+    "name": "Human review and abstention"
+  },
+  {
+    "assumptions": [
+      "Evidence outside the text is available"
+    ],
+    "method": "M17",
+    "name": "Published-copy claim audit (executed lane)"
+  },
+  {
+    "assumptions": [
+      "Evidence outside the text is available"
+    ],
+    "method": "M18",
+    "name": "Plain-language style check (executed lane)"
+  },
+  {
+    "assumptions": [
+      "Evidence outside the text is available"
+    ],
+    "method": "M19",
+    "name": "Declared-to-executable rule provenance"
+  },
+  {
+    "assumptions": [
+      "Evidence outside the text is available",
+      "A human reviewer makes the final call"
+    ],
+    "method": "M20",
+    "name": "Claim-support tier adoption gate"
+  },
+  {
+    "assumptions": [
+      "Labelled ground truth exists",
+      "Evidence outside the text is available",
+      "The original request or task is available",
+      "A human reviewer makes the final call"
+    ],
+    "method": "M22",
+    "name": "Resolved-outcome basis abstention"
+  }
+]

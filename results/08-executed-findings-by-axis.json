@@ -1,0 +1,44 @@
+[
+  {
+    "example_axis": "clear_control",
+    "finding_axis": "burden",
+    "n": 1,
+    "status": "filled"
+  },
+  {
+    "example_axis": "clear_control",
+    "finding_axis": "burden",
+    "n": 1,
+    "status": "vague"
+  },
+  {
+    "example_axis": "reader_burden",
+    "finding_axis": "burden",
+    "n": 6,
+    "status": "hard_gap"
+  },
+  {
+    "example_axis": "reader_burden",
+    "finding_axis": "burden",
+    "n": 5,
+    "status": "vague"
+  },
+  {
+    "example_axis": "slop_not_burden",
+    "finding_axis": "burden",
+    "n": 5,
+    "status": "hard_gap"
+  },
+  {
+    "example_axis": "slop_not_burden",
+    "finding_axis": "burden",
+    "n": 2,
+    "status": "vague"
+  },
+  {
+    "example_axis": "slop_not_burden",
+    "finding_axis": "slop",
+    "n": 2,
+    "status": "hard_gap"
+  }
+]

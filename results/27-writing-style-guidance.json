@@ -1,0 +1,34 @@
+[
+  {
+    "axis": "writing_style",
+    "fix": "Replace the hard-to-read word with an ordinary one.",
+    "good_answer": "A short, everyday word that means the same thing.",
+    "kind": "jargon",
+    "rank": 0,
+    "why": "A reader should not need a glossary to follow a sentence."
+  },
+  {
+    "axis": "writing_style",
+    "fix": "Split this into shorter sentences, one idea each.",
+    "good_answer": "Two or three short sentences instead of one long one.",
+    "kind": "long_sentence",
+    "rank": 1,
+    "why": "Long sentences make the reader hold several ideas at once."
+  },
+  {
+    "axis": "writing_style",
+    "fix": "Say who does the action.",
+    "good_answer": "A named subject and an active verb.",
+    "kind": "passive",
+    "rank": 2,
+    "why": "Passive phrasing hides who is responsible."
+  },
+  {
+    "axis": "writing_style",
+    "fix": "Use the verb instead of the noun.",
+    "good_answer": "A plain verb, for example \"decide\" instead of \"make a determination\".",
+    "kind": "hidden_verb",
+    "rank": 3,
+    "why": "A noun standing in for an action makes the sentence heavier."
+  }
+]

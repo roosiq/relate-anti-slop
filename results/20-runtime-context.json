@@ -1,0 +1,15 @@
+[
+  {
+    "construct": "ambiguity",
+    "evidence": [
+      "S225",
+      "S224"
+    ],
+    "limits": [
+      "L21",
+      "L20"
+    ],
+    "method": "M16",
+    "method_name": "Ambiguity clarification (executed lane)"
+  }
+]

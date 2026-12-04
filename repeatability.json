@@ -1,0 +1,26 @@
+{
+  "findings_per_run": [
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+  ],
+  "graph_version": "anti-slop-method-graph-v0.8",
+  "n_runs": 10,
+  "negative_control_no_method_for_C4": [],
+  "negative_control_passes": true,
+  "relate_version": "Relate v1.5.0",
+  "single_file_bundle_matches_directory": true,
+  "stability_out_of_N": {
+    "graph": 10,
+    "info": 10,
+    "parquet": 10,
+    "results": 10
+  }
+}

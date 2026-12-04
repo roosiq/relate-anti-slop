@@ -1,0 +1,77 @@
+[
+  {
+    "id": "M01",
+    "name": "Statistical / zero-shot text detection",
+    "stage": "after_the_fact"
+  },
+  {
+    "id": "M02",
+    "name": "Commercial AI detectors",
+    "stage": "after_the_fact"
+  },
+  {
+    "id": "M03",
+    "name": "Generation-time watermarking (SynthID)",
+    "stage": "at_generation"
+  },
+  {
+    "id": "M04",
+    "name": "Content Credentials / C2PA provenance",
+    "stage": "at_generation"
+  },
+  {
+    "id": "M05",
+    "name": "Mandatory disclosure (EU AI Act Art. 50)",
+    "stage": "before_publication"
+  },
+  {
+    "id": "M06",
+    "name": "Search spam policy and ranking demotion",
+    "stage": "at_distribution"
+  },
+  {
+    "id": "M07",
+    "name": "Community and editorial gates",
+    "stage": "before_publication"
+  },
+  {
+    "id": "M08",
+    "name": "Open-source contribution policy",
+    "stage": "before_production"
+  },
+  {
+    "id": "M10",
+    "name": "Workslop process norms",
+    "stage": "before_production"
+  },
+  {
+    "id": "M11",
+    "name": "Media input protection (Glaze / Nightshade)",
+    "stage": "before_production"
+  },
+  {
+    "id": "M15",
+    "name": "Human review and abstention",
+    "stage": "after_the_fact"
+  },
+  {
+    "id": "M19",
+    "name": "Declared-to-executable rule provenance",
+    "stage": "authoring"
+  },
+  {
+    "id": "M20",
+    "name": "Claim-support tier adoption gate",
+    "stage": "authoring"
+  },
+  {
+    "id": "M21",
+    "name": "Negative-control guard binding",
+    "stage": "authoring"
+  },
+  {
+    "id": "M22",
+    "name": "Resolved-outcome basis abstention",
+    "stage": "after_the_fact"
+  }
+]

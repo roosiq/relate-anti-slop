@@ -1,0 +1,705 @@
+{
+  "declared_only_methods": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M10",
+    "M11",
+    "M15"
+  ],
+  "edges": {
+    "answer_fills": 5,
+    "audit_abstains": 2,
+    "audit_document": 3,
+    "audit_finding": 9,
+    "axis_construct": 3,
+    "claim_finding_construct": 7,
+    "construct_abstains": 1,
+    "construct_part_of": 1,
+    "deployment_document": 4,
+    "detector_method": 3,
+    "example_abstain": 7,
+    "example_finding": 22,
+    "finding_construct": 22,
+    "finding_guidance": 13,
+    "finding_method": 22,
+    "gap_abstains": 1,
+    "gap_limits": 10,
+    "gap_method_document": 9,
+    "gap_method_pattern": 40,
+    "gap_method_rule": 7,
+    "gap_query_method": 8,
+    "gap_requires": 7,
+    "guidance_construct": 14,
+    "method_abstains": 22,
+    "method_evidence": 57,
+    "method_guidance": 14,
+    "method_limits": 49,
+    "method_marketed": 13,
+    "method_measures": 16,
+    "method_requires": 17,
+    "method_rule": 125,
+    "method_wiki": 18,
+    "pattern_axis": 28,
+    "pattern_construct": 0,
+    "pattern_precedent": 77,
+    "published_page_finding": 7,
+    "published_page_method": 8,
+    "query_construct": 6,
+    "query_method": 3,
+    "revision_check": 3,
+    "rule_derives": 5,
+    "rule_guard": 4,
+    "run_answer": 5,
+    "run_document": 5,
+    "run_finding": 13,
+    "run_method": 5,
+    "run_revision": 3,
+    "source_stream": 157
+  },
+  "executed_lanes": [
+    "M13 burden slot extraction",
+    "M14 surface register proxy"
+  ],
+  "graph_version": "anti-slop-method-graph-v0.8",
+  "nodes": {
+    "assumptions": 5,
+    "audit_findings": 9,
+    "audits": 2,
+    "axes": 7,
+    "claim_findings": 7,
+    "constructs": 10,
+    "deployments": 1,
+    "detector_rules": 125,
+    "detectors": 3,
+    "documents": 93,
+    "examples": 26,
+    "findings": 22,
+    "guidance_rules": 14,
+    "improvement_checks": 5,
+    "limits": 23,
+    "methods": 22,
+    "out_of_scope": 6,
+    "patterns": 93,
+    "precedents": 3,
+    "published_pages": 8,
+    "queries": 32,
+    "revisions": 3,
+    "run_answers": 5,
+    "run_findings": 13,
+    "runs": 5,
+    "sources": 244,
+    "streams": 6,
+    "wiki_pages": 24
+  },
+  "relate_version": "Relate v1.5.0",
+  "store_info": {
+    "checkpoint_lsn": 131,
+    "codec": "parquet",
+    "commit_ts": 131,
+    "constraints": [
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Assumption",
+        "name": "uniq_assumption_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Audit",
+        "name": "uniq_audit_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "AuditFinding",
+        "name": "uniq_auditfinding_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Axis",
+        "name": "uniq_axis_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "ClaimFinding",
+        "name": "uniq_claimfinding_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Construct",
+        "name": "uniq_construct_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Deployment",
+        "name": "uniq_deployment_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Detector",
+        "name": "uniq_detector_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "DetectorRule",
+        "name": "uniq_detectorrule_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Document",
+        "name": "uniq_document_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Example",
+        "name": "uniq_example_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Finding",
+        "name": "uniq_finding_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "GuidanceRule",
+        "name": "uniq_guidancerule_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "ImprovementCheck",
+        "name": "uniq_improvementcheck_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Limit",
+        "name": "uniq_limit_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Method",
+        "name": "uniq_method_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "OutOfScope",
+        "name": "uniq_outofscope_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Pattern",
+        "name": "uniq_pattern_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Precedent",
+        "name": "uniq_precedent_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "PublishedPage",
+        "name": "uniq_publishedpage_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Query",
+        "name": "uniq_query_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "ResearchStream",
+        "name": "uniq_researchstream_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Revision",
+        "name": "uniq_revision_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Run",
+        "name": "uniq_run_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "RunAnswer",
+        "name": "uniq_runanswer_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "RunFinding",
+        "name": "uniq_runfinding_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "Source",
+        "name": "uniq_source_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      },
+      {
+        "enforced_label": null,
+        "kind": "unique",
+        "label": "WikiPage",
+        "name": "uniq_wikipage_uid",
+        "properties": [
+          "uid"
+        ],
+        "property_type": null,
+        "relationship": false
+      }
+    ],
+    "format_version": 5,
+    "indexes": [
+      {
+        "label": "Assumption",
+        "name": "idx_assumption_id",
+        "property": "id"
+      },
+      {
+        "label": "Audit",
+        "name": "idx_audit_id",
+        "property": "id"
+      },
+      {
+        "label": "AuditFinding",
+        "name": "idx_auditfinding_id",
+        "property": "id"
+      },
+      {
+        "label": "Axis",
+        "name": "idx_axis_id",
+        "property": "id"
+      },
+      {
+        "label": "ClaimFinding",
+        "name": "idx_claimfinding_id",
+        "property": "id"
+      },
+      {
+        "label": "Construct",
+        "name": "idx_construct_id",
+        "property": "id"
+      },
+      {
+        "label": "Deployment",
+        "name": "idx_deployment_id",
+        "property": "id"
+      },
+      {
+        "label": "Detector",
+        "name": "idx_detector_id",
+        "property": "id"
+      },
+      {
+        "label": "DetectorRule",
+        "name": "idx_detectorrule_id",
+        "property": "id"
+      },
+      {
+        "label": "Document",
+        "name": "idx_document_id",
+        "property": "id"
+      },
+      {
+        "label": "Example",
+        "name": "idx_example_id",
+        "property": "id"
+      },
+      {
+        "label": "Finding",
+        "name": "idx_finding_id",
+        "property": "id"
+      },
+      {
+        "label": "GuidanceRule",
+        "name": "idx_guidancerule_id",
+        "property": "id"
+      },
+      {
+        "label": "ImprovementCheck",
+        "name": "idx_improvementcheck_id",
+        "property": "id"
+      },
+      {
+        "label": "Limit",
+        "name": "idx_limit_id",
+        "property": "id"
+      },
+      {
+        "label": "Method",
+        "name": "idx_method_id",
+        "property": "id"
+      },
+      {
+        "label": "OutOfScope",
+        "name": "idx_outofscope_id",
+        "property": "id"
+      },
+      {
+        "label": "Pattern",
+        "name": "idx_pattern_id",
+        "property": "id"
+      },
+      {
+        "label": "Precedent",
+        "name": "idx_precedent_id",
+        "property": "id"
+      },
+      {
+        "label": "PublishedPage",
+        "name": "idx_publishedpage_id",
+        "property": "id"
+      },
+      {
+        "label": "Query",
+        "name": "idx_query_id",
+        "property": "id"
+      },
+      {
+        "label": "ResearchStream",
+        "name": "idx_researchstream_id",
+        "property": "id"
+      },
+      {
+        "label": "Revision",
+        "name": "idx_revision_id",
+        "property": "id"
+      },
+      {
+        "label": "Run",
+        "name": "idx_run_id",
+        "property": "id"
+      },
+      {
+        "label": "RunAnswer",
+        "name": "idx_runanswer_id",
+        "property": "id"
+      },
+      {
+        "label": "RunFinding",
+        "name": "idx_runfinding_id",
+        "property": "id"
+      },
+      {
+        "label": "Source",
+        "name": "idx_source_id",
+        "property": "id"
+      },
+      {
+        "label": "WikiPage",
+        "name": "idx_wikipage_id",
+        "property": "id"
+      },
+      {
+        "label": "Assumption",
+        "name": "uniq_assumption_uid",
+        "property": "uid#RANGE#uniq_assumption_uid"
+      },
+      {
+        "label": "Audit",
+        "name": "uniq_audit_uid",
+        "property": "uid#RANGE#uniq_audit_uid"
+      },
+      {
+        "label": "AuditFinding",
+        "name": "uniq_auditfinding_uid",
+        "property": "uid#RANGE#uniq_auditfinding_uid"
+      },
+      {
+        "label": "Axis",
+        "name": "uniq_axis_uid",
+        "property": "uid#RANGE#uniq_axis_uid"
+      },
+      {
+        "label": "ClaimFinding",
+        "name": "uniq_claimfinding_uid",
+        "property": "uid#RANGE#uniq_claimfinding_uid"
+      },
+      {
+        "label": "Construct",
+        "name": "uniq_construct_uid",
+        "property": "uid#RANGE#uniq_construct_uid"
+      },
+      {
+        "label": "Deployment",
+        "name": "uniq_deployment_uid",
+        "property": "uid#RANGE#uniq_deployment_uid"
+      },
+      {
+        "label": "Detector",
+        "name": "uniq_detector_uid",
+        "property": "uid#RANGE#uniq_detector_uid"
+      },
+      {
+        "label": "DetectorRule",
+        "name": "uniq_detectorrule_uid",
+        "property": "uid#RANGE#uniq_detectorrule_uid"
+      },
+      {
+        "label": "Document",
+        "name": "uniq_document_uid",
+        "property": "uid#RANGE#uniq_document_uid"
+      },
+      {
+        "label": "Example",
+        "name": "uniq_example_uid",
+        "property": "uid#RANGE#uniq_example_uid"
+      },
+      {
+        "label": "Finding",
+        "name": "uniq_finding_uid",
+        "property": "uid#RANGE#uniq_finding_uid"
+      },
+      {
+        "label": "GuidanceRule",
+        "name": "uniq_guidancerule_uid",
+        "property": "uid#RANGE#uniq_guidancerule_uid"
+      },
+      {
+        "label": "ImprovementCheck",
+        "name": "uniq_improvementcheck_uid",
+        "property": "uid#RANGE#uniq_improvementcheck_uid"
+      },
+      {
+        "label": "Limit",
+        "name": "uniq_limit_uid",
+        "property": "uid#RANGE#uniq_limit_uid"
+      },
+      {
+        "label": "Method",
+        "name": "uniq_method_uid",
+        "property": "uid#RANGE#uniq_method_uid"
+      },
+      {
+        "label": "OutOfScope",
+        "name": "uniq_outofscope_uid",
+        "property": "uid#RANGE#uniq_outofscope_uid"
+      },
+      {
+        "label": "Pattern",
+        "name": "uniq_pattern_uid",
+        "property": "uid#RANGE#uniq_pattern_uid"
+      },
+      {
+        "label": "Precedent",
+        "name": "uniq_precedent_uid",
+        "property": "uid#RANGE#uniq_precedent_uid"
+      },
+      {
+        "label": "PublishedPage",
+        "name": "uniq_publishedpage_uid",
+        "property": "uid#RANGE#uniq_publishedpage_uid"
+      },
+      {
+        "label": "Query",
+        "name": "uniq_query_uid",
+        "property": "uid#RANGE#uniq_query_uid"
+      },
+      {
+        "label": "ResearchStream",
+        "name": "uniq_researchstream_uid",
+        "property": "uid#RANGE#uniq_researchstream_uid"
+      },
+      {
+        "label": "Revision",
+        "name": "uniq_revision_uid",
+        "property": "uid#RANGE#uniq_revision_uid"
+      },
+      {
+        "label": "Run",
+        "name": "uniq_run_uid",
+        "property": "uid#RANGE#uniq_run_uid"
+      },
+      {
+        "label": "RunAnswer",
+        "name": "uniq_runanswer_uid",
+        "property": "uid#RANGE#uniq_runanswer_uid"
+      },
+      {
+        "label": "RunFinding",
+        "name": "uniq_runfinding_uid",
+        "property": "uid#RANGE#uniq_runfinding_uid"
+      },
+      {
+        "label": "Source",
+        "name": "uniq_source_uid",
+        "property": "uid#RANGE#uniq_source_uid"
+      },
+      {
+        "label": "WikiPage",
+        "name": "uniq_wikipage_uid",
+        "property": "uid#RANGE#uniq_wikipage_uid"
+      }
+    ],
+    "layout": "native_dir",
+    "node_count": 816,
+    "rel_count": 880,
+    "superblock_version": null,
+    "total_bytes": 140385,
+    "wal_segments": 1
+  }
+}

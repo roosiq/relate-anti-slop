@@ -1,0 +1,12 @@
+[
+  {
+    "id": "C4",
+    "name": "factual_accuracy",
+    "question": "Is the content true?"
+  },
+  {
+    "id": "C7",
+    "name": "value_created",
+    "question": "Did this document cause the reader to act, decide, or save time? (resolved outcome, not a text property)"
+  }
+]

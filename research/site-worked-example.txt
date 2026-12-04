@@ -1,0 +1,34 @@
+WORKED EXAMPLE — captured 2026-12-04 after the v0.7 detector fix
+
+=== BEFORE (verbatim input) ===
+Our platform boosts productivity by 300%.
+
+=== COMMAND ===
+$ python3 diagnose.py --mode published --text "Our platform boosts productivity by 300%."
+
+=== CLI OUTPUT (verbatim, claims + fixes sections) ===
+## Published-copy claims
+
+1. [unsupported] `boosts productivity by 300%` — What measurement contract backs this figure? (rule: claim:unsupported, needs an answer)
+
+## Published-copy fixes (ranked)
+
+Summary: 1 claim shape(s) to check, in this order.
+
+1. [unsupported] What measurement contract backs this figure?
+   Fix: Attach the measurement contract at the point of the figure, or remove the figure.
+   Why: A bare percentage or multiplier invites the reader to infer a broader population.
+   A good answer: Population, uncertainty interval, exclusions and abstention rules in reader language.
+   Do not invent — ask for the evidence.
+
+
+=== AFTER (human-supplied measurement contract) ===
+In a four-week trial with 30 teams, median task time fell 12%. The trial had no control group.
+
+=== COMMAND ===
+$ python3 diagnose.py --mode published --text "In a four-week trial with 30 teams, median task time fell 12%. The trial had no control group."
+
+=== RESULT ===
+## Published-copy claims
+
+Nothing flagged. No unsupported claim shapes found.

@@ -1,0 +1,78 @@
+/* Brand theme - shadcn/ui dark conventions.
+ * Generated from brand/brand.json by build_brand_assets.py.
+ * HSL triplets are what shadcn components consume. No webfonts, no external URLs.
+ */
+@layer base {
+  :root {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 168 58% 42%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 168 58% 42%;
+    --signal: 168 58% 42%;
+    --signal-soft: 166 45% 68%;
+    --amber: 38 74% 32%;
+    --slate: 215 20% 28%;
+    --violet: 255 32% 54%;
+    --red: 3 55% 41%;
+    --radius: 0.5rem;
+    --font-sans: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+}
+
+/* Dark is the brand. There is no light theme. */
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans);
+}
+
+/* Distorted flowing imagery: text-free plate behind editable HTML lettering. */
+.cn-flow {
+  background-image: url("assets/flow-hero.webp");
+  background-size: cover;
+  background-position: center;
+}
+.cn-flow::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, hsl(var(--background) / 0.92) 0%, hsl(var(--background) / 0.35) 62%, transparent 100%);
+  pointer-events: none;
+}
+
+/* First-screenful truth strip. Inject from a runtime flag so publishing
+ * changes configuration, not page copy. */
+.cn-truth-strip {
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--secondary));
+  color: hsl(var(--muted-foreground));
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  font-size: 14px;
+}
+.cn-claim-card {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.cn-claim-span { font-family: var(--font-mono); color: hsl(var(--foreground)); }
+.cn-verdict { color: hsl(var(--primary)); }
+.cn-abstain { color: hsl(var(--destructive)); }
+:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: 0ms !important; } }

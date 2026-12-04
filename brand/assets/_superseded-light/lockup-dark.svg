@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img">
+<rect width="1000" height="200" fill="#101418"/>
+<path d="M59.68 132.56 L110.0 58.56" stroke="#8FD0C2" stroke-width="5.180000000000001" stroke-linecap="round"/>
+<path d="M110.0 58.56 L160.32 132.56" stroke="#8FD0C2" stroke-width="5.180000000000001" stroke-linecap="round"/>
+<path d="M59.68 132.56 L160.32 132.56" stroke="#8FD0C2" stroke-width="5.180000000000001" stroke-linecap="round" stroke-dasharray="8.879999999999999 10.360000000000001" opacity="0.5"/>
+<circle cx="59.68" cy="132.56" r="11.1" fill="#F6F8F7"/>
+<circle cx="110.0" cy="58.56" r="11.1" fill="#F6F8F7"/>
+<circle cx="160.32" cy="132.56" r="11.1" fill="#F6F8F7"/>
+<circle cx="110.0" cy="132.56" r="6.66" fill="none" stroke="#F6F8F7" stroke-width="2.96" stroke-dasharray="2.96 3.7"/><text x="212" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="46" font-weight="700" text-anchor="start" letter-spacing="-0.02em"><tspan fill="#8FD0C2">[</tspan><tspan fill="#F6F8F7">citation needed</tspan><tspan fill="#8FD0C2">]</tspan></text><text x="214" y="146" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="500" fill="#A9BBC9" text-anchor="start">Point at the claim. Ask for the evidence.</text>
+</svg>

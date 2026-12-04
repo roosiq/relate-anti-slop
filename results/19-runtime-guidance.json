@@ -1,0 +1,37 @@
+[
+  {
+    "fix": "Name the person or team who must act.",
+    "good_answer": "A named owner \u2014 not \"we\", \"someone\" or \"stakeholders\".",
+    "kind": "owner",
+    "rank": 0,
+    "why": "The reader has to chase down who is responsible before anything can happen."
+  },
+  {
+    "fix": "Replace the vague timing with a concrete date or a condition that can be checked.",
+    "good_answer": "A concrete date or a checkable condition \u2014 not \"soon\", \"ASAP\" or \"going forward\".",
+    "kind": "deadline",
+    "rank": 1,
+    "why": "Vague timing means different things to different readers, so nobody knows when to start."
+  },
+  {
+    "fix": "Name the exact items or the count.",
+    "good_answer": "An exact count or an explicit list \u2014 not \"several\", \"some\" or \"a number of\".",
+    "kind": "quantity",
+    "rank": 2,
+    "why": "A vague quantifier leaves the reader guessing how much work there is."
+  },
+  {
+    "fix": "Replace the opening pronoun with the thing it refers to.",
+    "good_answer": "The named subject of the sentence \u2014 not \"it\", \"they\" or \"this\".",
+    "kind": "referent",
+    "rank": 3,
+    "why": "An unresolved opening forces the reader to reconstruct the subject from context."
+  },
+  {
+    "fix": "Attach the source or evidence for the claim.",
+    "good_answer": "A named source or a checkable reference \u2014 not an assertion with no support.",
+    "kind": "evidence",
+    "rank": 4,
+    "why": "An unsupported number or outcome makes the reader verify it themselves."
+  }
+]

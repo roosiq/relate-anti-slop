@@ -1,0 +1,74 @@
+<p>Two of the brand's public pages are not the pages they claim to be. A
+visitor — or a search engine — asking for a policy or a sitemap gets a
+success code and the wrong file. This note is the evidence and the one-line
+cause.</p>
+
+<h2>What a reader or crawler actually gets</h2>
+
+<p>The checker site, corporateslop.com, answers three addresses with a
+success code. Two of them are wrong:</p>
+
+<ul>
+  <li><strong>corporateslop.com/privacy</strong> — correct. A real, complete
+    privacy policy, readable without running any scripts.</li>
+  <li><strong>corporateslop.com/robots.txt</strong> — wrong. Returns the
+    site's own homepage, served as a web page rather than as a text file.
+    A crawler looking for crawling instructions gets 1,486 bytes of HTML
+    with a headline asking "Does it look like slop?"</li>
+  <li><strong>corporateslop.com/sitemap.xml</strong> — wrong. Same story:
+    the homepage again, served as a web page instead of an XML file.</li>
+</ul>
+
+<p>By contrast antemuse.com does this correctly. Its robots.txt is a real
+text file (86 bytes, correct type) and its sitemap.xml is real XML listing
+three pages. Both sites run the same software, so this is not a design
+decision — one site has the files and the other does not.</p>
+
+<h2>Why it happens</h2>
+
+<p>Both sites are configured to send any address they do not recognise to
+the homepage. That is a deliberate setting for a single-page site: it lets
+visitors refresh a page without a broken-link error. The side effect is that
+a request for a file that was never added is answered with the homepage and
+a success code, instead of an honest "not found".</p>
+
+<p>The checker site's published files are its homepage, its privacy page,
+and its images. There is no robots.txt and no sitemap.xml in the folder
+that gets published. The parent site's folder has all of them. So the
+difference is entirely "which files exist", not "which settings are
+correct".</p>
+
+<h2>What it costs</h2>
+
+<p>A crawler that fetches robots.txt expecting plain instructions receives
+HTML. Well-behaved crawlers treat an unreadable robots.txt as "no
+restrictions", which is harmless here — the site is small and public. But it
+is a wrong answer to a direct question, and the sitemap problem is the same
+failure with a more visible consequence: the page that tells search engines
+what exists on the site contains no page list at all.</p>
+
+<p>There is a second, sharper gap on the parent site. Its sitemap advertises
+a privacy page. Fetching that address returns the homepage — byte-for-byte
+identical, 674 bytes, and the page has no privacy text in it whatsoever. The
+link is in the sitemap, so a crawler will follow it and find nothing.</p>
+
+<h2>The fix, in both directions</h2>
+
+<p>Three files, no code change:</p>
+
+<ol>
+  <li>Add <strong>robots.txt</strong> and <strong>sitemap.xml</strong> to the
+    checker's published folder. The parent site's existing files are a
+    working template; the sitemap needs the checker's own addresses.</li>
+  <li>Add a real <strong>privacy.html</strong> to the parent site's published
+    folder, matching how the checker ships its own. Then remove the privacy
+    line from the parent sitemap until the page exists, or the sitemap keeps
+    advertising a page that is not there.</li>
+  <li>Optionally: make the "send unknown addresses to the homepage" rule skip
+    known document names like robots.txt and sitemap.xml, so a missing file
+    reports itself instead of hiding.</li>
+</ol>
+
+<p>Every claim above is a fetch against the live sites, not a reading of the
+source. The response codes, file sizes, byte comparison, and content types
+were all measured on the running sites.</p>

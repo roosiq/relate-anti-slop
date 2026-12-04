@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Three connected nodes with one unresolved relationship">
+  <rect width="240" height="240" rx="28" fill="#101418"/>
+  <path d="M60 170 L120 70" stroke="#8fd0c2" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120 70 L180 170" stroke="#8fd0c2" stroke-width="6" stroke-linecap="round"/>
+  <path d="M60 170 L180 170" stroke="#8fd0c2" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 12" opacity="0.45"/>
+  <circle cx="60" cy="170" r="16" fill="#e8eaef"/>
+  <circle cx="120" cy="70" r="16" fill="#8fd0c2"/>
+  <circle cx="180" cy="170" r="16" fill="#e8eaef"/>
+  <circle cx="120" cy="170" r="9" fill="none" stroke="#e8eaef" stroke-width="3" stroke-dasharray="3 4"/>
+</svg>

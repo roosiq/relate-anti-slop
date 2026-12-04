@@ -1,0 +1,10 @@
+# Generated / local-only artifacts -- never published
+brag-output/
+brag-output-full/
+repeats/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+*.zip

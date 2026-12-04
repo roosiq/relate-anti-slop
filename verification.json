@@ -1,0 +1,330 @@
+{
+  "checks": [
+    {
+      "check": "all named queries ran without error",
+      "pass": true,
+      "detail": "ok=32 failed=0"
+    },
+    {
+      "check": "store node count equals sum of node arrays",
+      "pass": true,
+      "detail": "816 vs 816"
+    },
+    {
+      "check": "store relationship count equals sum of edge arrays",
+      "pass": true,
+      "detail": "880 vs 880"
+    },
+    {
+      "check": "second pass grew the graph (more nodes than first pass 334)",
+      "pass": true,
+      "detail": "816"
+    },
+    {
+      "check": "second-pass verified limitations are queryable",
+      "pass": true,
+      "detail": "13 rows"
+    },
+    {
+      "check": "AC1 value_created has zero measuring methods and an explicit ABSTAIN",
+      "pass": true,
+      "detail": "{\"abstention_reasons\": [\"Requires (draft, stated intent, resolved outcome) triples; no such corpus exists. Correlation with slop is untested (null), see value-created-diagnostic.json.\"], \"construct\": \"C7\", \"n_methods\": 0, \"name\": \"value_created\", \"verdict\": \"ABSTAIN\"}"
+    },
+    {
+      "check": "AC1 abstention reason records the untested correlation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "AC1 value_created stays in the unmeasured-construct query",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "AC2 ambiguity has its own executed lane M16 with both limits",
+      "pass": true,
+      "detail": "{\"construct\": \"ambiguity\", \"limits\": [\"L21\", \"L20\"], \"method\": \"M16\", \"name\": \"Ambiguity clarification (executed lane)\", \"part_of\": [\"C3\"]}"
+    },
+    {
+      "check": "AC1 the recorded value-created correlation is null / untested, never a number",
+      "pass": true,
+      "detail": "untested"
+    },
+    {
+      "check": "accuracy against resolved outcomes is null / untested, never a fabricated number",
+      "pass": true,
+      "detail": "untested"
+    },
+    {
+      "check": "audit records the trivial-baseline confound explicitly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "audit records that no resolved-outcome corpus exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "GC3 guided revision measurably reduces ambiguity (3 -> 1, net 2, verified)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "GC4 fail-closed: vague supplied answers are never reported as improvement",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "GC5 the strict verification bar was not lowered to hide the lane defect",
+      "pass": true,
+      "detail": "4/6 verified"
+    },
+    {
+      "check": "HG1 five GuidanceRule rows are queryable from the store",
+      "pass": true,
+      "detail": "5 rows"
+    },
+    {
+      "check": "HG2 connected runtime path returns ambiguity/M16 with limits and evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HG3 hackathon notes and portable contract describe the runtime graph",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "PC1 five published-copy GuidanceRule rows are queryable",
+      "pass": true,
+      "detail": "5 rows"
+    },
+    {
+      "check": "PC2 real published pages are stored as connected ClaimFinding nodes",
+      "pass": true,
+      "detail": "7 rows"
+    },
+    {
+      "check": "PC3 C9 connected path returns M17 with limits and evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "PC4 the portable contract documents published mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "PC7 branding, business case, submission doc and rendered mark exist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "UJ1 portable agent contract exists with the exact CLI commands",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "UJ3 the real user journey produced a transcript covering S1-S5",
+      "pass": true,
+      "detail": "transcript 17364 bytes"
+    },
+    {
+      "check": "UJ7 documented commands are copy-pasteable and intent renders cleanly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "AC10 no regression: 22 executed findings and 6 conflation rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "construct conflation is visible (6 methods sold as measuring something else)",
+      "pass": true,
+      "detail": "6 rows: M01, M03, M05, M07, M12, M14"
+    },
+    {
+      "check": "M14 surface register proxy is sold as reader_burden (the corrected conflation)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "factual_accuracy has no method",
+      "pass": true,
+      "detail": "['factual_accuracy', 'value_created']"
+    },
+    {
+      "check": "authorship question returns only detection methods with limits",
+      "pass": true,
+      "detail": "2 methods, all with limits"
+    },
+    {
+      "check": "executed lanes produced 22 findings",
+      "pass": true,
+      "detail": "22"
+    },
+    {
+      "check": "slop_not_burden examples produce slop-axis findings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "construct mismatch is visible (5 burden hard gaps on slop-not-burden examples)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "three explicit evidence-verification levels are distinguished",
+      "pass": true,
+      "detail": "['child-verified (stream-fetched; not parent re-fetched)', 'parent-verified', 'parent-verified (second pass, re-fetched)']"
+    },
+    {
+      "check": "repeatability 10/10 on graph, info, parquet and query results",
+      "pass": true,
+      "detail": "{'graph': 10, 'info': 10, 'parquet': 10, 'results': 10}"
+    },
+    {
+      "check": "single-file .rl bundle matches directory store",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "negative control: no method measures C4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "SOR1 all 9 new node families are present and non-empty",
+      "pass": true,
+      "detail": "{'documents': 93, 'queries': 32, 'audits': 2, 'audit_findings': 9, 'runs': 5, 'run_findings': 13, 'run_answers': 5, 'revisions': 3, 'improvement_checks': 5}"
+    },
+    {
+      "check": "SOR2 all 14 new edge families are present",
+      "pass": true,
+      "detail": "{'audit_finding': 9, 'audit_abstains': 2, 'audit_document': 3, 'pattern_axis': 28, 'query_construct': 6, 'query_method': 3, 'run_finding': 13, 'finding_guidance': 13, 'run_answer': 5, 'answer_fills': 5, 'run_revision': 3, 'revision_check': 3, 'run_document': 5, 'run_method': 5}"
+    },
+    {
+      "check": "SOR3 no raw draft text or rendered CLI output stored in the graph",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "SOR4 executed run findings connect to guidance, construct, method, limits and sources",
+      "pass": true,
+      "detail": "13 connected paths"
+    },
+    {
+      "check": "AUDIT1 graph-level abstentions carry null, never a numeric sentinel",
+      "pass": true,
+      "detail": "3 abstention findings; values=[None, None, None]"
+    },
+    {
+      "check": "SOR5 coverage records both represented artifacts and deliberate exclusions",
+      "pass": true,
+      "detail": "10 coverage lines; 93 docs, 32 queries"
+    },
+    {
+      "check": "INT1 93 declared patterns, 3 precedents, 3 detectors, 1 deployment",
+      "pass": true,
+      "detail": "{'patterns': 93, 'precedents': 3, 'detectors': 3, 'deployments': 1, 'pattern_axis': 28, 'pattern_precedent': 77, 'detector_method': 3, 'deployment_document': 4}"
+    },
+    {
+      "check": "INT2 pattern probes and examples are hashed, never raw text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "INT3 detectors declare the graph-resident boundary honestly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "INT4 the deployed preview is not recorded as a hosted service",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "INT5 all four integration edge families are non-empty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "INT6 the decided product name is recorded on the Deployment node",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "MARK1 no icon on the public page or generated brand compositions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCS1 the page is documentation, not a marketing landing page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "GR1 125 executable rules, unique ids, every regex compiles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "GR2 diagnose.py has no hardcoded lexicon or compiled structural regexes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "GR3 every DetectorRule is joined to its Method by USES_RULE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "GR4 named query 29 loads the rules read-only at runtime",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "GR5 captured pre-change baselines exist for regression proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "SLOP1 public prose uses slop vernacular, not the audit posture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "SLOP2 tagline and all 8 share copies use the same voice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "SLOP3 all 7 video compositions carry the same voice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "SLOP4 public prose stays short (<=480 words)",
+      "pass": true,
+      "detail": "468 words"
+    },
+    {
+      "check": "SLOP5 the lede says what the tool does",
+      "pass": true,
+      "detail": "lede must name the tool and its function"
+    },
+    {
+      "check": "SLOP6 no paste verb on any public surface",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "SLOP7 public copy places the check in the writing loop",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "failed": 0
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "labels": [
+      "Assumption"
+    ],
+    "n": 5
+  },
+  {
+    "labels": [
+      "Audit"
+    ],
+    "n": 2
+  },
+  {
+    "labels": [
+      "AuditFinding"
+    ],
+    "n": 9
+  },
+  {
+    "labels": [
+      "Axis"
+    ],
+    "n": 7
+  },
+  {
+    "labels": [
+      "ClaimFinding"
+    ],
+    "n": 7
+  },
+  {
+    "labels": [
+      "Construct"
+    ],
+    "n": 10
+  },
+  {
+    "labels": [
+      "Deployment"
+    ],
+    "n": 1
+  },
+  {
+    "labels": [
+      "Detector"
+    ],
+    "n": 3
+  },
+  {
+    "labels": [
+      "DetectorRule"
+    ],
+    "n": 125
+  },
+  {
+    "labels": [
+      "Document"
+    ],
+    "n": 93
+  },
+  {
+    "labels": [
+      "Example"
+    ],
+    "n": 26
+  },
+  {
+    "labels": [
+      "Finding"
+    ],
+    "n": 22
+  },
+  {
+    "labels": [
+      "GuidanceRule"
+    ],
+    "n": 14
+  },
+  {
+    "labels": [
+      "ImprovementCheck"
+    ],
+    "n": 5
+  },
+  {
+    "labels": [
+      "Limit"
+    ],
+    "n": 23
+  },
+  {
+    "labels": [
+      "Method"
+    ],
+    "n": 22
+  },
+  {
+    "labels": [
+      "OutOfScope"
+    ],
+    "n": 6
+  },
+  {
+    "labels": [
+      "Pattern"
+    ],
+    "n": 93
+  },
+  {
+    "labels": [
+      "Precedent"
+    ],
+    "n": 3
+  },
+  {
+    "labels": [
+      "PublishedPage"
+    ],
+    "n": 8
+  },
+  {
+    "labels": [
+      "Query"
+    ],
+    "n": 32
+  },
+  {
+    "labels": [
+      "ResearchStream"
+    ],
+    "n": 6
+  },
+  {
+    "labels": [
+      "Revision"
+    ],
+    "n": 3
+  },
+  {
+    "labels": [
+      "Run"
+    ],
+    "n": 5
+  },
+  {
+    "labels": [
+      "RunAnswer"
+    ],
+    "n": 5
+  },
+  {
+    "labels": [
+      "RunFinding"
+    ],
+    "n": 13
+  },
+  {
+    "labels": [
+      "Source"
+    ],
+    "n": 244
+  },
+  {
+    "labels": [
+      "WikiPage"
+    ],
+    "n": 24
+  }
+]

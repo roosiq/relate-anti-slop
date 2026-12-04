@@ -1,0 +1,13 @@
+{
+  "name": "citation-needed-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "sync": "python3 scripts/sync.py",
+    "check": "python3 scripts/sync.py && node --check src/worker.js && node scripts/check.mjs && wrangler deploy --dry-run --config wrangler.jsonc",
+    "dev": "wrangler dev --config wrangler.jsonc --port 8787",
+    "deploy": "wrangler deploy --config wrangler.jsonc",
+    "verify": "python3 scripts/verify_live.py"
+  }
+}

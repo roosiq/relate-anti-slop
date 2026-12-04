@@ -1,0 +1,125 @@
+<h1>The checker refuses to check five languages it can actually read, and
+miscounts numbers it can actually count</h1>
+
+<p>Three small things on the same page make a reader's ordinary paste fail
+when the checker itself is perfectly able to measure it. All three were
+reproduced live on 13 October 2026 against
+<code>corporateslop.com</code>. None of them change a score. They change
+whether a reader gets one at all.</p>
+
+<h2>Finding 1: the page says "add more words" for five languages, and the
+server measures them anyway</h2>
+
+<p>The front door counts words with a pattern that only sees ASCII letters
+and digits. Ordinary corporate prose in Chinese, Japanese, Korean, Russian
+or Arabic counts <em>zero</em> words, so the page replies
+&ldquo;Add a bit more text (20+ words) and try again.&rdquo; No number of
+words can ever satisfy that message, and nothing on screen says why.</p>
+
+<p>What makes this a plain defect rather than a language policy: the
+scoring engine behind the same page measures all five, today, at real
+scores. Chinese 44, Japanese 41, Korean 41, Russian 32, Arabic 39. The
+checker is not refusing these languages. The word counter is refusing to
+see them, and the reader is told the text is short.</p>
+
+<pre>language   client count   page says        server
+Chinese            0       too short        measured, 44/100
+Japanese           0       too short        measured, 41/100
+Korean             0       too short        measured, 41/100
+Russian            0       too short        measured, 32/100
+Arabic             0       too short        measured, 39/100
+French            43       (checks)         -
+Spanish           32       (checks)         -
+German            41       (checks)         -</pre>
+
+<p>The fix, in <code>corporateslop/src/main.js</code> line 42. The counter
+counts Unicode letters rather than ASCII letters only:</p>
+
+<pre>function countEnglishWords(text) {
+  return (String(text).match(/[A-Za-z]+(?:'[A-Za-z]+)?|\\d+/g) || []).length
+}</pre>
+
+<p>becomes, one word-group change (Unicode letter runs plus digit runs):</p>
+
+<pre>function countEnglishWords(text) {
+  return (String(text).match(/[^\W\d_]+(?:'[^\W\d_]+)*|\d+/gu) || []).length
+}</pre>
+
+<p>That counts every letter of every script, including accented letters in
+French, Spanish and German, which are currently dropped from the count
+mid-word. If a strict English-only policy is genuinely intended instead,
+the honest fix is to say so on the page &mdash; but the server's own
+scores show the policy would be an artificial one.</p>
+
+<h2>Finding 2: a digit run in a word is not counted, so number-heavy
+business writing is rejected as too short</h2>
+
+<p>The same counter treats a digit run as literal text rather than as a
+word, because the regex carries a stray backslash in front of
+<code>d+</code>. A natural 21-word, number-heavy sentence &mdash;
+&ldquo;Revenue is 4.2M and 8% up. 12 accounts closed, 3 in pilot. ARR grew
+900K to 4.2M with 15 new logos.&rdquo; &mdash; counts 17 on the live
+pattern where a correct one counts 26, and the page blocks it client-side
+as too short. The server measures the same paste and returns a score.</p>
+
+<p>This is fixed by the same one-line change above:
+<code>\\d+</code> becomes <code>\d+</code> inside the corrected pattern.
+Both findings share one line, so fixing the counter fixes both.</p>
+
+<h2>Finding 3: a paste that is genuinely too short is told the site
+broke</h2>
+
+<p>When a paste is under 20 characters the server answers HTTP 400 with a
+real, specific reason &mdash;
+<code>{"ok":false,"error":"Provide at least 20 characters of text to
+check."}</code> &mdash; but the client throws a generic
+&ldquo;bad-response&rdquo; error before reading it
+(<code>main.js</code> line 127). The reader sees
+&ldquo;Couldn't check that right now. Nothing was stored.&rdquo; &mdash;
+the message reserved for a genuine outage &mdash; for a paste they can
+fix in one sentence. The server's own words never reach the screen.</p>
+
+<p>The fix is to surface a failed response's message when it carries one.
+In <code>corporateslop/src/main.js</code>, the error path already reads
+server messages for scoreless states; extend that same handling to a 400:</p>
+
+<pre>if (!res.ok || !data || data.ok !== true) throw new Error('bad-response')</pre>
+
+<p>becomes, passing the server's reason through the existing handler:</p>
+
+<pre>if (!res.ok || !data || data.ok !== true) {
+  const m = toText(data && data.message) || toText(data && data.error)
+  if (m) {
+    const err = new Error('scoreless')
+    err.userMessage = m
+    throw err
+  }
+  throw new Error('bad-response')
+}</pre>
+
+<p>The catch block on line 164 already shows <code>userMessage</code> when
+it is present, so a 400 with a reason becomes
+&ldquo;Provide at least 20 characters of text to check.&rdquo; and a
+genuine outage still shows the generic note.</p>
+
+<h2>What this changes for a reader</h2>
+
+<p>Today, three ordinary readers get the wrong answer from a checker that
+could have answered them: a Chinese business email, a Japanese memo, a
+sentence full of figures &mdash; all told the text is too short, when the
+server scores all of them. A fourth reader pastes five words and is told
+the site is broken. All three fixes are small, all are in
+<code>main.js</code>, and together they make &ldquo;add more words&rdquo;
+mean what it says: you have not written enough, not &ldquo;we cannot read
+what you wrote.&rdquo;</p>
+
+<h2>Verification and scope</h2>
+
+<p>Each finding reproduces today with the registered tools:
+<code>language-gate-verify.py --live</code> (exit 0, five languages
+blocked, all five measured by the server) and
+<code>gate-message-verify.py</code> (exit 0, both the 400 message defect
+and the 17-vs-26 digit undercount reproduce live). When the host fixes
+these, both tools flip to exit 1 and the claims can be retired. Nothing
+here touches scoring, layout, or existing pages &mdash; only what the
+reader is told, and how words are counted before a request is made.</p>

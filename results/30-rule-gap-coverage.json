@@ -1,0 +1,58 @@
+[
+  {
+    "decision": "adopt",
+    "fidelity": "partial",
+    "method": "M19",
+    "pattern": "A01",
+    "rule": "DR053",
+    "status": "instantiated"
+  },
+  {
+    "decision": "adopt",
+    "fidelity": "partial",
+    "method": "M19",
+    "pattern": "A01",
+    "rule": "DR054",
+    "status": "instantiated"
+  },
+  {
+    "decision": "adopt",
+    "fidelity": "partial",
+    "method": "M19",
+    "pattern": "W08",
+    "rule": "DR055",
+    "status": "instantiated"
+  },
+  {
+    "decision": "adopt",
+    "fidelity": "partial",
+    "method": "M19",
+    "pattern": "W06",
+    "rule": "DR056",
+    "status": "instantiated"
+  },
+  {
+    "decision": "adopt",
+    "fidelity": "partial",
+    "method": "M19",
+    "pattern": "W06",
+    "rule": "DR057",
+    "status": "instantiated"
+  },
+  {
+    "decision": "adopt",
+    "fidelity": "partial",
+    "method": "M21",
+    "pattern": "W08",
+    "rule": "DR055",
+    "status": "instantiated"
+  },
+  {
+    "decision": "adopt",
+    "fidelity": "partial",
+    "method": "M21",
+    "pattern": "W06",
+    "rule": "DR056",
+    "status": "instantiated"
+  }
+]

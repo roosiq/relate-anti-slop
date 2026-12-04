@@ -1,0 +1,42 @@
+[
+  {
+    "axis": "published_copy",
+    "fix": "Replace the certainty claim with a bounded statement of what the product estimates.",
+    "good_answer": "An estimate with its limits \u2014 population, uncertainty, and what it cannot conclude.",
+    "kind": "certainty",
+    "rank": 0,
+    "why": "A reader cannot check an absolute claim; it reads as invented certainty."
+  },
+  {
+    "axis": "published_copy",
+    "fix": "Attach the measurement contract at the point of the figure, or remove the figure.",
+    "good_answer": "Population, uncertainty interval, exclusions and abstention rules in reader language.",
+    "kind": "unsupported",
+    "rank": 1,
+    "why": "A bare percentage or multiplier invites the reader to infer a broader population."
+  },
+  {
+    "axis": "published_copy",
+    "fix": "Replace the benefit word with the concrete behaviour it stands for.",
+    "good_answer": "A specific noun and an active verb describing what actually happens.",
+    "kind": "inflation",
+    "rank": 2,
+    "why": "Benefit inflation tells the reader nothing they can decide on."
+  },
+  {
+    "axis": "published_copy",
+    "fix": "Name the specific feature, limit or action instead of an all-encompassing phrase.",
+    "good_answer": "A bounded list or a single named capability, not \"everything\" or \"end-to-end\".",
+    "kind": "vague_assertion",
+    "rank": 3,
+    "why": "A vague product assertion hides the scope of what is actually offered."
+  },
+  {
+    "axis": "published_copy",
+    "fix": "Replace the rhetorical question with the fact or action the reader needs.",
+    "good_answer": "A short declarative sentence with the next action.",
+    "kind": "slogan",
+    "rank": 4,
+    "why": "Slogan chains and mic-drop fragments do not explain the product."
+  }
+]

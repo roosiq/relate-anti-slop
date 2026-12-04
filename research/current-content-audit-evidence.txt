@@ -1,0 +1,130 @@
+EVIDENCE RUN — audit of the currently deployed site content
+Fetched: 2026-12-04 from https://citation-needed.r-k-cook.workers.dev/
+HTTP 200 | text/html | 10311 bytes | sha256 cecc26a6015701dacd23...
+Prose: 4020 chars in 99 text nodes | 3 data-pending placeholders | truth strip present
+
+=== SECTION HEADING INVENTORY (live) ===
+  What it finds
+  Why a saved file helps
+  Run it
+  What it finds
+  What it does not do
+  Why a saved file helps
+  What we know, and what we do not
+  Run it
+  Sources
+  total <h2> sections: 6 | sections about the reader's problem: 0 (heading inventory below)
+
+=== LANE 1: published copy ===
+$ python3 diagnose.py --mode published --file /tmp/audit_prose.txt
+# Published-copy diagnosis
+
+In plain words: this looks for sentences that promise something the copy does not back up. It does not say who wrote the text, whether it is true, or whether it achieved anything.
+
+Intent: not supplied — tell the reader what to decide or do.
+
+## Published-copy claims
+
+Nothing flagged. No unsupported claim shapes found.
+
+## Published-copy fixes (ranked)
+
+No fixes needed: no unsupported claim shapes detected.
+
+## Not assessed
+
+- **ABSTAIN** (not covered): whether the text achieved anything useful (`value_created`). That needs a resolved outcome, not the words on the page. No score is given and none is invented.
+- Not covered here: how much the text looks like AI writing (`slop_likeness`) or who wrote it (`authorship_probability`). This check only looks at whether a claim has support.
+- A separate check covers unclear duties and missing details (`reader_burden`); use the default mode for that.
+
+## Graph context
+
+In plain words: the reasons behind each suggestion are kept in a graph you can inspect. Change a rule there and the answer here changes. Nothing is hardcoded in the script.
+Source: `anti-slop.rl` — a saved graph, read only at runtime.
+- This check looks at claims in published copy (`C9`) using the published-copy check (`M17`).
+- Its known limits and its evidence sources are recorded beside it: ['L23', 'L22'] / ['S050', 'S046', 'S019', 'S001'].
+- 5 ranked fixes are stored as rules in the graph.
+- **ABSTAIN** (not covered): whether the text achieved anything. 0 checks measure it.
+
+=== LANE 2: plain-language style ===
+$ python3 diagnose.py --mode style --file /tmp/audit_prose.txt
+# Plain-language check
+
+In plain words: this looks for writing that is hard to follow and offers a plainer version. It only swaps words and short phrases. It does not say who wrote the text, whether it is true, or whether it achieved anything.
+
+## Hard-to-read wording
+
+1. "03 Why a saved file helps …" (29 words) — Can this be one idea per sentence?
+2. "6 of 6 test sentences with …" (34 words) — Can this be one idea per sentence?
+3. "Draft status citation needed What it …" (29 words) — Can this be one idea per sentence?
+4. "Flagged words Suggested fix Why it …" (28 words) — Can this be one idea per sentence?
+5. "Google Search spam policies scaled content …" (38 words) — Can this be one idea per sentence?
+6. "been checked" — Who does this action?
+7. "were written" — Who does this action?
+
+## Ranked fixes
+
+1. Can this be one idea per sentence?
+   Fix: Split this into shorter sentences, one idea each.
+   Why: Long sentences make the reader hold several ideas at once.
+   A good answer: Two or three short sentences instead of one long one.
+2. Who does this action?
+   Fix: Say who does the action.
+   Why: Passive phrasing hides who is responsible.
+   A good answer: A named subject and an active verb.
+
+## Plainer version
+
+No word swaps needed. The text already uses plain words, so nothing was changed.
+
+## What changed
+
+- 0 plain-language replacements. No facts, names, dates or numbers were added or removed.
+- Sentence count unchanged: yes
+- New numbers: none
+- Every change came from a fixed list of plain replacements: yes
+- The ranked fixes are stored in a graph you can inspect. Changing a rule there changes the answer here.
+
+## What this does not cover
+
+- Whether a person or a model wrote the text.
+- Whether the claims in the text are true.
+- Whether the text achieved anything it set out to do.
+- Whether the writing is good. Coverage is a fixed word list plus a few simple checks, not a validated measure.
+- It only swaps words and short phrases. Awkward sentence structure is flagged, not rewritten, because rewriting could change the meaning.
+
+=== LANE 3: default ambiguity (headers only) ===
+$ python3 diagnose.py --file /tmp/audit_prose.txt
+# Ambiguity diagnosis
+## Ambiguity findings
+## Improvements (ranked)
+## Not assessed
+## Graph context
+
+=== STRUCTURAL PROTOTYPE (4 grammar/structure-derived detectors) ===
+STRUCTURAL PARSING PROTOTYPE — demonstration only, not a POS tagger or validated detector
+
+--- LIVE SITE PROSE (self-audit) ---
+   L07_rule_of_three | Hard-to-read sentences Long sentences, passive phrasing, and words like or .
+   L07_rule_of_three | It is not a verdict about the writer, the truth, or the result.
+   L07_rule_of_three | 03 Why a saved file helps Each suggested answer is stored with the reason for it, what the check can and cannot do, and where the idea came from.
+   L07_rule_of_three | The same file also holds the project's own records: its checks, its results, and five example runs.
+   L07_rule_of_three | They were written by hand, not learned, and they have not been checked against human judgements.
+  sentences: 54 | hits: {'L04_neg_parallelism': 0, 'L07_rule_of_three': 5, 'W06_trailing_participle': 0, 'W08_vague_authority': 0, 'A01_numeral_percent': 0}
+
+--- WORKED EXAMPLE ---
+   W06_trailing_participle,W08_vague_authority,A01_numeral_percent | Industry experts argue our platform leverages a robust framework, boosting productivity by 300%.
+  sentences: 1 | hits: {'L04_neg_parallelism': 0, 'L07_rule_of_three': 0, 'W06_trailing_participle': 1, 'W08_vague_authority': 1, 'A01_numeral_percent': 1}
+
+--- CLEAN CONTROL ---
+  sentences: 1 | hits: {'L04_neg_parallelism': 0, 'L07_rule_of_three': 0, 'W06_trailing_participle': 0, 'W08_vague_authority': 0, 'A01_numeral_percent': 0}
+
+--- A01: numeral+% anywhere vs the current sentence-initial-verb rule ---
+  structural detector: 8/8 flagged
+  current published lane (measured 2026-12-04): 3/8 flagged
+
+NOTE: these are structural regex approximations. A production version must
+
+=== MEASUREMENT: 6/6 stat vs natural sentences ===
+  current published lane on 8 natural figure sentences: 3/8
+  site stat: "6 of 6 test sentences with a bare number were flagged" (self-authored probes)

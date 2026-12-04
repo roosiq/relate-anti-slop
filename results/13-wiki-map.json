@@ -1,0 +1,85 @@
+[
+  {
+    "methods": [
+      "Statistical / zero-shot text detection"
+    ],
+    "wiki_page": "04-detection-statistical.md"
+  },
+  {
+    "methods": [
+      "Commercial AI detectors"
+    ],
+    "wiki_page": "05-detection-products.md"
+  },
+  {
+    "methods": [
+      "Generation-time watermarking (SynthID)"
+    ],
+    "wiki_page": "07-watermarking.md"
+  },
+  {
+    "methods": [
+      "Content Credentials / C2PA provenance"
+    ],
+    "wiki_page": "08-provenance.md"
+  },
+  {
+    "methods": [
+      "Mandatory disclosure (EU AI Act Art. 50)"
+    ],
+    "wiki_page": "09-regulation.md"
+  },
+  {
+    "methods": [
+      "Search spam policy and ranking demotion"
+    ],
+    "wiki_page": "10-search-platforms.md"
+  },
+  {
+    "methods": [
+      "Community and editorial gates"
+    ],
+    "wiki_page": "11-community-policy.md"
+  },
+  {
+    "methods": [
+      "Open-source contribution policy"
+    ],
+    "wiki_page": "12-code-and-oss.md"
+  },
+  {
+    "methods": [
+      "Media input protection (Glaze / Nightshade)"
+    ],
+    "wiki_page": "13-media-slop.md"
+  },
+  {
+    "methods": [
+      "Workslop process norms"
+    ],
+    "wiki_page": "14-workslop.md"
+  },
+  {
+    "methods": [
+      "Plain language and writing craft",
+      "Ambiguity clarification (executed lane)",
+      "Plain-language style check (executed lane)",
+      "Published-copy claim audit (executed lane)"
+    ],
+    "wiki_page": "15-plain-language.md"
+  },
+  {
+    "methods": [
+      "Slop-likeness scoring",
+      "Surface register proxy (executed lane)"
+    ],
+    "wiki_page": "16-slop-likeness-scoring.md"
+  },
+  {
+    "methods": [
+      "Human review and abstention",
+      "Burden slot extraction (executed lane)"
+    ],
+    "wiki_page": "17-evaluation-and-abstention.md"
+  }
+]

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="ribbons" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#09090b"/><stop offset="16%" stop-color="#0b3b34"/><stop offset="32%" stop-color="#1f6e60"/><stop offset="47%" stop-color="#8fd0c2"/><stop offset="61%" stop-color="#5b4b9e"/><stop offset="76%" stop-color="#8a5d12"/><stop offset="90%" stop-color="#141e22"/><stop offset="100%" stop-color="#09090b"/>
+      <stop offset="0%" stop-color="#09090b"/>
+    </linearGradient>
+    <filter id="distort" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0035 0.011" numOctaves="4" seed="17" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="190" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="9"/>
+      <feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1600" height="900" fill="#09090b"/>
+  <g filter="url(#distort)">
+    <rect x="-200" y="-200" width="2000" height="1300" fill="url(#ribbons)"/>
+    <ellipse cx="1180" cy="220" rx="520" ry="190" fill="#8fd0c2" opacity="0.20"/>
+    <ellipse cx="330" cy="760" rx="470" ry="170" fill="#5b4b9e" opacity="0.24"/>
+  </g>
+  <rect width="1600" height="900" filter="url(#grain)" opacity="0.5"/>
+  <rect width="1600" height="900" fill="url(#vignette)"/>
+  <defs><radialGradient id="vignette"><stop offset="55%" stop-color="#09090b" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#09090b" stop-opacity="0.72"/></radialGradient></defs>
+</svg>

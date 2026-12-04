@@ -1,0 +1,1208 @@
+{
+  "version": "anti-slop-method-graph-v0.8",
+  "built_from": "/home/ryan/slop-wiki/wiki/03-method-map.md",
+  "note": "Methods are curated from the anti-slop wiki. 'measures' is what the method actually measures; 'marketed_as' is what it is commonly sold as. They are deliberately different for some methods. executable=true means a deterministic local lane actually ran in this build; it does NOT mean the real-world method was reproduced. Second pass (2026-12-03): nine verified limitations from the six research streams were added as Limit nodes with EVIDENCED_BY links. v0.2: value_created is an explicit abstention construct (zero methods); ambiguity is a text-internal construct with its own executed lane. v0.3: GuidanceRule nodes live in the store; diagnose.py queries anti-slop.rl at runtime. v0.4: C9 published_copy_claims axis, M17 executed lane, and real published pages as PublishedPage/ClaimFinding nodes. v0.6: C10 writing_plainness axis, M18 executed style lane, and four writing_style guidance rules. v0.8: integration layer — Pattern, Precedent, Detector and Deployment nodes with connected edges, plus 28 named queries.",
+  "constructs": [
+    {
+      "id": "C1",
+      "name": "authorship_probability",
+      "question": "Did a model produce this text?"
+    },
+    {
+      "id": "C2",
+      "name": "slop_likeness",
+      "question": "How much does this look like slop, regardless of authorship?"
+    },
+    {
+      "id": "C3",
+      "name": "reader_burden",
+      "question": "How much work does the text push onto its reader?"
+    },
+    {
+      "id": "C4",
+      "name": "factual_accuracy",
+      "question": "Is the content true?"
+    },
+    {
+      "id": "C5",
+      "name": "provenance_origin",
+      "question": "Where did this file come from, as declared or marked?"
+    },
+    {
+      "id": "C6",
+      "name": "distribution_integrity",
+      "question": "Is ranking or spreading being manipulated?"
+    },
+    {
+      "id": "C7",
+      "name": "value_created",
+      "question": "Did this document cause the reader to act, decide, or save time? (resolved outcome, not a text property)"
+    },
+    {
+      "id": "C8",
+      "name": "ambiguity",
+      "question": "Which spans leave meaning the reader must supply?"
+    },
+    {
+      "id": "C9",
+      "name": "published_copy_claims",
+      "question": "Does this copy make claims the product cannot support?"
+    },
+    {
+      "id": "C10",
+      "name": "writing_plainness",
+      "question": "Is the writing easy to understand?"
+    }
+  ],
+  "limits": [
+    {
+      "id": "L1",
+      "text": "Cannot prove authorship"
+    },
+    {
+      "id": "L2",
+      "text": "Requires a cooperating producer"
+    },
+    {
+      "id": "L3",
+      "text": "Needs labelled ground truth"
+    },
+    {
+      "id": "L4",
+      "text": "No independent effectiveness measurement"
+    },
+    {
+      "id": "L5",
+      "text": "Systematic bias against non-native English writers"
+    },
+    {
+      "id": "L6",
+      "text": "Stripped or re-encoded content carries no signal"
+    },
+    {
+      "id": "L7",
+      "text": "Human review is still required"
+    },
+    {
+      "id": "L8",
+      "text": "One number cannot represent several distinct failure modes"
+    },
+    {
+      "id": "L9",
+      "text": "Needs the originating request or task"
+    },
+    {
+      "id": "L10",
+      "text": "Declared surface word-list proxy, not a construct claim"
+    },
+    {
+      "id": "L11",
+      "text": "Paraphrase attacks collapse detection (DIPPER: DetectGPT 70.3% to 4.6% at 1% FPR)"
+    },
+    {
+      "id": "L12",
+      "text": "C2PA makes no truth judgement and only validates assertions"
+    },
+    {
+      "id": "L13",
+      "text": "Content Credentials and invisible markers can be stripped on re-upload or editing"
+    },
+    {
+      "id": "L14",
+      "text": "Vendor effectiveness numbers are self-reported; independent measurement rebounded to 17-19%"
+    },
+    {
+      "id": "L15",
+      "text": "Workslop cost figures come from a self-reported vendor survey"
+    },
+    {
+      "id": "L16",
+      "text": "Commercial vendors market ~99% accuracy while independent evaluations show fragility"
+    },
+    {
+      "id": "L17",
+      "text": "C2PA 2.4 soft-binding recovery anticipates metadata separation from the asset"
+    },
+    {
+      "id": "L18",
+      "text": "Maintainer burden quantified: about 20% of curl security submissions were AI slop in 2025"
+    },
+    {
+      "id": "L19",
+      "text": "Construct separation corroborated by vendors in their own words"
+    },
+    {
+      "id": "L20",
+      "text": "Cannot assess value created without a resolved outcome"
+    },
+    {
+      "id": "L21",
+      "text": "Cannot fill an unfilled slot without inventing a claim"
+    },
+    {
+      "id": "L22",
+      "text": "Cannot verify a claim without product evidence or a measurement contract"
+    },
+    {
+      "id": "L23",
+      "text": "Cannot judge whether copy persuades — that is a reader outcome"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "text": "The producer cooperates (embeds/signs/declares)"
+    },
+    {
+      "id": "A2",
+      "text": "Labelled ground truth exists"
+    },
+    {
+      "id": "A3",
+      "text": "Evidence outside the text is available"
+    },
+    {
+      "id": "A4",
+      "text": "The original request or task is available"
+    },
+    {
+      "id": "A5",
+      "text": "A human reviewer makes the final call"
+    }
+  ],
+  "out_of_scope": [
+    {
+      "id": "O1",
+      "name": "factual_error",
+      "reason": "needs a factuality verifier and domain knowledge"
+    },
+    {
+      "id": "O2",
+      "name": "unreviewed_process",
+      "reason": "needs edit/send-time metadata outside the document"
+    },
+    {
+      "id": "O3",
+      "name": "social_cost",
+      "reason": "a relational or reputational outcome, not a text property"
+    },
+    {
+      "id": "O4",
+      "name": "task_mismatch",
+      "reason": "needs the originating request or task definition"
+    },
+    {
+      "id": "O5",
+      "name": "quality_or_truth",
+      "reason": "provenance records declared history, not correctness"
+    },
+    {
+      "id": "O6",
+      "name": "value_created",
+      "reason": "Requires (draft, stated intent, resolved outcome) triples; no such corpus exists. Correlation with slop is untested (null), see value-created-diagnostic.json."
+    }
+  ],
+  "methods": [
+    {
+      "id": "M01",
+      "name": "Statistical / zero-shot text detection",
+      "family": "detection",
+      "stage": "after_the_fact",
+      "mechanism": "Model log-probability curvature and two-model score contrasts (DetectGPT, Binoculars)",
+      "measures": [
+        "C1"
+      ],
+      "claim_strength": "proxy",
+      "marketed_as": "C2",
+      "executable": false,
+      "source_ids": [
+        31,
+        32,
+        36,
+        37,
+        110
+      ],
+      "limits": [
+        "L1",
+        "L11",
+        "L3",
+        "L4"
+      ],
+      "requires": [
+        "A2"
+      ],
+      "abstains": [],
+      "wiki": "04-detection-statistical.md"
+    },
+    {
+      "id": "M02",
+      "name": "Commercial AI detectors",
+      "family": "detection",
+      "stage": "after_the_fact",
+      "mechanism": "Trained classifiers emitting a likelihood score",
+      "measures": [
+        "C1"
+      ],
+      "claim_strength": "claimed",
+      "marketed_as": "C1",
+      "executable": false,
+      "source_ids": [
+        87,
+        90,
+        91,
+        92,
+        104,
+        105,
+        110
+      ],
+      "limits": [
+        "L1",
+        "L11",
+        "L16",
+        "L4",
+        "L5",
+        "L7"
+      ],
+      "requires": [
+        "A2",
+        "A5"
+      ],
+      "abstains": [
+        "O1"
+      ],
+      "wiki": "05-detection-products.md"
+    },
+    {
+      "id": "M03",
+      "name": "Generation-time watermarking (SynthID)",
+      "family": "watermarking",
+      "stage": "at_generation",
+      "mechanism": "Statistical signal embedded in token sampling at generation time",
+      "measures": [
+        "C5"
+      ],
+      "claim_strength": "direct",
+      "marketed_as": "C1",
+      "executable": false,
+      "source_ids": [
+        11,
+        13,
+        129
+      ],
+      "limits": [
+        "L13",
+        "L2",
+        "L6"
+      ],
+      "requires": [
+        "A1"
+      ],
+      "abstains": [
+        "O5"
+      ],
+      "wiki": "07-watermarking.md"
+    },
+    {
+      "id": "M04",
+      "name": "Content Credentials / C2PA provenance",
+      "family": "provenance",
+      "stage": "at_generation",
+      "mechanism": "Cryptographically signed, tamper-evident edit history",
+      "measures": [
+        "C5"
+      ],
+      "claim_strength": "direct",
+      "marketed_as": "C5",
+      "executable": false,
+      "source_ids": [
+        6,
+        7,
+        8,
+        119,
+        129
+      ],
+      "limits": [
+        "L12",
+        "L13",
+        "L17",
+        "L2",
+        "L6"
+      ],
+      "requires": [
+        "A1"
+      ],
+      "abstains": [
+        "O5"
+      ],
+      "wiki": "08-provenance.md"
+    },
+    {
+      "id": "M05",
+      "name": "Mandatory disclosure (EU AI Act Art. 50)",
+      "family": "regulation",
+      "stage": "before_publication",
+      "mechanism": "Legal duty to mark synthetic output and disclose deepfakes",
+      "measures": [
+        "C5"
+      ],
+      "claim_strength": "declared",
+      "marketed_as": "C1",
+      "executable": false,
+      "source_ids": [
+        19
+      ],
+      "limits": [
+        "L12",
+        "L2",
+        "L4"
+      ],
+      "requires": [
+        "A1"
+      ],
+      "abstains": [
+        "O5"
+      ],
+      "wiki": "09-regulation.md"
+    },
+    {
+      "id": "M06",
+      "name": "Search spam policy and ranking demotion",
+      "family": "distribution",
+      "stage": "at_distribution",
+      "mechanism": "Published policy against scaled content abuse, site reputation abuse and expired domain abuse, enforced by automated systems plus human review",
+      "measures": [
+        "C6"
+      ],
+      "claim_strength": "direct",
+      "marketed_as": "C6",
+      "executable": false,
+      "source_ids": [
+        1,
+        5,
+        149,
+        150
+      ],
+      "limits": [
+        "L14",
+        "L4",
+        "L7"
+      ],
+      "requires": [
+        "A5"
+      ],
+      "abstains": [],
+      "wiki": "10-search-platforms.md"
+    },
+    {
+      "id": "M07",
+      "name": "Community and editorial gates",
+      "family": "editorial",
+      "stage": "before_publication",
+      "mechanism": "Venue-specific published rules enforced by moderators and volunteer cleanup",
+      "measures": [
+        "C2"
+      ],
+      "claim_strength": "human_judgement",
+      "marketed_as": "C1",
+      "executable": false,
+      "source_ids": [
+        56,
+        61,
+        63,
+        96,
+        97
+      ],
+      "limits": [
+        "L4",
+        "L7"
+      ],
+      "requires": [
+        "A5"
+      ],
+      "abstains": [],
+      "wiki": "11-community-policy.md"
+    },
+    {
+      "id": "M08",
+      "name": "Open-source contribution policy",
+      "family": "editorial",
+      "stage": "before_production",
+      "mechanism": "Conduct rules naming allowed content and consequences for bad contributions",
+      "measures": [
+        "C6"
+      ],
+      "claim_strength": "declared",
+      "marketed_as": "C6",
+      "executable": false,
+      "source_ids": [
+        85,
+        193
+      ],
+      "limits": [
+        "L18",
+        "L4",
+        "L7"
+      ],
+      "requires": [
+        "A5"
+      ],
+      "abstains": [],
+      "wiki": "12-code-and-oss.md"
+    },
+    {
+      "id": "M09",
+      "name": "Plain language and writing craft",
+      "family": "craft",
+      "stage": "before_production",
+      "mechanism": "Write for the audience with explicit owner, action, date and evidence; test with a reader",
+      "measures": [
+        "C3"
+      ],
+      "claim_strength": "direct",
+      "marketed_as": "C3",
+      "executable": true,
+      "source_ids": [
+        45,
+        50,
+        72
+      ],
+      "limits": [
+        "L8"
+      ],
+      "requires": [
+        "A5"
+      ],
+      "abstains": [],
+      "wiki": "15-plain-language.md"
+    },
+    {
+      "id": "M10",
+      "name": "Workslop process norms",
+      "family": "craft",
+      "stage": "before_production",
+      "mechanism": "Internal norms about when AI output is acceptable and who must check it",
+      "measures": [
+        "C3"
+      ],
+      "claim_strength": "declared",
+      "marketed_as": "C3",
+      "executable": false,
+      "source_ids": [
+        40,
+        78,
+        228
+      ],
+      "limits": [
+        "L15",
+        "L4",
+        "L9"
+      ],
+      "requires": [
+        "A4",
+        "A5"
+      ],
+      "abstains": [
+        "O2"
+      ],
+      "wiki": "14-workslop.md"
+    },
+    {
+      "id": "M11",
+      "name": "Media input protection (Glaze / Nightshade)",
+      "family": "media",
+      "stage": "before_production",
+      "mechanism": "Adversarial perturbation of training inputs",
+      "measures": [],
+      "claim_strength": "none",
+      "marketed_as": null,
+      "executable": false,
+      "source_ids": [
+        80,
+        84
+      ],
+      "limits": [
+        "L4"
+      ],
+      "requires": [],
+      "abstains": [
+        "O5"
+      ],
+      "wiki": "13-media-slop.md"
+    },
+    {
+      "id": "M12",
+      "name": "Slop-likeness scoring",
+      "family": "scoring",
+      "stage": "after_the_fact",
+      "mechanism": "Graded resemblance to slop characteristics, authorship-free and decomposable",
+      "measures": [
+        "C2"
+      ],
+      "claim_strength": "proxy",
+      "marketed_as": "C1",
+      "executable": true,
+      "source_ids": [
+        75,
+        87,
+        224,
+        225,
+        226
+      ],
+      "limits": [
+        "L10",
+        "L19",
+        "L8"
+      ],
+      "requires": [],
+      "abstains": [],
+      "wiki": "16-slop-likeness-scoring.md"
+    },
+    {
+      "id": "M13",
+      "name": "Burden slot extraction (executed lane)",
+      "family": "scoring",
+      "stage": "after_the_fact",
+      "mechanism": "Deterministic commitment-slot graph: dangling FILLED_BY edges on owner, deadline, evidence, referent, quantity",
+      "measures": [
+        "C3"
+      ],
+      "claim_strength": "proxy",
+      "marketed_as": "C3",
+      "executable": true,
+      "source_ids": [],
+      "limits": [
+        "L8",
+        "L9",
+        "L10"
+      ],
+      "requires": [
+        "A3",
+        "A4"
+      ],
+      "abstains": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ],
+      "wiki": "17-evaluation-and-abstention.md"
+    },
+    {
+      "id": "M14",
+      "name": "Surface register proxy (executed lane)",
+      "family": "scoring",
+      "stage": "after_the_fact",
+      "mechanism": "Declared jargon word-list signals, kept on a separate axis from reader burden",
+      "measures": [
+        "C2"
+      ],
+      "claim_strength": "declared_proxy",
+      "marketed_as": "C3",
+      "executable": true,
+      "source_ids": [
+        224,
+        225
+      ],
+      "limits": [
+        "L10",
+        "L19"
+      ],
+      "requires": [],
+      "abstains": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ],
+      "wiki": "16-slop-likeness-scoring.md"
+    },
+    {
+      "id": "M15",
+      "name": "Human review and abstention",
+      "family": "editorial",
+      "stage": "after_the_fact",
+      "mechanism": "Explicit decision to decline a verdict when evidence is absent",
+      "measures": [],
+      "claim_strength": "none",
+      "marketed_as": null,
+      "executable": false,
+      "source_ids": [
+        91,
+        92
+      ],
+      "limits": [
+        "L7"
+      ],
+      "requires": [
+        "A5"
+      ],
+      "abstains": [
+        "O1",
+        "O2",
+        "O3",
+        "O4",
+        "O5"
+      ],
+      "wiki": "17-evaluation-and-abstention.md"
+    },
+    {
+      "id": "M16",
+      "name": "Ambiguity clarification (executed lane)",
+      "family": "craft",
+      "stage": "authoring",
+      "mechanism": "Deterministic obligation-slot extraction; emits ranked clarification questions, never a score",
+      "measures": [
+        "C8"
+      ],
+      "claim_strength": "direct",
+      "marketed_as": null,
+      "executable": true,
+      "source_ids": [
+        224,
+        225
+      ],
+      "limits": [
+        "L20",
+        "L21"
+      ],
+      "requires": [],
+      "abstains": [
+        "O6"
+      ],
+      "wiki": "15-plain-language.md"
+    },
+    {
+      "id": "M17",
+      "name": "Published-copy claim audit (executed lane)",
+      "family": "editorial",
+      "stage": "authoring",
+      "mechanism": "Deterministic lexicon audit of claim shapes (inflation, invented certainty, unsupported figures, vague assertions, slogan fragments); flags and asks, never rewrites into a stronger claim",
+      "measures": [
+        "C9"
+      ],
+      "claim_strength": "direct",
+      "marketed_as": null,
+      "executable": true,
+      "source_ids": [
+        46,
+        50,
+        1,
+        19
+      ],
+      "limits": [
+        "L22",
+        "L23"
+      ],
+      "requires": [
+        "A3"
+      ],
+      "abstains": [
+        "O6"
+      ],
+      "wiki": "15-plain-language.md"
+    },
+    {
+      "id": "M18",
+      "name": "Plain-language style check (executed lane)",
+      "family": "craft",
+      "stage": "authoring",
+      "mechanism": "Deterministic glossary swaps plus long-sentence, passive and hidden-verb flags; adjusts wording without adding facts.",
+      "measures": [
+        "C10"
+      ],
+      "claim_strength": "direct",
+      "marketed_as": null,
+      "executable": true,
+      "source_ids": [
+        46,
+        50
+      ],
+      "limits": [
+        "L22",
+        "L23"
+      ],
+      "requires": [
+        "A3"
+      ],
+      "abstains": [
+        "O6"
+      ],
+      "wiki": "15-plain-language.md"
+    }
+  ],
+  "construct_abstains": [
+    {
+      "cid": "C7",
+      "oid": "O6"
+    }
+  ],
+  "construct_part_of": [
+    {
+      "aid": "C8",
+      "bid": "C3",
+      "note": "ambiguity is one component of reader burden, not a synonym"
+    }
+  ],
+  "guidance_rules": [
+    {
+      "id": "G1",
+      "kind": "owner",
+      "rank": 0,
+      "fix": "Name the person or team who must act.",
+      "why": "The reader has to chase down who is responsible before anything can happen.",
+      "good_answer": "A named owner — not \"we\", \"someone\" or \"stakeholders\".",
+      "axis": "ambiguity"
+    },
+    {
+      "id": "G2",
+      "kind": "deadline",
+      "rank": 1,
+      "fix": "Replace the vague timing with a concrete date or a condition that can be checked.",
+      "why": "Vague timing means different things to different readers, so nobody knows when to start.",
+      "good_answer": "A concrete date or a checkable condition — not \"soon\", \"ASAP\" or \"going forward\".",
+      "axis": "ambiguity"
+    },
+    {
+      "id": "G3",
+      "kind": "quantity",
+      "rank": 2,
+      "fix": "Name the exact items or the count.",
+      "why": "A vague quantifier leaves the reader guessing how much work there is.",
+      "good_answer": "An exact count or an explicit list — not \"several\", \"some\" or \"a number of\".",
+      "axis": "ambiguity"
+    },
+    {
+      "id": "G4",
+      "kind": "referent",
+      "rank": 3,
+      "fix": "Replace the opening pronoun with the thing it refers to.",
+      "why": "An unresolved opening forces the reader to reconstruct the subject from context.",
+      "good_answer": "The named subject of the sentence — not \"it\", \"they\" or \"this\".",
+      "axis": "ambiguity"
+    },
+    {
+      "id": "G5",
+      "kind": "evidence",
+      "rank": 4,
+      "fix": "Attach the source or evidence for the claim.",
+      "why": "An unsupported number or outcome makes the reader verify it themselves.",
+      "good_answer": "A named source or a checkable reference — not an assertion with no support.",
+      "axis": "ambiguity"
+    },
+    {
+      "id": "G6",
+      "kind": "certainty",
+      "axis": "published_copy",
+      "rank": 0,
+      "fix": "Replace the certainty claim with a bounded statement of what the product estimates.",
+      "why": "A reader cannot check an absolute claim; it reads as invented certainty.",
+      "good_answer": "An estimate with its limits — population, uncertainty, and what it cannot conclude."
+    },
+    {
+      "id": "G7",
+      "kind": "unsupported",
+      "axis": "published_copy",
+      "rank": 1,
+      "fix": "Attach the measurement contract at the point of the figure, or remove the figure.",
+      "why": "A bare percentage or multiplier invites the reader to infer a broader population.",
+      "good_answer": "Population, uncertainty interval, exclusions and abstention rules in reader language."
+    },
+    {
+      "id": "G8",
+      "kind": "inflation",
+      "axis": "published_copy",
+      "rank": 2,
+      "fix": "Replace the benefit word with the concrete behaviour it stands for.",
+      "why": "Benefit inflation tells the reader nothing they can decide on.",
+      "good_answer": "A specific noun and an active verb describing what actually happens."
+    },
+    {
+      "id": "G9",
+      "kind": "vague_assertion",
+      "axis": "published_copy",
+      "rank": 3,
+      "fix": "Name the specific feature, limit or action instead of an all-encompassing phrase.",
+      "why": "A vague product assertion hides the scope of what is actually offered.",
+      "good_answer": "A bounded list or a single named capability, not \"everything\" or \"end-to-end\"."
+    },
+    {
+      "id": "G10",
+      "kind": "slogan",
+      "axis": "published_copy",
+      "rank": 4,
+      "fix": "Replace the rhetorical question with the fact or action the reader needs.",
+      "why": "Slogan chains and mic-drop fragments do not explain the product.",
+      "good_answer": "A short declarative sentence with the next action."
+    },
+    {
+      "id": "G11",
+      "kind": "jargon",
+      "axis": "writing_style",
+      "rank": 0,
+      "fix": "Replace the hard-to-read word with an ordinary one.",
+      "why": "A reader should not need a glossary to follow a sentence.",
+      "good_answer": "A short, everyday word that means the same thing."
+    },
+    {
+      "id": "G12",
+      "kind": "long_sentence",
+      "axis": "writing_style",
+      "rank": 1,
+      "fix": "Split this into shorter sentences, one idea each.",
+      "why": "Long sentences make the reader hold several ideas at once.",
+      "good_answer": "Two or three short sentences instead of one long one."
+    },
+    {
+      "id": "G13",
+      "kind": "passive",
+      "axis": "writing_style",
+      "rank": 2,
+      "fix": "Say who does the action.",
+      "why": "Passive phrasing hides who is responsible.",
+      "good_answer": "A named subject and an active verb."
+    },
+    {
+      "id": "G14",
+      "kind": "hidden_verb",
+      "axis": "writing_style",
+      "rank": 3,
+      "fix": "Use the verb instead of the noun.",
+      "why": "A noun standing in for an action makes the sentence heavier.",
+      "good_answer": "A plain verb, for example \"decide\" instead of \"make a determination\"."
+    }
+  ],
+  "method_guidance": [
+    {
+      "mid": "M16",
+      "gid": "G1"
+    },
+    {
+      "mid": "M16",
+      "gid": "G2"
+    },
+    {
+      "mid": "M16",
+      "gid": "G3"
+    },
+    {
+      "mid": "M16",
+      "gid": "G4"
+    },
+    {
+      "mid": "M16",
+      "gid": "G5"
+    },
+    {
+      "mid": "M17",
+      "gid": "G6"
+    },
+    {
+      "mid": "M17",
+      "gid": "G7"
+    },
+    {
+      "mid": "M17",
+      "gid": "G8"
+    },
+    {
+      "mid": "M17",
+      "gid": "G9"
+    },
+    {
+      "mid": "M17",
+      "gid": "G10"
+    },
+    {
+      "mid": "M18",
+      "gid": "G11"
+    },
+    {
+      "mid": "M18",
+      "gid": "G12"
+    },
+    {
+      "mid": "M18",
+      "gid": "G13"
+    },
+    {
+      "mid": "M18",
+      "gid": "G14"
+    }
+  ],
+  "guidance_construct": [
+    {
+      "gid": "G1",
+      "cid": "C8"
+    },
+    {
+      "gid": "G2",
+      "cid": "C8"
+    },
+    {
+      "gid": "G3",
+      "cid": "C8"
+    },
+    {
+      "gid": "G4",
+      "cid": "C8"
+    },
+    {
+      "gid": "G5",
+      "cid": "C8"
+    },
+    {
+      "gid": "G6",
+      "cid": "C9"
+    },
+    {
+      "gid": "G7",
+      "cid": "C9"
+    },
+    {
+      "gid": "G8",
+      "cid": "C9"
+    },
+    {
+      "gid": "G9",
+      "cid": "C9"
+    },
+    {
+      "gid": "G10",
+      "cid": "C9"
+    },
+    {
+      "gid": "G11",
+      "cid": "C10"
+    },
+    {
+      "gid": "G12",
+      "cid": "C10"
+    },
+    {
+      "gid": "G13",
+      "cid": "C10"
+    },
+    {
+      "gid": "G14",
+      "cid": "C10"
+    }
+  ],
+  "published_pages": [
+    {
+      "id": "P01",
+      "slug": "2026-10-11-clean-tier-label",
+      "path": "/home/ryan/antemuse/public/lab/2026-10-11-clean-tier-label/index.html",
+      "sha256": "114bd643468ffb1b040b72f8b7e0a9340ea63d98aaf71fc90b6ffa72a7cce554",
+      "chars": 3736,
+      "n_claims": 3
+    },
+    {
+      "id": "P02",
+      "slug": "2026-10-11-edit-study-buzzwords",
+      "path": "/home/ryan/antemuse/public/lab/2026-10-11-edit-study-buzzwords/index.html",
+      "sha256": "d65271a7cbb124839ca87cb8bfeb982795a32dcbb7b9fd6de4c34871cf0f4b92",
+      "chars": 4864,
+      "n_claims": 1
+    },
+    {
+      "id": "P03",
+      "slug": "2026-10-11-edit-study-checklist",
+      "path": "/home/ryan/antemuse/public/lab/2026-10-11-edit-study-checklist/index.html",
+      "sha256": "30175f74248b105090ab0618fc7d56d274d1189b1e918c9dbf5bad5d4297de9f",
+      "chars": 3175,
+      "n_claims": 1
+    },
+    {
+      "id": "P04",
+      "slug": "2026-10-11-verdict-direction-gloss",
+      "path": "/home/ryan/antemuse/public/lab/2026-10-11-verdict-direction-gloss/index.html",
+      "sha256": "c1420fa9f8fe532b70c02d3e4594191d84b8d268b99e710464ce3777931e5efd",
+      "chars": 3534,
+      "n_claims": 2
+    },
+    {
+      "id": "P05",
+      "slug": "2026-10-10-slop-likeness-label",
+      "path": "/home/ryan/antemuse/public/lab/2026-10-10-slop-likeness-label/index.html",
+      "sha256": "28ecc157f36506c2620876d5331a89358e6bed4ce3911b977ed0e47d13a1f721",
+      "chars": 4268,
+      "n_claims": 0
+    },
+    {
+      "id": "P06",
+      "slug": "2026-10-10-wordgate-digits",
+      "path": "/home/ryan/antemuse/public/lab/2026-10-10-wordgate-digits/index.html",
+      "sha256": "c00afb4f2a8221c7ef2a149d1b21decc3669423dc6a94460f55920429c36be22",
+      "chars": 2191,
+      "n_claims": 0
+    },
+    {
+      "id": "P07",
+      "slug": "2026-10-11-antemuse-assets-binding",
+      "path": "/home/ryan/antemuse/public/lab/2026-10-11-antemuse-assets-binding/index.html",
+      "sha256": "d9b893deff26e418c7dd5588605166ba69f28422ea548981c99faccb292e1fa2",
+      "chars": 5381,
+      "n_claims": 0
+    },
+    {
+      "id": "P08",
+      "slug": "2026-10-11-antemuse-assets-miss",
+      "path": "/home/ryan/antemuse/public/lab/2026-10-11-antemuse-assets-miss/index.html",
+      "sha256": "bee23fe7c71b272d54f078e7e141f5390919bd6454451d96bf3ef131253b8c34",
+      "chars": 5388,
+      "n_claims": 0
+    }
+  ],
+  "claim_findings": [
+    {
+      "id": "P01-F01",
+      "page": "P01",
+      "kind": "inflation",
+      "span": "leverage",
+      "rule": "claim:inflation",
+      "axis": "published_copy"
+    },
+    {
+      "id": "P01-F02",
+      "page": "P01",
+      "kind": "inflation",
+      "span": "synergies",
+      "rule": "claim:inflation",
+      "axis": "published_copy"
+    },
+    {
+      "id": "P01-F03",
+      "page": "P01",
+      "kind": "inflation",
+      "span": "unlock",
+      "rule": "claim:inflation",
+      "axis": "published_copy"
+    },
+    {
+      "id": "P02-F01",
+      "page": "P02",
+      "kind": "inflation",
+      "span": "leverage",
+      "rule": "claim:inflation",
+      "axis": "published_copy"
+    },
+    {
+      "id": "P03-F01",
+      "page": "P03",
+      "kind": "inflation",
+      "span": "leverage",
+      "rule": "claim:inflation",
+      "axis": "published_copy"
+    },
+    {
+      "id": "P04-F01",
+      "page": "P04",
+      "kind": "inflation",
+      "span": "leverage",
+      "rule": "claim:inflation",
+      "axis": "published_copy"
+    },
+    {
+      "id": "P04-F02",
+      "page": "P04",
+      "kind": "inflation",
+      "span": "synergy",
+      "rule": "claim:inflation",
+      "axis": "published_copy"
+    }
+  ],
+  "published_page_finding": [
+    {
+      "pid": "P01",
+      "fid": "P01-F01"
+    },
+    {
+      "pid": "P01",
+      "fid": "P01-F02"
+    },
+    {
+      "pid": "P01",
+      "fid": "P01-F03"
+    },
+    {
+      "pid": "P02",
+      "fid": "P02-F01"
+    },
+    {
+      "pid": "P03",
+      "fid": "P03-F01"
+    },
+    {
+      "pid": "P04",
+      "fid": "P04-F01"
+    },
+    {
+      "pid": "P04",
+      "fid": "P04-F02"
+    }
+  ],
+  "claim_finding_construct": [
+    {
+      "fid": "P01-F01",
+      "cid": "C9"
+    },
+    {
+      "fid": "P01-F02",
+      "cid": "C9"
+    },
+    {
+      "fid": "P01-F03",
+      "cid": "C9"
+    },
+    {
+      "fid": "P02-F01",
+      "cid": "C9"
+    },
+    {
+      "fid": "P03-F01",
+      "cid": "C9"
+    },
+    {
+      "fid": "P04-F01",
+      "cid": "C9"
+    },
+    {
+      "fid": "P04-F02",
+      "cid": "C9"
+    }
+  ],
+  "published_page_method": [
+    {
+      "pid": "P01",
+      "mid": "M17"
+    },
+    {
+      "pid": "P02",
+      "mid": "M17"
+    },
+    {
+      "pid": "P03",
+      "mid": "M17"
+    },
+    {
+      "pid": "P04",
+      "mid": "M17"
+    },
+    {
+      "pid": "P05",
+      "mid": "M17"
+    },
+    {
+      "pid": "P06",
+      "mid": "M17"
+    },
+    {
+      "pid": "P07",
+      "mid": "M17"
+    },
+    {
+      "pid": "P08",
+      "mid": "M17"
+    }
+  ]
+}

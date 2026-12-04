@@ -1,0 +1,260 @@
+[
+  {
+    "edges": 23,
+    "relationship": "ABSTAINS_ON",
+    "source": "Method",
+    "target": "OutOfScope"
+  },
+  {
+    "edges": 40,
+    "relationship": "ADDRESSES",
+    "source": "Method",
+    "target": "Pattern"
+  },
+  {
+    "edges": 5,
+    "relationship": "ANSWERED_WITH",
+    "source": "Run",
+    "target": "RunAnswer"
+  },
+  {
+    "edges": 13,
+    "relationship": "APPLIES_GUIDANCE",
+    "source": "RunFinding",
+    "target": "GuidanceRule"
+  },
+  {
+    "edges": 14,
+    "relationship": "APPLIES_TO",
+    "source": "GuidanceRule",
+    "target": "Construct"
+  },
+  {
+    "edges": 2,
+    "relationship": "AUDIT_ABSTAINS_FOR",
+    "source": "Audit",
+    "target": "Construct"
+  },
+  {
+    "edges": 3,
+    "relationship": "AUDIT_DOCUMENTED_IN",
+    "source": "Audit",
+    "target": "Document"
+  },
+  {
+    "edges": 7,
+    "relationship": "BINDS_RULE",
+    "source": "Method",
+    "target": "DetectorRule"
+  },
+  {
+    "edges": 3,
+    "relationship": "CHECKED_BY",
+    "source": "Revision",
+    "target": "ImprovementCheck"
+  },
+  {
+    "edges": 77,
+    "relationship": "CITED_PRECEDENT",
+    "source": "Pattern",
+    "target": "Precedent"
+  },
+  {
+    "edges": 7,
+    "relationship": "CLAIM_ON_CONSTRUCT",
+    "source": "ClaimFinding",
+    "target": "Construct"
+  },
+  {
+    "edges": 1,
+    "relationship": "CONSTRUCT_ABSTAINS_ON",
+    "source": "Construct",
+    "target": "OutOfScope"
+  },
+  {
+    "edges": 7,
+    "relationship": "DECLARES_ABSTENTION",
+    "source": "Example",
+    "target": "OutOfScope"
+  },
+  {
+    "edges": 5,
+    "relationship": "DERIVES_FROM",
+    "source": "DetectorRule",
+    "target": "Pattern"
+  },
+  {
+    "edges": 18,
+    "relationship": "DOCUMENTED_IN",
+    "source": "Method",
+    "target": "WikiPage"
+  },
+  {
+    "edges": 9,
+    "relationship": "DOCUMENTED_IN_DOC",
+    "source": "Method",
+    "target": "Document"
+  },
+  {
+    "edges": 8,
+    "relationship": "EVALUATED_BY",
+    "source": "PublishedPage",
+    "target": "Method"
+  },
+  {
+    "edges": 57,
+    "relationship": "EVIDENCED_BY",
+    "source": "Method",
+    "target": "Source"
+  },
+  {
+    "edges": 5,
+    "relationship": "EXECUTED_WITH_METHOD",
+    "source": "Run",
+    "target": "Method"
+  },
+  {
+    "edges": 5,
+    "relationship": "FILLS",
+    "source": "RunAnswer",
+    "target": "RunFinding"
+  },
+  {
+    "edges": 4,
+    "relationship": "GUARDED_BY",
+    "source": "DetectorRule",
+    "target": "Pattern"
+  },
+  {
+    "edges": 9,
+    "relationship": "HAS_AUDIT_FINDING",
+    "source": "Audit",
+    "target": "AuditFinding"
+  },
+  {
+    "edges": 7,
+    "relationship": "HAS_CLAIM_FINDING",
+    "source": "PublishedPage",
+    "target": "ClaimFinding"
+  },
+  {
+    "edges": 22,
+    "relationship": "HAS_FINDING",
+    "source": "Example",
+    "target": "Finding"
+  },
+  {
+    "edges": 13,
+    "relationship": "HAS_RUN_FINDING",
+    "source": "Run",
+    "target": "RunFinding"
+  },
+  {
+    "edges": 3,
+    "relationship": "IMPLEMENTS",
+    "source": "Detector",
+    "target": "Method"
+  },
+  {
+    "edges": 6,
+    "relationship": "INTERROGATES",
+    "source": "Query",
+    "target": "Construct"
+  },
+  {
+    "edges": 59,
+    "relationship": "LIMITED_BY",
+    "source": "Method",
+    "target": "Limit"
+  },
+  {
+    "edges": 3,
+    "relationship": "MAPS_TO",
+    "source": "Axis",
+    "target": "Construct"
+  },
+  {
+    "edges": 13,
+    "relationship": "MARKETED_AS",
+    "source": "Method",
+    "target": "Construct"
+  },
+  {
+    "edges": 16,
+    "relationship": "MEASURES",
+    "source": "Method",
+    "target": "Construct"
+  },
+  {
+    "edges": 28,
+    "relationship": "ON_AXIS",
+    "source": "Pattern",
+    "target": "Axis"
+  },
+  {
+    "edges": 22,
+    "relationship": "ON_CONSTRUCT",
+    "source": "Finding",
+    "target": "Construct"
+  },
+  {
+    "edges": 1,
+    "relationship": "PART_OF",
+    "source": "Construct",
+    "target": "Construct"
+  },
+  {
+    "edges": 22,
+    "relationship": "PRODUCED_BY",
+    "source": "Finding",
+    "target": "Method"
+  },
+  {
+    "edges": 4,
+    "relationship": "PUBLISHES",
+    "source": "Deployment",
+    "target": "Document"
+  },
+  {
+    "edges": 5,
+    "relationship": "RECORDED_IN",
+    "source": "Run",
+    "target": "Document"
+  },
+  {
+    "edges": 157,
+    "relationship": "REPORTED_BY",
+    "source": "Source",
+    "target": "ResearchStream"
+  },
+  {
+    "edges": 24,
+    "relationship": "REQUIRES",
+    "source": "Method",
+    "target": "Assumption"
+  },
+  {
+    "edges": 3,
+    "relationship": "REVISED_AS",
+    "source": "Run",
+    "target": "Revision"
+  },
+  {
+    "edges": 14,
+    "relationship": "USES_GUIDANCE",
+    "source": "Method",
+    "target": "GuidanceRule"
+  },
+  {
+    "edges": 11,
+    "relationship": "USES_METHOD",
+    "source": "Query",
+    "target": "Method"
+  },
+  {
+    "edges": 125,
+    "relationship": "USES_RULE",
+    "source": "Method",
+    "target": "DetectorRule"
+  }
+]

@@ -1,0 +1,39 @@
+<p>Verdict: Corporateslop is an English-only checker that never says so. If
+you write in Chinese, Japanese, Korean, Russian, or Arabic, the page will
+tell you your text is too short, and there is no amount of text you can add
+that will ever be counted as long enough. That is not a length problem you
+can fix; it is a wall with a polite sign on it.</p>
+
+<p>The test: five ordinary pieces of corporate prose, one in each language,
+each 97 to 197 characters of unremarkable business writing — the kind of
+"please review and send your feedback by end of week" note that any office
+produces daily. Each paste was run through the live site's checker exactly
+as it was written.</p>
+
+<p>The result: all five are rejected at the door with the message "Add a bit
+more text (20+ words) and try again." Behind that same door, the server
+happily scores every one of them: Chinese 43, Japanese 41, Korean 40,
+Arabic 39, Russian 33 out of 100 — real, ordinary, mid-band scores. The
+checker can score your email; it simply refuses to let you find out.</p>
+
+<p>Why it happens: the page decides "is this long enough" by counting words
+with a pattern that only recognizes plain English letters and digits. Every
+other writing system counts as zero words — zero, not "few". Zero is below
+the 20-word floor, so the request never leaves the page. The word "English"
+does not appear on the home page, in the checker's code, or in the privacy
+policy. There is no disclosure anywhere.</p>
+
+<p>One honest limit on the finding, because a wall should be measured before
+it is called a wall: languages written in the Latin alphabet are not
+blocked. French, Spanish, and German memos pass the gate, even though the
+same counter chops accented words into fragments ("réunion" counts as two
+fragments). That glitch inflates the count, which only makes the gate
+easier to pass — so the harm lands on one group only: readers whose script
+is not Latin. For them the refusal is total and the reason is hidden.</p>
+
+<p>What this costs, in human terms: a non-English writer pastes a real
+memo, gets told to write more, gets told it again when they write more, and
+has no way to learn the problem is that the tool does not read their
+language. The cheapest fix is the honest one: one line of copy — "English
+text only, for now." A better fix is to count words by script instead of by
+ASCII. Both are smaller than the trust the current page quietly spends.</p>

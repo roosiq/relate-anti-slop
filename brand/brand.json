@@ -1,0 +1,56 @@
+{
+  "name": "anti-slop",
+  "wordmark": "anti-slop",
+  "working_label": "relate-anti-slop",
+  "status": "OWNER DECIDED — 2026-12-04",
+  "decided_by": "owner",
+  "decision_date": "2026-12-04",
+  "superseded_name_archive": "brand/assets/_superseded-name/README.md",
+  "name_decision": "Owner decision 2026-12-04: the product is named anti-slop. The earlier bracketed proposal is superseded and archived as a record, not for use. Wordmark is generated from this file only; change `name` and `wordmark` here and re-run build_brand_assets.py to rename everything.",
+  "tagline": "Cut the slop. Keep the facts.",
+  "one_liner": "Run the check on the file you are writing, from an agent command or skill contract. anti-slop flags the slop: inflated numbers, buzzwords like leverage and seamless, empty slogans. It asks one plain question for each line. You cut the filler; the facts stay yours. It runs offline from a checkout and never fills in facts for you.",
+  "voice": "Talk about slop the way people do: filler, generic, soulless, AI tells, cut the slop, keep the facts, you keep final cut. Place the check inside the writing loop - a file you are editing, an agent command or skill contract, before the draft ships. Never put it behind a web form. Do not make abstentions the headline.",
+  "job_to_be_done": "When I am writing a page and it starts to read like generic AI slop, I want a check I can run on the file from my agent, pointing at the exact filler lines, so I can cut them before the draft ships.",
+  "method": "Jobs-to-be-Done (Christensen et al., Competing Against Luck, 2016; Moesta's four forces), with the anti-slop rule refusing the first five obvious names.",
+  "visual_direction": "shadcn/ui dark conventions + distorted flowing imagery (procedural flow-field plates and an feTurbulence/feDisplacementMap SVG). Dark is the brand; there is no light theme.",
+  "direction_source": "Owner correction, 2026-12-03: 'Brand should be shadcn dark with distorted flowing imagery'. The earlier light/geometric direction is superseded and archived under brand/assets/_superseded-light/.",
+  "refused_first_five": ["Unslop", "SlopCheck", "ClaimCheck", "AntiSlop", "Evidence"],
+  "alternatives": [
+    {
+      "name": "Burden of Proof",
+      "rationale": "A legal term for the obligation to support a claim. Ties back to the reader-burden work and puts the obligation on the writer.",
+      "tradeoff": "Longer, formal, and a common phrase that is hard to own. No product collision found in the live gallery."
+    },
+    {
+      "name": "Voucher",
+      "rationale": "Bookkeeping term for the document that evidences a figure. Concrete, domain-foreign, short.",
+      "tradeoff": "Also means a discount coupon, which is the wrong reading. No product collision found in the live gallery."
+    }
+  ],
+  "prohibited_claims": [
+    "detects AI",
+    "knows who wrote it",
+    "private by design",
+    "accuracy guarantee",
+    "100%",
+    "hosted service",
+    "signup",
+    "pricing",
+    "customers",
+    "uptime or SLA",
+    "certifications",
+    "value created score"
+  ],
+  "verified_facts": [
+    "Offline, read-only at runtime; no network required.",
+    "Flags five claim shapes with deterministic, hand-curated lexicons.",
+    "Fixes are loaded from GuidanceRule nodes in a persistent Relate graph.",
+    "Explicitly abstains on authorship probability, factual truth and value created.",
+    "Accuracy against human-resolved outcomes is null / untested."
+  ],
+  "open_decisions": [
+    "Domain and trademark availability (NOT checked).",
+    "Target repository / domain for the informational website.",
+    "Publication: public repo, relate topic tag, Devpost submission."
+  ]
+}

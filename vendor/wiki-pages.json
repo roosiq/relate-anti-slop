@@ -1,0 +1,29 @@
+{
+  "pages": [
+    "01-what-is-slop.md",
+    "02-why-anti-slop-is-hard.md",
+    "03-method-map.md",
+    "04-detection-statistical.md",
+    "05-detection-products.md",
+    "06-detection-failures.md",
+    "07-watermarking.md",
+    "08-provenance.md",
+    "09-regulation.md",
+    "10-search-platforms.md",
+    "11-community-policy.md",
+    "12-code-and-oss.md",
+    "13-media-slop.md",
+    "14-workslop.md",
+    "15-plain-language.md",
+    "16-slop-likeness-scoring.md",
+    "17-evaluation-and-abstention.md",
+    "18-practitioner-playbook.md",
+    "19-gaps-and-open-questions.md",
+    "20-supplementary-findings.md",
+    "Glossary.md",
+    "Home.md",
+    "Methodology.md",
+    "Sources.md"
+  ],
+  "source": "/home/ryan/slop-wiki/wiki (filenames only; content not shipped)"
+}

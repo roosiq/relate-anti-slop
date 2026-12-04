@@ -1,0 +1,35 @@
+{
+  "question": "correlation of slop content to value created",
+  "n_examples": 26,
+  "unit_of_resolution": "per-document outcome",
+  "measurements": {
+    "r_slop_vs_definitional_value_proxy": -0.8107,
+    "interpretation": "tautological: value proxy built from the same feature family as the slop score",
+    "r_slop_vs_independent_text_axis": 0.2639,
+    "receiver_burden_by_research_axis": {
+      "reader_burden": {
+        "n": 14,
+        "mean": 7.71
+      },
+      "slop_not_burden": {
+        "n": 9,
+        "mean": 6.22
+      },
+      "clear_control": {
+        "n": 3,
+        "mean": 9
+      }
+    }
+  },
+  "value_created_correlation": null,
+  "result": "untested",
+  "untested_reason": "No resolved outcomes. No human-resolved value verdicts, no (draft, intent, outcome) triples, no held-out source-diverse corpus, no predeclared abstention. Research axis labels are classifications, not outcomes. Per the provenance-grounded-detection gate, a numeric placeholder would fabricate evidence.",
+  "data_required": [
+    ">=2,000 provenance-backed (draft, stated intent, resolved outcome) instances",
+    "held-out source-diverse calibration",
+    "protected final evaluation set",
+    "predeclared abstention states",
+    "a value measure independent of the text features that define slop"
+  ],
+  "note": "Two auto-derived text scores correlated on unlabeled text is a pseudo-label correlation, not improvement evidence."
+}

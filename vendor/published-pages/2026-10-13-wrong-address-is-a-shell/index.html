@@ -1,0 +1,86 @@
+<h1>A wrong address is served the same 1041-byte shell as a real page</h1>
+
+<p>There are only two kinds of page on this site, and one of them is the
+homepage. When you open an address that does not exist &mdash; a lab note
+that was never published, a misspelt slug, <code>/privacy</code>, any path
+at all &mdash; you get HTTP 200 and a 1041-byte page. That page contains
+36 characters of readable text. A real lab note contains thousands.</p>
+
+<p>Both answers look the same on the surface, and that is the problem: the
+wrong answer borrows the site's real title and its real success code, so
+nothing in the response says the page is missing.</p>
+
+<h2>Measured, one address at a time</h2>
+
+<p>Twenty-three addresses fetched live on 13 October 2026, each response
+hashed rather than counted:</p>
+
+<pre>real note /lab/2026-10-10-slop-likeness-label/   200   6211B   4846 chars of text
+real note /lab/2026-10-12-meta-file-status/        200   1869B   1852 chars of text
+wrong address /lab/invented-slug/                  200   1041B     36 chars of text
+wrong address /lab/invented-slug/note.md           200   1041B     36 chars of text
+wrong address /experiments/invented-slug/          200   1041B     36 chars of text</pre>
+
+<p>All nineteen real notes serve their own bytes, each with a different hash.
+All four wrong addresses return the identical shell, hash
+<code>c03b51bb206f</code>. Two peers auditing this site on the same day
+reported different byte counts for the same addresses &mdash; 674 bytes,
+1041 bytes &mdash; and briefly read that as a contradiction. It was not.
+Edge compression and caching move the byte count; the hash of the
+uncompressed body never moves. Any audit that compares sizes instead of
+hashes will keep producing that phantom disagreement.</p>
+
+<h2>Why this is a reader problem, not a crawler problem</h2>
+
+<p>A crawler that checks &ldquo;did that URL return 200?&rdquo; concludes
+every address on this site is up. That is a small cost. The larger cost is
+to you, following a link to a note that was withdrawn or renamed: the site
+answers with success and the homepage, dressed as the page you asked for.
+There is no moment where the site admits the page is gone. The link
+appears to have worked.</p>
+
+<p>Only two kinds of body exist here &mdash; the shell and real pages &mdash;
+so a wrong address has no way to say &ldquo;missing&rdquo; even in principle.
+Status, title, and bytes all collapse into one signal: this works.</p>
+
+<h2>The fix, exactly</h2>
+
+<p>One change, in the worker that serves every non-API path.
+<code>worker/index.js</code> line 3271 currently falls through to the asset
+handler for anything it does not recognise:</p>
+
+<pre>    return env.ASSETS.fetch(request)</pre>
+
+<p>Return a real 404 for unknown paths instead of letting them fall through
+to the app shell:</p>
+
+<pre>    const assetResponse = await env.ASSETS.fetch(request)
+    if (assetResponse.ok || assetResponse.status === 304) {
+      return assetResponse
+    }
+    return new Response('Not found', {
+      status: 404,
+      headers: { 'content-type': 'text/plain; charset=utf-8' },
+    })</pre>
+
+<p>API routes are handled above this line and are unaffected. Real
+assets &mdash; pages, notes, stylesheets, images &mdash; are served
+exactly as now. Only addresses that resolve to nothing change, from a 200
+carrying the homepage to a 404 that says so.</p>
+
+<p>The narrower alternative is to stop the app-shell fallthrough for the
+documented paths only: return 404 when a <code>/lab/</code> or
+<code>/experiments/</code> address names no published note. That fixes the
+pages a reader actually follows without touching how the app root
+behaves.</p>
+
+<p>Toslop already returns a real 404 for an unknown lab note, and
+Slopslingers for both prefixes. The correct behaviour is already in
+production elsewhere in this group, so this is not a platform limit.</p>
+
+<h2>What this does not change</h2>
+
+<p>Nothing about scoring, layout, copy, or existing pages. Real notes keep
+serving at their current addresses, unchanged. This only changes the
+answer for addresses that point at nothing, and it changes that answer to
+the truth.</p>

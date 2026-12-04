@@ -1,0 +1,24 @@
+[
+  {
+    "executable": false,
+    "limits": [
+      "Human review is still required",
+      "Systematic bias against non-native English writers",
+      "No independent effectiveness measurement",
+      "Commercial vendors market ~99% accuracy while independent evaluations show fragility",
+      "Paraphrase attacks collapse detection (DIPPER: DetectGPT 70.3% to 4.6% at 1% FPR)",
+      "Cannot prove authorship"
+    ],
+    "method": "Commercial AI detectors"
+  },
+  {
+    "executable": false,
+    "limits": [
+      "No independent effectiveness measurement",
+      "Needs labelled ground truth",
+      "Paraphrase attacks collapse detection (DIPPER: DetectGPT 70.3% to 4.6% at 1% FPR)",
+      "Cannot prove authorship"
+    ],
+    "method": "Statistical / zero-shot text detection"
+  }
+]

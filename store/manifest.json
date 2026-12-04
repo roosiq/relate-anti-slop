@@ -1,0 +1,1294 @@
+{
+  "format_version": 5,
+  "next_node_id": 816,
+  "next_rel_id": 880,
+  "checkpoint_lsn": 131,
+  "commit_ts": 131,
+  "node_parts": [
+    {
+      "path": "nodes/0-262144-ae26491e17d07751771563b03a90c7f1.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 816,
+      "bytes": 96411
+    }
+  ],
+  "rel_parts": [
+    {
+      "path": "relationships/0-262144-b725b1fd8a0ccb6e4143bb11850393b1.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 880,
+      "bytes": 11994
+    }
+  ],
+  "bytes_per_node": 118.15073529411765,
+  "bytes_per_rel": 13.629545454545454,
+  "codec": "parquet",
+  "indexes": [
+    {
+      "name": "idx_assumption_id",
+      "label": "Assumption",
+      "property": "id"
+    },
+    {
+      "name": "idx_audit_id",
+      "label": "Audit",
+      "property": "id"
+    },
+    {
+      "name": "idx_auditfinding_id",
+      "label": "AuditFinding",
+      "property": "id"
+    },
+    {
+      "name": "idx_axis_id",
+      "label": "Axis",
+      "property": "id"
+    },
+    {
+      "name": "idx_claimfinding_id",
+      "label": "ClaimFinding",
+      "property": "id"
+    },
+    {
+      "name": "idx_construct_id",
+      "label": "Construct",
+      "property": "id"
+    },
+    {
+      "name": "idx_deployment_id",
+      "label": "Deployment",
+      "property": "id"
+    },
+    {
+      "name": "idx_detector_id",
+      "label": "Detector",
+      "property": "id"
+    },
+    {
+      "name": "idx_detectorrule_id",
+      "label": "DetectorRule",
+      "property": "id"
+    },
+    {
+      "name": "idx_document_id",
+      "label": "Document",
+      "property": "id"
+    },
+    {
+      "name": "idx_example_id",
+      "label": "Example",
+      "property": "id"
+    },
+    {
+      "name": "idx_finding_id",
+      "label": "Finding",
+      "property": "id"
+    },
+    {
+      "name": "idx_guidancerule_id",
+      "label": "GuidanceRule",
+      "property": "id"
+    },
+    {
+      "name": "idx_improvementcheck_id",
+      "label": "ImprovementCheck",
+      "property": "id"
+    },
+    {
+      "name": "idx_limit_id",
+      "label": "Limit",
+      "property": "id"
+    },
+    {
+      "name": "idx_method_id",
+      "label": "Method",
+      "property": "id"
+    },
+    {
+      "name": "idx_outofscope_id",
+      "label": "OutOfScope",
+      "property": "id"
+    },
+    {
+      "name": "idx_pattern_id",
+      "label": "Pattern",
+      "property": "id"
+    },
+    {
+      "name": "idx_precedent_id",
+      "label": "Precedent",
+      "property": "id"
+    },
+    {
+      "name": "idx_publishedpage_id",
+      "label": "PublishedPage",
+      "property": "id"
+    },
+    {
+      "name": "idx_query_id",
+      "label": "Query",
+      "property": "id"
+    },
+    {
+      "name": "idx_researchstream_id",
+      "label": "ResearchStream",
+      "property": "id"
+    },
+    {
+      "name": "idx_revision_id",
+      "label": "Revision",
+      "property": "id"
+    },
+    {
+      "name": "idx_run_id",
+      "label": "Run",
+      "property": "id"
+    },
+    {
+      "name": "idx_runanswer_id",
+      "label": "RunAnswer",
+      "property": "id"
+    },
+    {
+      "name": "idx_runfinding_id",
+      "label": "RunFinding",
+      "property": "id"
+    },
+    {
+      "name": "idx_source_id",
+      "label": "Source",
+      "property": "id"
+    },
+    {
+      "name": "idx_wikipage_id",
+      "label": "WikiPage",
+      "property": "id"
+    },
+    {
+      "name": "uniq_assumption_uid",
+      "label": "Assumption",
+      "property": "uid#RANGE#uniq_assumption_uid"
+    },
+    {
+      "name": "uniq_audit_uid",
+      "label": "Audit",
+      "property": "uid#RANGE#uniq_audit_uid"
+    },
+    {
+      "name": "uniq_auditfinding_uid",
+      "label": "AuditFinding",
+      "property": "uid#RANGE#uniq_auditfinding_uid"
+    },
+    {
+      "name": "uniq_axis_uid",
+      "label": "Axis",
+      "property": "uid#RANGE#uniq_axis_uid"
+    },
+    {
+      "name": "uniq_claimfinding_uid",
+      "label": "ClaimFinding",
+      "property": "uid#RANGE#uniq_claimfinding_uid"
+    },
+    {
+      "name": "uniq_construct_uid",
+      "label": "Construct",
+      "property": "uid#RANGE#uniq_construct_uid"
+    },
+    {
+      "name": "uniq_deployment_uid",
+      "label": "Deployment",
+      "property": "uid#RANGE#uniq_deployment_uid"
+    },
+    {
+      "name": "uniq_detector_uid",
+      "label": "Detector",
+      "property": "uid#RANGE#uniq_detector_uid"
+    },
+    {
+      "name": "uniq_detectorrule_uid",
+      "label": "DetectorRule",
+      "property": "uid#RANGE#uniq_detectorrule_uid"
+    },
+    {
+      "name": "uniq_document_uid",
+      "label": "Document",
+      "property": "uid#RANGE#uniq_document_uid"
+    },
+    {
+      "name": "uniq_example_uid",
+      "label": "Example",
+      "property": "uid#RANGE#uniq_example_uid"
+    },
+    {
+      "name": "uniq_finding_uid",
+      "label": "Finding",
+      "property": "uid#RANGE#uniq_finding_uid"
+    },
+    {
+      "name": "uniq_guidancerule_uid",
+      "label": "GuidanceRule",
+      "property": "uid#RANGE#uniq_guidancerule_uid"
+    },
+    {
+      "name": "uniq_improvementcheck_uid",
+      "label": "ImprovementCheck",
+      "property": "uid#RANGE#uniq_improvementcheck_uid"
+    },
+    {
+      "name": "uniq_limit_uid",
+      "label": "Limit",
+      "property": "uid#RANGE#uniq_limit_uid"
+    },
+    {
+      "name": "uniq_method_uid",
+      "label": "Method",
+      "property": "uid#RANGE#uniq_method_uid"
+    },
+    {
+      "name": "uniq_outofscope_uid",
+      "label": "OutOfScope",
+      "property": "uid#RANGE#uniq_outofscope_uid"
+    },
+    {
+      "name": "uniq_pattern_uid",
+      "label": "Pattern",
+      "property": "uid#RANGE#uniq_pattern_uid"
+    },
+    {
+      "name": "uniq_precedent_uid",
+      "label": "Precedent",
+      "property": "uid#RANGE#uniq_precedent_uid"
+    },
+    {
+      "name": "uniq_publishedpage_uid",
+      "label": "PublishedPage",
+      "property": "uid#RANGE#uniq_publishedpage_uid"
+    },
+    {
+      "name": "uniq_query_uid",
+      "label": "Query",
+      "property": "uid#RANGE#uniq_query_uid"
+    },
+    {
+      "name": "uniq_researchstream_uid",
+      "label": "ResearchStream",
+      "property": "uid#RANGE#uniq_researchstream_uid"
+    },
+    {
+      "name": "uniq_revision_uid",
+      "label": "Revision",
+      "property": "uid#RANGE#uniq_revision_uid"
+    },
+    {
+      "name": "uniq_run_uid",
+      "label": "Run",
+      "property": "uid#RANGE#uniq_run_uid"
+    },
+    {
+      "name": "uniq_runanswer_uid",
+      "label": "RunAnswer",
+      "property": "uid#RANGE#uniq_runanswer_uid"
+    },
+    {
+      "name": "uniq_runfinding_uid",
+      "label": "RunFinding",
+      "property": "uid#RANGE#uniq_runfinding_uid"
+    },
+    {
+      "name": "uniq_source_uid",
+      "label": "Source",
+      "property": "uid#RANGE#uniq_source_uid"
+    },
+    {
+      "name": "uniq_wikipage_uid",
+      "label": "WikiPage",
+      "property": "uid#RANGE#uniq_wikipage_uid"
+    }
+  ],
+  "constraints": [
+    {
+      "name": "uniq_assumption_uid",
+      "relationship": false,
+      "label": "Assumption",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_audit_uid",
+      "relationship": false,
+      "label": "Audit",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_auditfinding_uid",
+      "relationship": false,
+      "label": "AuditFinding",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_axis_uid",
+      "relationship": false,
+      "label": "Axis",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_claimfinding_uid",
+      "relationship": false,
+      "label": "ClaimFinding",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_construct_uid",
+      "relationship": false,
+      "label": "Construct",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_deployment_uid",
+      "relationship": false,
+      "label": "Deployment",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_detector_uid",
+      "relationship": false,
+      "label": "Detector",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_detectorrule_uid",
+      "relationship": false,
+      "label": "DetectorRule",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_document_uid",
+      "relationship": false,
+      "label": "Document",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_example_uid",
+      "relationship": false,
+      "label": "Example",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_finding_uid",
+      "relationship": false,
+      "label": "Finding",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_guidancerule_uid",
+      "relationship": false,
+      "label": "GuidanceRule",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_improvementcheck_uid",
+      "relationship": false,
+      "label": "ImprovementCheck",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_limit_uid",
+      "relationship": false,
+      "label": "Limit",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_method_uid",
+      "relationship": false,
+      "label": "Method",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_outofscope_uid",
+      "relationship": false,
+      "label": "OutOfScope",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_pattern_uid",
+      "relationship": false,
+      "label": "Pattern",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_precedent_uid",
+      "relationship": false,
+      "label": "Precedent",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_publishedpage_uid",
+      "relationship": false,
+      "label": "PublishedPage",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_query_uid",
+      "relationship": false,
+      "label": "Query",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_researchstream_uid",
+      "relationship": false,
+      "label": "ResearchStream",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_revision_uid",
+      "relationship": false,
+      "label": "Revision",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_run_uid",
+      "relationship": false,
+      "label": "Run",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_runanswer_uid",
+      "relationship": false,
+      "label": "RunAnswer",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_runfinding_uid",
+      "relationship": false,
+      "label": "RunFinding",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_source_uid",
+      "relationship": false,
+      "label": "Source",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    },
+    {
+      "name": "uniq_wikipage_uid",
+      "relationship": false,
+      "label": "WikiPage",
+      "properties": [
+        "uid"
+      ],
+      "kind": "unique",
+      "property_type": null
+    }
+  ],
+  "theater": {
+    "databases": {
+      "neo4j": [
+        25,
+        false
+      ],
+      "system": [
+        25,
+        false
+      ],
+      "system_ontologies": [
+        25,
+        false
+      ]
+    },
+    "index_details": {
+      "idx_assumption_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Assumption"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_audit_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Audit"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_auditfinding_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "AuditFinding"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_axis_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Axis"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_claimfinding_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "ClaimFinding"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_construct_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Construct"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_deployment_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Deployment"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_detector_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Detector"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_detectorrule_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "DetectorRule"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_document_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Document"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_example_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Example"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_finding_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Finding"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_guidancerule_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "GuidanceRule"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_improvementcheck_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "ImprovementCheck"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_limit_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Limit"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_method_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Method"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_outofscope_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "OutOfScope"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_pattern_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Pattern"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_precedent_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Precedent"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_publishedpage_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "PublishedPage"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_query_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Query"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_researchstream_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "ResearchStream"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_revision_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Revision"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_run_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Run"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_runanswer_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "RunAnswer"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_runfinding_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "RunFinding"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_source_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Source"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "idx_wikipage_id": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "WikiPage"
+        ],
+        "properties": [
+          "id"
+        ],
+        "with_properties": []
+      },
+      "uniq_assumption_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Assumption"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_audit_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Audit"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_auditfinding_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "AuditFinding"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_axis_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Axis"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_claimfinding_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "ClaimFinding"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_construct_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Construct"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_deployment_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Deployment"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_detector_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Detector"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_detectorrule_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "DetectorRule"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_document_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Document"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_example_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Example"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_finding_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Finding"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_guidancerule_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "GuidanceRule"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_improvementcheck_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "ImprovementCheck"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_limit_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Limit"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_method_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Method"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_outofscope_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "OutOfScope"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_pattern_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Pattern"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_precedent_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Precedent"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_publishedpage_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "PublishedPage"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_query_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Query"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_researchstream_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "ResearchStream"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_revision_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Revision"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_run_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Run"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_runanswer_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "RunAnswer"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_runfinding_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "RunFinding"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_source_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "Source"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      },
+      "uniq_wikipage_uid": {
+        "kind": "Range",
+        "relationship": false,
+        "labels": [
+          "WikiPage"
+        ],
+        "properties": [
+          "uid"
+        ],
+        "with_properties": []
+      }
+    },
+    "index_options": {
+      "idx_assumption_id": {},
+      "idx_audit_id": {},
+      "idx_auditfinding_id": {},
+      "idx_axis_id": {},
+      "idx_claimfinding_id": {},
+      "idx_construct_id": {},
+      "idx_deployment_id": {},
+      "idx_detector_id": {},
+      "idx_detectorrule_id": {},
+      "idx_document_id": {},
+      "idx_example_id": {},
+      "idx_finding_id": {},
+      "idx_guidancerule_id": {},
+      "idx_improvementcheck_id": {},
+      "idx_limit_id": {},
+      "idx_method_id": {},
+      "idx_outofscope_id": {},
+      "idx_pattern_id": {},
+      "idx_precedent_id": {},
+      "idx_publishedpage_id": {},
+      "idx_query_id": {},
+      "idx_researchstream_id": {},
+      "idx_revision_id": {},
+      "idx_run_id": {},
+      "idx_runanswer_id": {},
+      "idx_runfinding_id": {},
+      "idx_source_id": {},
+      "idx_wikipage_id": {},
+      "uniq_assumption_uid": {},
+      "uniq_audit_uid": {},
+      "uniq_auditfinding_uid": {},
+      "uniq_axis_uid": {},
+      "uniq_claimfinding_uid": {},
+      "uniq_construct_uid": {},
+      "uniq_deployment_uid": {},
+      "uniq_detector_uid": {},
+      "uniq_detectorrule_uid": {},
+      "uniq_document_uid": {},
+      "uniq_example_uid": {},
+      "uniq_finding_uid": {},
+      "uniq_guidancerule_uid": {},
+      "uniq_improvementcheck_uid": {},
+      "uniq_limit_uid": {},
+      "uniq_method_uid": {},
+      "uniq_outofscope_uid": {},
+      "uniq_pattern_uid": {},
+      "uniq_precedent_uid": {},
+      "uniq_publishedpage_uid": {},
+      "uniq_query_uid": {},
+      "uniq_researchstream_uid": {},
+      "uniq_revision_uid": {},
+      "uniq_run_uid": {},
+      "uniq_runanswer_uid": {},
+      "uniq_runfinding_uid": {},
+      "uniq_source_uid": {},
+      "uniq_wikipage_uid": {}
+    },
+    "graph_types": {},
+    "current_graph_type": {
+      "node_types": [],
+      "edge_types": [],
+      "constraints": [],
+      "drop_constraint_names": []
+    },
+    "derived_constraints": {}
+  },
+  "query_engine": "in-memory",
+  "write_engine": "local"
+}

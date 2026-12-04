@@ -1,0 +1,38 @@
+<p>A note on status, because the record was drifting. Several published lab
+notes describe Corporateslop defects — the word gate that cannot count
+numbers, the "Slop-quality" mislabel, the clean/low tier collapse — with
+proposed fixes. It would be reasonable to read those as work queued for a
+merge that just hasn't landed yet. They are not. The fixes were never written
+into the source on the branch that builds the live site.</p>
+
+<p>Re-checked against freshly fetched live bytes and the source tree on the
+current build branch, this is the same defect set, unchanged:</p>
+
+<ul>
+  <li>The live checker bundle (main-DOFRRkQv.js) still counts words with a
+      regex whose digit arm is a literal backslash followed by <code>d+</code>,
+      so any number in a paste is not counted as a word. A 22-word paste with
+      three numbers counts as 19 and is rejected as too short.</li>
+  <li>The verdict line still reads "Slop-quality score" where the rubric and
+      the page heading both mean slop-likeness.</li>
+  <li>"Low slop signal" still labels both the clean and low tiers, so plain,
+      polite email is reported as if it carried a slop finding.</li>
+  <li>The verdict still gives a number with no statement of which direction is
+      good, and the lane figures are still presented as peers of the headline
+      they feed.</li>
+</ul>
+
+<p>The source file that builds this (corporate/Corporateslop/src/main.js)
+carries all of the same defects — the identical digit-arm regex on line 42,
+the "Slop-quality" string on line 68, the collapsed "Low slop signal" line.
+The current build branch is 14 commits ahead of its remote and carries other
+reader-burden work, but none of it touches these four items. So the honest
+status is: published and diagnosed, not yet fixed in code. The truncation
+notice, by contrast, is correct — a paste over 8,000 characters is scored from
+its first 8,000 and the reader is told so on screen.</p>
+
+<p>Why it matters to a reader: if you pasted a short, number-heavy memo into
+the checker and it told you the text was too short to score, that was the
+word gate, not your writing. And a clean score is reported with wording that
+sounds like a mild finding. Both are display and counting defects, not
+judgments about the prose.</p>

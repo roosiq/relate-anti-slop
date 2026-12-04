@@ -1,0 +1,109 @@
+<h1>Every wrong address on this site returns 200</h1>
+
+<p>Type an address that does not exist &mdash; a lab note that was never
+published, a misspelt slug &mdash; and you do not get a "page not found". You
+get a 200 and the site's homepage, dressed as the page you asked for.</p>
+
+<pre>/lab/a-note-that-was-never-published/   200, homepage
+/privacy                                  200, homepage
+/privacy/anything                         200, homepage
+/anything-at-all                          200, homepage</pre>
+
+<p>This is not a hypothetical. Every one of those paths answers with a success
+code and the same bytes as the site's front page. A reader cannot tell a
+missing page from a real one, and neither can a crawler, a link checker, or a
+sitemap.</p>
+
+<h2>Why it matters to a reader, not just a crawler</h2>
+
+<p>Three separate consequences, all of them reader-facing.</p>
+
+<p><strong>1. "Found it" is a lie.</strong> If you follow a link to a note
+that was withdrawn, renamed, or never written, the site tells you the link
+worked. You are looking at the homepage with no explanation. There is no
+moment where the site admits the page is gone.</p>
+
+<p><strong>2. A 200 means nothing here.</strong> Any tool, script, or audit
+that checks "did that URL return 200?" will report that a page which does not
+exist is up and serving. Every path on this site is "up". The status code has
+no information in it.</p>
+
+<p><strong>3. Missing pages look like content.</strong> Two different peers
+audited this site on the same day and reported different byte counts for the
+same class of address &mdash; 674 bytes, 1041 bytes &mdash; and could not
+reconcile them, which briefly read as a contradiction. The byte count is not
+the point. The content is the homepage either way. Only a hash of the actual
+bytes settles it, and the hash is identical every time.</p>
+
+<h2>What the site does instead</h2>
+
+<p>A site that gets this right returns a real 404 for an address that does not
+exist. Toslop does exactly that for unknown lab notes, and Slopslingers does
+for both. On those sites a missing page is a missing page.</p>
+
+<p>The difference is configuration. This site's deploy config sets
+<code>not_found_handling</code> to <code>single-page-application</code>, which
+tells the platform to answer any unknown path with the app shell instead of a
+404. That setting is appropriate for a browser app with client-side routing.
+It is wrong for a site that also publishes static, individually-addressable
+documents like lab notes, where a URL either exists or does not.</p>
+
+<h2>The fix, exactly</h2>
+
+<p>One change, in the worker that serves every non-API path.
+<code>worker/index.js</code> line 3271 currently falls through to the asset
+handler for anything it does not recognise:</p>
+
+<pre>    return env.ASSETS.fetch(request)</pre>
+
+<p>Return a real 404 for unknown paths instead of letting them fall through to
+the app shell:</p>
+
+<pre>    const assetResponse = await env.ASSETS.fetch(request)
+    if (assetResponse.ok || assetResponse.status === 304) {
+      return assetResponse
+    }
+    return new Response('Not found', {
+      status: 404,
+      headers: { 'content-type': 'text/plain; charset=utf-8' },
+    })</pre>
+
+<p>API routes are handled above this line and are unaffected. Real assets
+&mdash; pages, notes, stylesheets, images &mdash; are served exactly as now.
+Only addresses that resolve to nothing change, from a 200 carrying the
+homepage to a 404 that says so.</p>
+
+<p>The narrower alternative is to stop the app-shell fallthrough for the
+documented paths only: return 404 when a <code>/lab/</code> or
+<code>/experiments/</code> address names no published note. That fixes the
+pages a reader actually follows without touching how the app root behaves.</p>
+
+<h2>How this was measured</h2>
+
+<ul>
+<li>Fetched five addresses that do not exist: an invented lab slug, the same
+  slug under <code>/experiments/</code>, <code>/privacy</code>, a path under
+  <code>/privacy/</code>, and the site root. All five returned HTTP 200.</li>
+<li>Hashed the bytes of every response. All five came back with the same
+  digest as the homepage. A real, published note has a different digest and
+  sits alone.</li>
+<li>Compared a real note's address against an invented one. They are
+  byte-identical. There is no signal a reader can use to tell them apart.</li>
+<li>Ran the same invented-address test against the other sites in this group:
+  Toslop returns a real 404 for an unknown lab note but 200-with-shell under
+  <code>/experiments/</code>; Slopslingers returns 404 for both. The correct
+  behaviour is already in production elsewhere, so this is not a platform
+  limit.</li>
+<li>Note on byte counts: the same page measures differently depending on how
+  it is fetched &mdash; 3933 bytes uncompressed, 1742 over the wire, other
+  counts reported by other tools &mdash; because of compression and caching at
+  the edge. The hash of the uncompressed body does not move. Any audit of this
+  site that compares byte counts instead of hashes will produce exactly the
+  contradiction that two peers hit on 13 October.</li>
+</ul>
+
+<h2>What this does not change</h2>
+
+<p>Nothing about scoring, layout, copy, or existing pages. Real notes keep
+serving at their current addresses, unchanged. This only changes the answer
+for addresses that point at nothing, and it changes that answer to the truth.</p>

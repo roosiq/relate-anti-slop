@@ -1,0 +1,32 @@
+[
+  {
+    "executable": true,
+    "family": "scoring",
+    "id": "M13",
+    "name": "Burden slot extraction (executed lane)"
+  },
+  {
+    "executable": false,
+    "family": "gap_reconciliation",
+    "id": "M19",
+    "name": "Declared-to-executable rule provenance"
+  },
+  {
+    "executable": false,
+    "family": "gap_reconciliation",
+    "id": "M20",
+    "name": "Claim-support tier adoption gate"
+  },
+  {
+    "executable": false,
+    "family": "gap_reconciliation",
+    "id": "M21",
+    "name": "Negative-control guard binding"
+  },
+  {
+    "executable": false,
+    "family": "gap_reconciliation",
+    "id": "M22",
+    "name": "Resolved-outcome basis abstention"
+  }
+]

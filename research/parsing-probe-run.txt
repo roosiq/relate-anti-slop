@@ -1,0 +1,25 @@
+STRUCTURAL PARSING PROTOTYPE — demonstration only, not a POS tagger or validated detector
+
+--- LIVE SITE PROSE (self-audit) ---
+   L07_rule_of_three | Hard-to-read sentences Long sentences, passive phrasing, and words like or .
+   L07_rule_of_three | It is not a verdict about the writer, the truth, or the result.
+   L07_rule_of_three | 03 Why a saved file helps Each suggested answer is stored with the reason for it, what the check can and cannot do, and where the idea came from.
+   L07_rule_of_three | The same file also holds the project's own records: its checks, its results, and five example runs.
+   L07_rule_of_three | They were written by hand, not learned, and they have not been checked against human judgements.
+  sentences: 54 | hits: {'L04_neg_parallelism': 0, 'L07_rule_of_three': 5, 'W06_trailing_participle': 0, 'W08_vague_authority': 0, 'A01_numeral_percent': 0}
+
+--- WORKED EXAMPLE ---
+   W06_trailing_participle,W08_vague_authority,A01_numeral_percent | Industry experts argue our platform leverages a robust framework, boosting productivity by 300%.
+  sentences: 1 | hits: {'L04_neg_parallelism': 0, 'L07_rule_of_three': 0, 'W06_trailing_participle': 1, 'W08_vague_authority': 1, 'A01_numeral_percent': 1}
+
+--- CLEAN CONTROL ---
+  sentences: 1 | hits: {'L04_neg_parallelism': 0, 'L07_rule_of_three': 0, 'W06_trailing_participle': 0, 'W08_vague_authority': 0, 'A01_numeral_percent': 0}
+
+--- A01: numeral+% anywhere vs the current sentence-initial-verb rule ---
+  structural detector: 8/8 flagged
+  current published lane (measured 2026-12-04): 3/8 flagged
+
+NOTE: these are structural regex approximations. A production version must
+derive from POS tags / dependency structure per deterministic-text-extraction,
+be pinned to one tokenizer, and be validated on held-out human-resolved data.
+Accuracy remains null / untested. No implementation was added to the app.
