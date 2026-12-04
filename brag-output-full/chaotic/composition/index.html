@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>anti-slop brag — chaotic</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+:root{--ground:#09090b;--ink:#fafafa;--accent:#2da990;--muted:#a1a1aa;--border:#27272a}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ground);
+  color:var(--ink);font-family:sans-serif}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden}
+.bar{position:absolute;top:0;left:0;width:100%;height:6px;background:var(--accent);z-index:50}
+.scene{position:absolute;top:0;left:0;width:100%;height:100%;padding:150px;
+  display:flex;flex-direction:column;justify-content:center;gap:34px}
+.big{font-size:112px;font-weight:800;letter-spacing:-0.045em;line-height:1.02}
+.mid{font-size:58px;font-weight:600;line-height:1.18}
+.small{font-size:30px;color:var(--muted);line-height:1.4}
+.mono{font-family:monospace}
+.mono.big{font-size:84px;letter-spacing:-0.02em}
+.mono.mid{font-size:46px}
+.accent{color:var(--accent)}
+.foot{position:absolute;left:150px;bottom:56px;font-size:28px;color:var(--muted);z-index:50}
+</style>
+</head>
+<body>
+  <div id="stage" data-composition-id="main" data-start="0" data-duration="20"
+       data-width="1920" data-height="1080">
+    <div class="bar"></div>
+    <div id="s1" class="scene clip" data-start="0.0" data-duration="2.0" data-track-index="0">
+      <div class="line small">INPUT  ·  DIAGNOSE.PY</div>
+      <div class="line big">BOOSTS PRODUCTIVITY BY 300%.</div>
+    </div>
+    <div id="s2" class="scene clip" data-start="2.0" data-duration="2.0" data-track-index="0">
+      <div class="line mid accent">THAT IS SLOP.</div>
+    </div>
+    <div id="s3" class="scene clip" data-start="4.0" data-duration="2.0" data-track-index="0">
+      <div class="line big">RUN IT ON THE FILE.</div>
+    </div>
+    <div id="s4" class="scene clip" data-start="6.0" data-duration="2.0" data-track-index="0">
+      <div class="line big">SEE THE FILLER.</div>
+    </div>
+    <div id="s5" class="scene clip" data-start="8.0" data-duration="2.5" data-track-index="0">
+      <div class="line big">CUT THE LINE.</div>
+    </div>
+    <div id="s6" class="scene clip" data-start="10.5" data-duration="2.5" data-track-index="0">
+      <div class="line big">OR BACK IT UP.</div>
+    </div>
+    <div id="s7" class="scene clip" data-start="13.0" data-duration="3.0" data-track-index="0">
+      <div class="line big">YOU KEEP FINAL CUT.</div>
+      <div class="line mid accent">NOTHING IS INVENTED FOR YOU.</div>
+    </div>
+    <div id="s8" class="scene clip" data-start="16.0" data-duration="4.0" data-track-index="0">
+      <div class="line big">ANTI-SLOP</div>
+      <div class="line mid accent">SHIP SOMETHING HUMAN.</div>
+    </div>
+    <audio id="music" data-start="0" data-duration="20" data-track-index="1" data-volume="0.42" src="assets/music/happy-beats-business-moves-vol-9-by-ende-dot-app.mp3"></audio>
+    <audio id="sfx0" data-start="2.0" data-duration="0.03" data-track-index="2" data-volume="0.35" src="assets/sfx/interface/glitch_002.ogg"></audio>
+    <audio id="sfx1" data-start="4.0" data-duration="0.5" data-track-index="2" data-volume="0.35" src="assets/sfx/interface/error_005.ogg"></audio>
+    <audio id="sfx2" data-start="6.0" data-duration="0.65" data-track-index="2" data-volume="0.35" src="assets/sfx/impact/impactPunch_heavy_000.ogg"></audio>
+    <audio id="sfx3" data-start="8.0" data-duration="0.03" data-track-index="2" data-volume="0.35" src="assets/sfx/interface/click_003.ogg"></audio>
+    <div class="foot">you keep final cut  ·  nothing filled in for you  ·  offline</div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+  tl.from("#s1 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 0.18);
+  tl.from("#s1 .line:nth-child(2)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 0.46);
+  tl.from("#s2 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 2.18);
+  tl.from("#s3 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 4.18);
+  tl.from("#s4 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 6.18);
+  tl.from("#s5 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 8.18);
+  tl.from("#s6 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 10.68);
+  tl.from("#s7 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 13.18);
+  tl.from("#s7 .line:nth-child(2)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 13.459999999999999);
+  tl.to("#s7 .line:nth-child(1)", {scale:1.02,duration:1.4,ease:"sine.inOut"}, 15.0);
+  tl.from("#s8 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 16.18);
+  tl.from("#s8 .line:nth-child(2)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 16.46);
+  tl.to("#s8 .line:nth-child(1)", {scale:1.02,duration:1.4,ease:"sine.inOut"}, 18.0);
+    window.__timelines["main"] = tl;
+    tl.seek(0);
+  </script>
+</body>
+</html>

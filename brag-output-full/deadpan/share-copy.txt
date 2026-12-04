@@ -1,0 +1,1 @@
+You run the check on the file you're editing. anti-slop marks the lines that read like filler. You cut the slop and ship. It does not fill in facts on your behalf.

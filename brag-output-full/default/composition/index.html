@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>anti-slop brag — default</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+:root{--ground:#09090b;--ink:#fafafa;--accent:#2da990;--muted:#a1a1aa;--border:#27272a}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ground);
+  color:var(--ink);font-family:sans-serif}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden}
+.bar{position:absolute;top:0;left:0;width:100%;height:6px;background:var(--accent);z-index:50}
+.scene{position:absolute;top:0;left:0;width:100%;height:100%;padding:150px;
+  display:flex;flex-direction:column;justify-content:center;gap:34px}
+.big{font-size:112px;font-weight:800;letter-spacing:-0.045em;line-height:1.02}
+.mid{font-size:58px;font-weight:600;line-height:1.18}
+.small{font-size:30px;color:var(--muted);line-height:1.4}
+.mono{font-family:monospace}
+.mono.big{font-size:84px;letter-spacing:-0.02em}
+.mono.mid{font-size:46px}
+.accent{color:var(--accent)}
+.foot{position:absolute;left:150px;bottom:56px;font-size:28px;color:var(--muted);z-index:50}
+</style>
+</head>
+<body>
+  <div id="stage" data-composition-id="main" data-start="0" data-duration="20"
+       data-width="1920" data-height="1080">
+    <div class="bar"></div>
+    <div id="s1" class="scene clip" data-start="0.0" data-duration="4.0" data-track-index="0">
+      <div class="line big">anti-slop</div>
+      <div class="line mid accent">Run it on the file you are writing.</div>
+    </div>
+    <div id="s2" class="scene clip" data-start="4.0" data-duration="4.0" data-track-index="0">
+      <div class="line big">Run it from an agent command.</div>
+      <div class="line mid">It points at the filler.</div>
+    </div>
+    <div id="s3" class="scene clip" data-start="8.0" data-duration="4.0" data-track-index="0">
+      <div class="line big">You cut the slop.</div>
+      <div class="line mid">Or put a fact behind it.</div>
+    </div>
+    <div id="s4" class="scene clip" data-start="12.0" data-duration="4.0" data-track-index="0">
+      <div class="line big">You keep final cut.</div>
+      <div class="line mid accent">Nothing is filled in for you.</div>
+    </div>
+    <div id="s5" class="scene clip" data-start="16.0" data-duration="4.0" data-track-index="0">
+      <div class="line mid">Ship something that sounds like you.</div>
+      <div class="line big">anti-slop</div>
+    </div>
+    <audio id="music" data-start="0" data-duration="20" data-track-index="1" data-volume="0.28" src="assets/music/happy-beats-business-moves-vol-10-by-ende-dot-app.mp3"></audio>
+    <audio id="sfx0" data-start="4.0" data-duration="0.1" data-track-index="2" data-volume="0.35" src="assets/sfx/interface/click_001.ogg"></audio>
+    <audio id="sfx1" data-start="8.0" data-duration="0.05" data-track-index="2" data-volume="0.35" src="assets/sfx/interface/select_008.ogg"></audio>
+    <audio id="sfx2" data-start="12.0" data-duration="0.11" data-track-index="2" data-volume="0.35" src="assets/sfx/interface/drop_001.ogg"></audio>
+    <div class="foot">you keep final cut  ·  nothing filled in for you  ·  offline</div>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+  tl.from("#s1 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 0.18);
+  tl.from("#s1 .line:nth-child(2)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 0.46);
+  tl.to("#s1 .line:nth-child(1)", {scale:1.02,duration:1.4,ease:"sine.inOut"}, 2.0);
+  tl.from("#s2 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 4.18);
+  tl.from("#s2 .line:nth-child(2)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 4.46);
+  tl.to("#s2 .line:nth-child(1)", {scale:1.02,duration:1.4,ease:"sine.inOut"}, 6.0);
+  tl.from("#s3 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 8.18);
+  tl.from("#s3 .line:nth-child(2)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 8.459999999999999);
+  tl.to("#s3 .line:nth-child(1)", {scale:1.02,duration:1.4,ease:"sine.inOut"}, 10.0);
+  tl.from("#s4 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 12.18);
+  tl.from("#s4 .line:nth-child(2)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 12.459999999999999);
+  tl.to("#s4 .line:nth-child(1)", {scale:1.02,duration:1.4,ease:"sine.inOut"}, 14.0);
+  tl.from("#s5 .line:nth-child(1)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 16.18);
+  tl.from("#s5 .line:nth-child(2)", {opacity:0,y:48,duration:0.45,ease:"power3.out"}, 16.46);
+  tl.to("#s5 .line:nth-child(1)", {scale:1.02,duration:1.4,ease:"sine.inOut"}, 18.0);
+    window.__timelines["main"] = tl;
+    tl.seek(0);
+  </script>
+</body>
+</html>

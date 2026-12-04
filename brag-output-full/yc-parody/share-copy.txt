@@ -1,0 +1,1 @@
+We built a tool for the slop in your draft. An agent runs it on the file you're writing; it points at the filler and leaves every edit to you. That is the whole product.

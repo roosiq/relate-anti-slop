@@ -1,10 +1,19 @@
-# Generated / local-only artifacts -- never published
-brag-output/
-brag-output-full/
-repeats/
+# Generated / local-only artifacts -- not published
 __pycache__/
 *.pyc
 *.pyo
 .DS_Store
 .env
 *.zip
+repeats/
+
+# Video/music trial artifacts are not part of the submission. The text-only
+# share copies and composition HTML under these trees ARE tracked deliberately.
+brag-output/*.mp4
+brag-output/*.jpg
+brag-output/*.png
+brag-output/work/
+brag-output-full/*/composition/assets/
+brag-output-full/*/frames/
+brag-output-full/*/render*.mp4
+brag-output-full/work/
