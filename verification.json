@@ -8,7 +8,7 @@
     {
       "check": "store node count equals sum of node arrays",
       "pass": true,
-      "detail": "816 vs 816"
+      "detail": "819 vs 819"
     },
     {
       "check": "store relationship count equals sum of edge arrays",
@@ -18,7 +18,7 @@
     {
       "check": "second pass grew the graph (more nodes than first pass 334)",
       "pass": true,
-      "detail": "816"
+      "detail": "819"
     },
     {
       "check": "second-pass verified limitations are queryable",
@@ -198,7 +198,7 @@
     {
       "check": "SOR1 all 9 new node families are present and non-empty",
       "pass": true,
-      "detail": "{'documents': 93, 'queries': 32, 'audits': 2, 'audit_findings': 9, 'runs': 5, 'run_findings': 13, 'run_answers': 5, 'revisions': 3, 'improvement_checks': 5}"
+      "detail": "{'documents': 96, 'queries': 32, 'audits': 2, 'audit_findings': 9, 'runs': 5, 'run_findings': 13, 'run_answers': 5, 'revisions': 3, 'improvement_checks': 5}"
     },
     {
       "check": "SOR2 all 14 new edge families are present",
@@ -223,7 +223,7 @@
     {
       "check": "SOR5 coverage records both represented artifacts and deliberate exclusions",
       "pass": true,
-      "detail": "10 coverage lines; 93 docs, 32 queries"
+      "detail": "10 coverage lines; 96 docs, 32 queries"
     },
     {
       "check": "INT1 93 declared patterns, 3 precedents, 3 detectors, 1 deployment",

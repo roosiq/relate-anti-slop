@@ -3,9 +3,10 @@
 > **STATUS 2026-12-04:** levers **1 (graph-resident rules)**, **2 (README
 > template + disclosures)** and **3 (two-minute demo)** are implemented and
 > verified. Lever 1's falsification test passes: deleting one `DetectorRule`
-> node removes a finding. Lever **0 (publication)** is deliberately NOT done —
-> it requires explicit owner authorization. Levers 4 (human-resolved
-> validation) and 5 (inventive mechanism) remain open. See
+> node removes a finding. Lever **0 (publication)** is partially done — the
+> public repo and `relate` topic were published on 2026-12-04, but the Devpost
+> submission is still open and requires explicit owner authorization. Levers 4
+> (human-resolved validation) and 5 (inventive mechanism) remain open. See
 > `specs/changes/graph-resident-rules/acceptance.md`, `DEMO.md`, and
 > `demo/anti-slop-demo.mp4`. The ladder below is the pre-implementation plan.
 

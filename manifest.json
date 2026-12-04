@@ -77,7 +77,7 @@
     "deployments": 1,
     "detector_rules": 125,
     "detectors": 3,
-    "documents": 93,
+    "documents": 96,
     "examples": 26,
     "findings": 22,
     "guidance_rules": 14,
@@ -696,10 +696,10 @@
       }
     ],
     "layout": "native_dir",
-    "node_count": 816,
+    "node_count": 819,
     "rel_count": 880,
     "superblock_version": null,
-    "total_bytes": 140385,
+    "total_bytes": 140806,
     "wal_segments": 1
   }
 }

@@ -34,7 +34,7 @@ store, changes one `GuidanceRule.fix` in the graph, and the CLI output changes
 with no Python edit. A missing store is a hard error, not a silent fallback.
 
 The graph is also the **system of record** for the project's own evidence:
-audits, all 29 named queries, hashed documents, verification/repeatability
+audits, all 32 named queries, hashed documents, verification/repeatability
 records, and the five executed user-journey runs (findings, answers, revisions,
 improvement checks). Query `24` joins an executed finding to its
 `GuidanceRule -> Construct <- MEASURES - Method - LIMITED_BY -> Limit` and
@@ -95,10 +95,10 @@ Prerequisites (Relate v1.5.0, Python 3 stdlib only); `LICENSE` is MIT.
 
 ## Honest gaps — do not claim these are done
 
-- **No public GitHub repo, no `relate` topic tag, no Devpost submission.** All
-  work is local; nothing was pushed, published, merged or deployed. The
-  hackathon checklist requires a public repo — that is the single largest
-  remaining step and needs explicit authorization.
+- The public GitHub repo (https://github.com/roosiq/relate-anti-slop) and the
+  required `relate` topic are in place. **No Devpost submission has been
+  made** — that is the single largest remaining step and needs explicit
+  authorization.
 - No live Copilot / Claude Code / MCP runtime integration. `UNSLOP.md` is a
   portable contract; a real product wiring was not built.
 - The CLI has no interactive web UI; a static documentation site was built

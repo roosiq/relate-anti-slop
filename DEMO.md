@@ -4,6 +4,10 @@
 Every line in it is real output captured on 2026-12-04; nothing is mocked.
 This file is the full transcript behind the eight frames.
 
+> **Counts in this transcript were captured at an earlier build.** The current
+> store is **816 nodes / 880 relationships**, 32 named queries and 93 hashed
+> documents. The numbers below are kept exactly as captured, not rewritten.
+
 ## 1 — The persistent store is inspectable
 
 ```bash
@@ -264,6 +268,6 @@ No account, signup, server, network call, API key or model is used at runtime.
 
 ---
 
-**Status:** the video and transcript satisfy the demo requirement, but no
-Devpost submission has been made and no public GitHub repository exists. Those
-remain explicit owner decisions.
+**Status:** the video and transcript satisfy the demo requirement. The public
+GitHub repository exists at https://github.com/roosiq/relate-anti-slop. No
+Devpost submission has been made; that remains an explicit owner decision.

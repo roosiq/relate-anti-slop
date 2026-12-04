@@ -48,14 +48,14 @@ Copy this file into your agent's command/prompt location:
   into `CLAUDE.md`
 - **Hermes:** the installed `unslop-draft` skill (`skill_view(name='unslop-draft')`)
 
-All commands run from `/home/ryan/relate-anti-slop`.
+All commands run from the checkout root.
 
 ## The workflow
 
 **Step 1 — diagnose.** Run the CLI on the published copy:
 
 ```
-cd /home/ryan/relate-anti-slop
+cd <checkout>
 python3 diagnose.py --mode published --text "<the published copy>"
 ```
 
@@ -119,7 +119,7 @@ ambiguity slots before/after, `resolved`, `newly_introduced` and
 draft — `19-runtime-guidance.cypher`, `21-published-copy-guidance.cypher`,
 `20-runtime-context.cypher`, `23-published-copy-context.cypher` and
 `17-value-created-coverage.cypher`. Style mode additionally loads
-`27-writing-style-guidance.cypher`. The repository holds 29 named queries and
+`27-writing-style-guidance.cypher`. The repository holds 32 named queries and
 `run.py` executes all of them; the exact counts are in
 `results/_run_summary.json`.
 
@@ -198,7 +198,8 @@ not been done.
   this contract is portable, not installed into a specific product.
 - No draft text is persisted by the CLI, and the canonical bundle is immutable
   at runtime.
-- A `workers.dev` preview exists as a **labelled draft** with a first-screenful
-  truth strip. It is not a hosted service or a publication. The product name,
-  public repo, `relate` topic tag and Devpost submission remain open decisions;
-  see `SUBMISSION.md` and `HACKATHON.md`.
+- A `workers.dev` preview exists as a **labelled draft**. It is not a hosted
+  service or a publication. The public repo is
+  https://github.com/roosiq/relate-anti-slop (topics `relate`,
+  `relate-neo4j-hackathon`); the Devpost submission remains an open owner
+  decision. See `SUBMISSION.md` and `HACKATHON.md`.

@@ -5,6 +5,10 @@ or people find and use the relationships that matter.
 
 ## Project description (plain language, draft)
 
+**Public repository:** https://github.com/roosiq/relate-anti-slop — topics
+`relate` (required) and `relate-neo4j-hackathon` (recommended). **Devpost
+submission:** not yet made; it remains an explicit owner decision.
+
 > You are writing a page and it reads like generic AI slop. Run the check on
 > the file. anti-slop points at the filler — a "300% boost" with nothing behind it,
 > "leverage" and "seamless", an empty slogan — and asks one plain question per
@@ -22,7 +26,7 @@ score.**
 ## Demo script (exact commands, all verified)
 
 ```bash
-cd /home/ryan/relate-anti-slop
+cd relate-anti-slop
 
 # 1. Show the persistent store judges can inspect
 relate info -d ./store --json
@@ -66,13 +70,13 @@ does not claim.
 > The graph is a queryable catalogue and audit trail, not a detector.
 
 - **Relate and connected context (30 pts).** The graph is the system of
-  record: audits, all 29 named queries, hashed documents, verification evidence
+  record: audits, all 32 named queries, hashed documents, verification evidence
   and five executed runs are nodes too. Query `24` traverses a run finding to
   its guidance rule, construct, method, limits and sources. Runtime read-only Cypher on every
   draft. The ranked fixes are `GuidanceRule` nodes reached via
   `Method - USES_GUIDANCE -> GuidanceRule - APPLIES_TO -> Construct`. The graph
   also stores real published pages as `PublishedPage` / `ClaimFinding` nodes
-  with `CLAIM_ON_CONSTRUCT` and `EVIDENCED_BY` paths. Twenty-eight named queries
+  with `CLAIM_ON_CONSTRUCT` and `EVIDENCED_BY` paths. Thirty-two named queries
   include marketed-vs-measured mismatches, a negative control with zero
   methods, and explicit abstentions as nodes.
 - **Functionality and completeness (25 pts).** End-to-end CLI, persistent
@@ -92,13 +96,13 @@ does not claim.
 |---|---|
 | Persistent Relate store (directory or single file) | **DONE**: `store/` + `anti-slop.rl`; counts in `manifest.json` |
 | Working code and prompts | **DONE**: `diagnose.py`, `build.py`, `UNSLOP.md`, skill `unslop-draft` |
-| README | **DONE** — includes Prerequisites (Relate v1.5.0, Python 3) |
+| README | **DONE** — Quick start, official installer, Setup and run, Where the data lives, disclosures |
 | LICENSE | **DONE** — MIT |
 | Self-contained / reproducible bundle | **DONE** — no paths outside the checkout; `vendor/` ships all inputs |
 | Project description | **DONE**: draft above, plus `BUSINESS-CASE.md` |
 | Demo (video ≤2 min or working demo link) | **DONE**: `demo/anti-slop-demo.mp4` (80s), transcript `DEMO.md` |
 | Disclosures (AI use, reused code, capabilities) | **DONE**: README "Disclosures" |
-| Public GitHub repo tagged with topic `relate` | **NOT DONE** — all work is local; needs explicit authorization to publish |
+| Public GitHub repo tagged with topic `relate` | **DONE**: https://github.com/roosiq/relate-anti-slop; topics `relate`, `relate-neo4j-hackathon` |
 | Devpost submission | **NOT DONE** — needs explicit authorization |
 
 ## Open owner decisions
@@ -106,9 +110,8 @@ does not claim.
 1. **Public product name.** Not invented here; the working label is
    replaceable. The name `anti-slop` is an owner decision (2026-12-04);
    `BRAND.md` records it. Domain, trademark and publication remain open.
-2. **Publication.** Push, `relate` topic tag and Devpost submission require
-   explicit authorization. Nothing in this build pushes, publishes, merges or
-   deploys.
+2. **Publication.** The public repo and `relate` topic were published on
+   2026-12-04. The Devpost submission still requires explicit authorization.
 3. **Live agent wiring.** No MCP server or Copilot/Claude Code runtime install;
    the contract is portable.
 

@@ -1,5 +1,13 @@
 # Hackathon scorecard — internal estimate, 2026-12-04
 
+> **STATUS 2026-12-04 (gallery audit).** The public repo and the `relate` topic
+> are now published at https://github.com/roosiq/relate-anti-slop. The Devpost
+> submission is still the only unmet hard gate, so the effective verdict remains
+> **not scored / incomplete**. A separate 188-entry gallery scoring run measured
+> a field mean of 61.2 and a maximum of 75 from submission text only; those
+> numbers are not comparable to this full-repo self-assessment. The original
+> estimates below are preserved for the record.
+
 > **UPDATED 2026-12-04 (levers 1–3 implemented).** Conditional estimate is now
 > **~81/100** (judgment range **70–90**): Relate context 18→25, Documentation
 > 11→14, Functionality 21→23, Usefulness 13→14; Creativity unchanged at 5.

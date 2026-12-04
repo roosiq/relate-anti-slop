@@ -1,17 +1,69 @@
 # Anti-Slop Methods → Relate
 
+## Quick start
+
+From a checkout. Python 3 (standard library) and the `relate` CLI are the only
+prerequisites.
+
+```bash
+# Install Relate — signature-checked, installs to ~/.local/bin
+curl -sSfL https://relatedb.ai/install.sh | bash
+export PATH="$HOME/.local/bin:$PATH"        # if `relate` is not on PATH yet
+relate --version
+relate skill install --agent claude-code    # optional: teach your coding agent Relate
+relate agent-context                        # command reference for the installed version
+
+git clone https://github.com/roosiq/relate-anti-slop.git
+cd relate-anti-slop
+python3 build.py                            # rebuild the directory store
+python3 run.py                              # execute all 32 named queries
+python3 diagnose.py --mode published --file ./copy.html
+python3 diagnose.py --mode style --file ./copy.html
+```
+
+A missing store is a hard error. The check prints to stdout and writes no files.
+The full install guide is at https://relatedb.ai/docs/get-started/install/.
+
 ## Prerequisites
 
 - **Python 3** — standard library only; there is no `pip` / `npm` dependency.
-- **The `relate` CLI** — this project was built and verified against
-  **Relate v1.5.0**. Install the binary from the Relate distribution linked on
-  the hackathon page, put it on `PATH`, and confirm with `relate --version`.
+- **The `relate` CLI** — built and verified against **Relate v1.5.0**, installed
+  with the signature-checked one-liner above. Confirm with `relate --version`.
   Every command below shells out to `relate`; nothing else is required.
 - No account, signup, server, or network access at runtime.
 
-Everything the build needs is under `vendor/` (see `vendor/README.md`), so an
-extracted copy of this repository is self-contained: no paths outside the
-project are used at build or run time.
+Everything the build needs is under `vendor/` (see `vendor/README.md`). The
+`relate` binary is the only external dependency; no path outside the checkout
+is used at build or run time.
+
+## Setup and run
+
+The Devpost README template asks one question directly: how are you using
+Relate, and why?
+
+- **Mode:** both, persistently. `store/` is a directory store (build target and
+  system of record); `anti-slop.rl` is a single-file clone with identical rows.
+  In-memory mode is not used.
+- **Why this mode:** in-memory data disappears when the app stops, so a judge
+  could not inspect it. Either form is queried with `relate -d <path>` with no
+  server, signup or network access.
+- **What the graph models:** methods and the constructs they measure versus the
+  constructs they are marketed as measuring; evidence sources, limits,
+  abstentions, hashed documents, named queries, 93 declared patterns,
+  3 precedents, 3 detectors, 1 deployment, and **125 executable
+  `DetectorRule` nodes** joined to their methods by `USES_RULE`.
+- **Where the data lives:** `store/` and `anti-slop.rl`, both in this repository.
+  `python3 build.py` rebuilds the directory; `python3 run.py` runs all
+  32 named queries; `diagnose.py` loads fixes, connected provenance and every
+  detection rule from the store via read-only Cypher at runtime.
+
+## Where the data lives
+
+`store/` is the native directory store; `anti-slop.rl` is the portable
+single-file clone produced with `relate clone ./store ./anti-slop.rl`. Both are
+committed. `graph.json` is the canonical parameter file and `manifest.json`
+records node and edge counts. No raw draft or published-page text is stored —
+documents are hashed only. Rebuild is idempotent and deterministic.
 
 Run anti-slop on the file you're writing, from an agent command or skill
 contract. It points at the filler - inflated numbers, buzzwords, empty slogans
@@ -24,9 +76,11 @@ real findings of two executed deterministic lanes.
 
 Built from an earlier 23-page local method review and an axis-separated
 reader-burden slot prototype, both by the same author (see
-`vendor/README.md` for exact origins). Relate v1.5.0. A static documentation
-site is deployed as a labelled Cloudflare Workers preview; there is **no public
-GitHub repository, no `relate` topic tag and no Devpost submission**.
+`vendor/README.md` for exact origins). Relate v1.5.0. The public repository is
+**https://github.com/roosiq/relate-anti-slop**, tagged with the required
+`relate` topic and the recommended `relate-neo4j-hackathon` topic. A labelled
+Cloudflare Workers preview serves the documentation. **No Devpost submission has
+been made** — that remains an explicit owner decision.
 
 ## How it uses Relate
 
@@ -46,11 +100,15 @@ The README template asks one question directly, so here it is.
   `DetectorRule` nodes** joined to their methods by `USES_RULE`.
 - **Where the data lives:** `store/` and `anti-slop.rl`, both in this
   repository. `python3 build.py` rebuilds the directory; `python3 run.py`
-  runs all 29 named queries; `diagnose.py` loads fixes, connected provenance
+  runs all 32 named queries; `diagnose.py` loads fixes, connected provenance
   and **every detection rule** from the store via read-only Cypher at runtime.
 
 The graph is load-bearing, not decorative: delete one `DetectorRule` node in a
-cloned store and the CLI stops flagging that phrase.
+cloned store and the CLI stops flagging that phrase. That claim is deliberately
+narrow — the 125 `DetectorRule` nodes are load-bearing, while the rest of the
+graph is a **queryable catalogue and audit trail**, not a detector:
+`research/relate-value-audit.md` removed 333 catalogue nodes with no output
+change, whereas deleting a rule does change the output.
 `test_graph_resident_rules.py` proves the ablation;
 `research/graph-rules-baseline.json` proves the output did not change when the
 rules moved out of Python.
@@ -73,6 +131,35 @@ rules moved out of Python.
 - **Product capabilities used:** CLI, persistent directory store, single-file
   clone, and read-only Cypher queries. MCP, Bolt, HTTP, WebAssembly, Aura and
   Neo4j connections are **not** used.
+
+## Verify it yourself
+
+A judge can clone the public repo and check everything without asking the
+author:
+
+```bash
+git clone https://github.com/roosiq/relate-anti-slop.git
+cd relate-anti-slop
+python3 build.py && python3 run.py && python3 verify.py && python3 test_repeat.py
+relate info -d ./anti-slop.rl --json
+relate clone ./store ./anti-slop.rl
+```
+
+**Ablation — the graph is load-bearing.** Clone the store, delete one
+`DetectorRule` node, and re-run the CLI. The flagged phrase disappears:
+
+```bash
+cp -r store ./store-copy
+relate -d ./store-copy --json -c "MATCH (r:DetectorRule {id:'DR039'}) DETACH DELETE r"
+python3 diagnose.py --graph ./store-copy --mode published --text "We delve into the details."
+# Full store: one [inflation] finding for `delve into`.
+# After the deletion: "Nothing flagged. No unsupported claim shapes found."
+```
+
+`test_graph_resident_rules.py` asserts that regression. The full demo script is
+in `SUBMISSION.md`; the captured transcript is `DEMO.md` and the 80-second
+video is `demo/anti-slop-demo.mp4`. Both store forms are inspectable with
+`relate info -d <path> --json`.
 
 ## A worked example (real output)
 
@@ -257,7 +344,7 @@ wiring the output into a specific agent is a later change.
 ## Run
 
 ```bash
-cd /home/ryan/relate-anti-slop
+cd relate-anti-slop
 python3 build.py                       # rebuild store/ + manifest.json
 python3 run.py                         # run all 15 queries -> results/
 relate clone ./store ./anti-slop.rl    # portable single-file bundle
@@ -454,8 +541,11 @@ lane is a correction to the construct mismatch, not a validated fix.
 > with no output change and reproduced the CLI output from `methods.json` alone.
 > The graph is a queryable catalogue and audit trail, not a detector.
 
-The Devpost "Relate by Neo4j" challenge weights **Relate and connected context
-at 30 points**. Previously the runtime loop bypassed the graph entirely (proved:
+Official Rules Sec. 5 scores five criteria out of 100:
+**Relate and connected context (30 points)**, **Functionality and completeness
+(25)**, **Usefulness (20)**, **Documentation and reproducibility (15)** and
+**Creativity (10)**.
+Previously the runtime loop bypassed the graph entirely (proved:
 byte-identical output with no store present). Now `diagnose.py` queries
 `anti-slop.rl` **at runtime** via read-only Cypher on every draft:
 
@@ -470,9 +560,9 @@ byte-identical output with no store present). Now `diagnose.py` queries
 - `--graph PATH` accepts a bundle or directory store. A missing store is a hard
   error, not a silent fallback. Runtime queries are read-only and create no files.
 
-`HACKATHON.md` maps the project to the judging criteria and requirements and
-states the honest gaps: **no public GitHub repo, no `relate` topic tag, no
-Devpost submission**, no live agent runtime wiring, no deploy. All work is local.
+`HACKATHON.md` maps the project to the judging criteria and requirements. The
+public repo and the `relate` topic are in place; the remaining honest gaps are
+**no Devpost submission**, no live agent runtime wiring and no deploy.
 
 ## User-facing entry point (2026-12-03)
 
@@ -542,13 +632,14 @@ being silently replaced by a number. Adjudicator type is recorded explicitly.
   example texts, not from a provenance-backed 2,000-sample corpus.
 - The 119 child-reported sources are leads; consequential claims were not
   individually verified against their originals in this build.
-- No deploy, publish, commit, or Devpost submission. No existing repo was
-  modified.
+- No deploy and no Devpost submission. The public repository is published;
+  the Devpost entry remains an explicit owner decision.
 
 ## Why this fits "Context, connected"
 
-The relationships are queryable and load-bearing by design (fail-closed runtime);
-see `research/relate-value-audit.md` for the measured boundary. `MEASURES` vs
+The relationships are queryable; the 125 rule nodes are load-bearing by design
+(fail-closed runtime) while the rest is a catalogue — see
+`research/relate-value-audit.md` for the measured boundary. `MEASURES` vs
 `MARKETED_AS` exposes construct conflation; `EVIDENCED_BY` +
 `REPORTED_BY` makes evidence provenance queryable; `ABSTAINS_ON` makes gaps
 visible instead of hiding them as zeros; `Finding → PRODUCED_BY → Method →
