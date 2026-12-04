@@ -5,11 +5,11 @@ It explains what the local prototype does, what it refuses to conclude, how the
 Relate graph is used, and how to run it. It does not sell anything and does not
 collect anything.
 
-**Status:** built and deployed as a **labelled preview** (2026-12-04).
-`https://citation-needed.r-k-cook.workers.dev` — a new Cloudflare Worker,
-`workers.dev` only, no custom domain. Implementation lives in `site/`. The name
-is decided (`anti-slop`, owner 2026-12-04); the target repo/domain and
-publication remain [OPEN DECISION].
+**Status:** built and deployed as a **labelled preview** (2026-12-04) at
+`https://anti-slop.ryancook.name`, a custom domain on the `ryancook.name` zone,
+alongside `https://citation-needed.r-k-cook.workers.dev`. Implementation lives
+in `site/`. The name is decided (`anti-slop`, owner 2026-12-04) and the public
+repo is published; the Devpost submission remains [OPEN DECISION].
 
 ---
 
@@ -17,11 +17,10 @@ publication remain [OPEN DECISION].
 
 - **Final product name** — `brand/brand.json` holds the recommendation; the
   wordmark is replaceable with one edit and one generator run.
-- **Target repository / domain** — not chosen. `/home/ryan` is a multi-repo
-  workspace; the domain-to-repo map in `AGENTS.md` applies. Do not guess a
-  folder from a similar name.
-- **Publication** — public repo, `relate` topic tag, Devpost submission. All
-  require explicit authorization and are explicitly out of scope here.
+- **Web address** — `https://anti-slop.ryancook.name`, a custom domain on the
+  `ryancook.name` zone, alongside the `workers.dev` preview.
+- **Publication** — the public repo `roosiq/relate-anti-slop` and the `relate`
+  topic are published. The Devpost submission remains an open owner decision.
 
 This is a substantial web-development change, so the repo's spec-driven
 lifecycle applies: intent spec → clarify → approval gate 1 → plan/checklist/

@@ -65,14 +65,21 @@ response bytes to the expected body after the same token substitutions.
 
 ## Deployed preview
 
-`https://citation-needed.r-k-cook.workers.dev` — new Worker, `workers.dev` only,
-Version ID `358a03da-2cbf-4b40-8d62-fa378ad4d2b9` (100%, `anti-slop`, technical documentation
-layout with minimal marketing; text-only header).
-`verify_live.py` passed 40/40 live checks; `site/qa/contact-sheet.png` holds the four-panel
-desktop/mobile/status/404 browser evidence. `DRAFT_MODE=true` on this preview.
+`https://anti-slop.ryancook.name` — custom domain on the `ryancook.name` zone,
+alongside `https://citation-needed.r-k-cook.workers.dev`. Both are served by the
+same Worker (`citation-needed`), Version ID
+`06fe5d3a-04be-4281-8e26-5aefe0cb7c60`. `verify_live.py` passes 46/46 live checks
+on both hosts; `site/qa/subdomain-desktop.png` and `subdomain-mobile.png` hold
+the browser evidence. `DRAFT_MODE=true` on this preview.
+
+The `ryancook.name` zone auto-injects a Cloudflare Web Analytics beacon into
+custom-domain HTML. The Worker's CSP is `script-src 'none'`, so the beacon is
+inert; `verify_live.py` normalizes that one known injection before its
+byte-hash comparison and asserts the CSP invariant.
 
 ## Not done
 
-No custom domain, route, DNS change, git commit or push. No analytics, accounts,
-pricing, or hosted service. The name is `anti-slop` (owner decision 2026-12-04); rename it in
+No Devpost submission, no hosted tool, no accounts, pricing or SLA. The docs
+subdomain and the public repo are live; the check itself still runs offline.
+The name is `anti-slop` (owner decision 2026-12-04); rename it in
 `brand/brand.json` and re-run `brand/build_brand_assets.py`.

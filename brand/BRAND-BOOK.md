@@ -291,7 +291,8 @@ WS7) rejects internal jargon in the public page.
   abstract; it carries no information and must never be read as evidence.
 - The earlier light/geometric direction is archived at
   `assets/_superseded-light/`, not deleted, so the record is intact.
-- The informational website is built as a **labelled preview** on
-  `https://citation-needed.r-k-cook.workers.dev` (workers.dev only, no custom
-  domain). It uses the shadcn token layer with plain semantic CSS, not
-  Tailwind/React components. See `WEBSITE-BRIEF.md` and `site/SPEC.md`.
+- The informational website is built as a **labelled preview** at
+  `https://anti-slop.ryancook.name`, a custom domain on the `ryancook.name`
+  zone, with `https://citation-needed.r-k-cook.workers.dev` kept as the
+  `workers.dev` preview. It uses the shadcn token layer with plain semantic CSS,
+  not Tailwind/React components. See `WEBSITE-BRIEF.md` and `site/SPEC.md`.

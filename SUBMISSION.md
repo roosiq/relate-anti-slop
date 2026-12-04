@@ -6,8 +6,9 @@ or people find and use the relationships that matter.
 ## Project description (plain language, draft)
 
 **Public repository:** https://github.com/roosiq/relate-anti-slop — topics
-`relate` (required) and `relate-neo4j-hackathon` (recommended). **Devpost
-submission:** not yet made; it remains an explicit owner decision.
+`relate` (required) and `relate-neo4j-hackathon` (recommended).
+**Documentation:** https://anti-slop.ryancook.name. **Devpost submission:** not
+yet made; it remains an explicit owner decision.
 
 > You are writing a page and it reads like generic AI slop. Run the check on
 > the file. anti-slop points at the filler — a "300% boost" with nothing behind it,

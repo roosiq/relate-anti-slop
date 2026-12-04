@@ -3,6 +3,9 @@
   "main": "src/worker.js",
   "compatibility_date": "2026-06-01",
   "workers_dev": true,
+  "routes": [
+    { "pattern": "anti-slop.ryancook.name", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",

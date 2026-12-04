@@ -79,8 +79,9 @@ reader-burden slot prototype, both by the same author (see
 `vendor/README.md` for exact origins). Relate v1.5.0. The public repository is
 **https://github.com/roosiq/relate-anti-slop**, tagged with the required
 `relate` topic and the recommended `relate-neo4j-hackathon` topic. A labelled
-Cloudflare Workers preview serves the documentation. **No Devpost submission has
-been made** — that remains an explicit owner decision.
+The documentation is served at **https://anti-slop.ryancook.name**, with a
+`workers.dev` preview alongside it. **No Devpost submission has been made** —
+that remains an explicit owner decision.
 
 ## How it uses Relate
 
@@ -562,7 +563,7 @@ byte-identical output with no store present). Now `diagnose.py` queries
 
 `HACKATHON.md` maps the project to the judging criteria and requirements. The
 public repo and the `relate` topic are in place; the remaining honest gaps are
-**no Devpost submission**, no live agent runtime wiring and no deploy.
+**no Devpost submission**, no live agent runtime wiring and no hosted tool.
 
 ## User-facing entry point (2026-12-03)
 
@@ -632,8 +633,9 @@ being silently replaced by a number. Adjudicator type is recorded explicitly.
   example texts, not from a provenance-backed 2,000-sample corpus.
 - The 119 child-reported sources are leads; consequential claims were not
   individually verified against their originals in this build.
-- No deploy and no Devpost submission. The public repository is published;
-  the Devpost entry remains an explicit owner decision.
+- No hosted tool and no Devpost submission. The public repository and the
+  documentation subdomain are live; the Devpost entry remains an explicit owner
+  decision.
 
 ## Why this fits "Context, connected"
 

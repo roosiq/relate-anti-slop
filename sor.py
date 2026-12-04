@@ -131,18 +131,19 @@ DETECTORS = [
 
 DEPLOYMENT = {
     'id': 'DEP01',
-    'url': 'https://citation-needed.r-k-cook.workers.dev',
-    'version_id': '358a03da-2cbf-4b40-8d62-fa378ad4d2b9',
-    'platform': 'cloudflare-workers-dev',
-    'deployed_at': '2026-12-04T15:13:00Z',
+    'url': 'https://anti-slop.ryancook.name',
+    'workers_dev_url': 'https://citation-needed.r-k-cook.workers.dev',
+    'version_id': '06fe5d3a-04be-4281-8e26-5aefe0cb7c60',
+    'platform': 'cloudflare-workers + custom-domain',
+    'deployed_at': '2026-12-04T22:20:06Z',
     'draft_mode': True,
     'is_hosted_service': False,
     'label': 'labelled preview; not a hosted service or publication',
     'name': 'anti-slop',
     'name_status': 'decided',
     'name_decided_at': '2026-12-04',
-    'public_repo': False,
-    'custom_domain': False,
+    'public_repo': 'https://github.com/roosiq/relate-anti-slop',
+    'custom_domain': 'anti-slop.ryancook.name',
     'devpost_submission': False,
 }
 

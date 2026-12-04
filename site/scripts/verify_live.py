@@ -35,8 +35,18 @@ expected = expected.replace('__SITE_ORIGIN__', origin).encode('utf-8')
 check('root status 200', status == 200, str(status))
 check('root content-type text/html', 'text/html' in headers.get('Content-Type', ''),
       headers.get('Content-Type', ''))
+# Cloudflare's Web Analytics auto-injects a beacon <script> on custom-domain
+# requests. Our Worker never emits a script; the CSP `script-src 'none'` blocks
+# it. Normalize that one known zone-level injection before comparing bytes.
+BEACON_RE = re.compile(rb'\n<script\b[^>]*cloudflareinsights\.com[^>]*>\s*</script>', re.I)
+beacon = BEACON_RE.search(body)
+compare_body = BEACON_RE.sub(b'', body)
+csp = next((v for k, v in headers.items() if k.lower() == 'content-security-policy'), '')
+check('zone analytics beacon is inert under CSP script-src none',
+      not beacon or "script-src 'none'" in csp,
+      'beacon present' if beacon else 'no beacon')
 check('raw body byte-identical after token substitution',
-      hashlib.sha256(body).hexdigest() == hashlib.sha256(expected).hexdigest(),
+      hashlib.sha256(compare_body).hexdigest() == hashlib.sha256(expected).hexdigest(),
       f'live {hashlib.sha256(body).hexdigest()[:16]} expected {hashlib.sha256(expected).hexdigest()[:16]}')
 check('no unsubstituted tokens remain', b'__DRAFT_BANNER__' not in body and b'__SITE_ORIGIN__' not in body)
 check('no prototype banner injected', b'truth-strip' not in body and b'Draft status' not in body)
@@ -84,6 +94,17 @@ for p in ['/robots.txt', '/sitemap.xml']:
     stp, hdp, bp = get(p)
     check(f'{p} 200 and origin resolved', stp == 200 and b'__SITE_ORIGIN__' not in bp
           and origin.encode() in bp, str(stp))
+
+# --- alignment: the live public surface must match the published repo ----
+check('aligned-publication: repo linked on the root page',
+      b'https://github.com/roosiq/relate-anti-slop' in body)
+check('aligned-publication: no stale "Web address, public repo" claim',
+      b'Web address, public repo' not in body)
+check('aligned-publication: no invented saved-answers file',
+      b'Answers in a saved file' not in body
+      and b'answers live in a saved file' not in sb)
+check('aligned-publication: official installer present',
+      b'curl -sSfL https://relatedb.ai/install.sh | bash' in body)
 
 failed = [r for r in results if not r['pass']]
 print(json.dumps({'base': BASE, 'total': len(results), 'passed': len(results) - len(failed),

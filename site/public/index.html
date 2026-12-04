@@ -55,7 +55,7 @@
       <h3>What it reads</h3>
       <p>Landing pages, product pages, docs, release notes. Command-line text or a file.</p>
       <h3>What it returns</h3>
-      <p>The exact line, its category, one question. Answers in a saved file.</p>
+      <p>The exact line, its category, one question. You edit the file yourself.</p>
       <h3>Where the rules live</h3>
       <p>Hand-curated word lists; questions from a saved graph. Reads are read-only.</p>
     </section>
@@ -64,10 +64,12 @@
       <h2>Install on your machine</h2>
       <p>Prerequisites: Python 3 and <code>relate</code> on PATH. Everything needed to rebuild the store is in the checkout.</p>
       <h3>Check the prerequisites</h3>
-      <pre class="code"><code>cd /path/to/relate-anti-slop
+      <pre class="code"><code>curl -sSfL https://relatedb.ai/install.sh | bash
 relate --version
+git clone https://github.com/roosiq/relate-anti-slop.git
+cd relate-anti-slop
 python3 build.py</code></pre>
-      <p>Drop <code>UNSLOP.md</code> into an agent's command or skill folder. No plugin ships. The build writes a directory store and one portable file.</p>
+      <p>Public repo: <a href="https://github.com/roosiq/relate-anti-slop">github.com/roosiq/relate-anti-slop</a>. Drop <code>UNSLOP.md</code> into an agent's command or skill folder. No plugin ships.</p>
     </section>
 
     <section id="example" class="docs-section worked-example">
@@ -159,9 +161,9 @@ relate info -d ./anti-slop.rl --json</code></pre>
       <table class="status-table">
         <thead><tr><th>State</th><th>Status</th></tr></thead>
         <tbody>
-          <tr><td><span class="badge badge-done">Done</span></td><td>Run it on the file, get the filler lines, edit them. Works offline.</td></tr>
+          <tr><td><span class="badge badge-done">Done</span></td><td>Run it on the file, get the filler lines, edit them. Works offline. Public repo published.</td></tr>
           <tr><td><span class="badge badge-stand">Stand-in</span></td><td>Hand-written lists; example pages from this project.</td></tr>
-          <tr><td><span class="badge badge-open">Open</span></td><td>Web address, public repo, hackathon entry, editor wiring. Not implemented, never relabelled DONE, never simulated.</td></tr>
+          <tr><td><span class="badge badge-open">Open</span></td><td>Devpost entry and editor wiring. Not implemented, never relabelled DONE, never simulated.</td></tr>
           <tr><td><span class="badge badge-closed">Closed</span></td><td>No authorship, truth or value judgement.</td></tr>
         </tbody>
       </table>

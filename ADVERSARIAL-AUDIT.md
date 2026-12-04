@@ -1,4 +1,9 @@
-# Adversarial audit — full submission and the v0.5 extension
+# Adversarial audit
+
+> **Status 2026-12-04:** the public repo is now published at
+> https://github.com/roosiq/relate-anti-slop with the `relate` topic, and the
+> docs are served at https://anti-slop.ryancook.name. The Devpost submission is
+> still open. Findings below are kept as the historical audit record. — full submission and the v0.5 extension
 
 Date: 2026-12-03 · Scope: `/home/ryan/relate-anti-slop` as shipped, plus the
 v0.5 "graph as system of record" extension.

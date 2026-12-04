@@ -18,9 +18,10 @@ earlier light/geometric one and is no longer current.
 
 ## Truth boundary (first-screenful fact, not a footer note)
 
-This is a **local, non-deployed prototype**. There is no hosted service, no
-signup, no public API, no pricing, no customers, no uptime or SLA. The tool
-runs offline from a local checkout and reads a persistent Relate store on disk.
+This is a **local prototype**, not a hosted service. The documentation is
+served at `anti-slop.ryancook.name`; the check itself runs offline from a local
+checkout and reads a persistent Relate store on disk. There is no hosted tool,
+no signup, no public API, no pricing, no customers, no uptime or SLA.
 A reader must be told this beside the first product claim, not in a disclaimer
 at the bottom.
 
