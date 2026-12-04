@@ -49,10 +49,13 @@ class RelateIntegration(unittest.TestCase):
     def test_RI4_deployment_node_is_honest(self):
         rows = cypher('MATCH (d:Deployment) RETURN d.url AS url, '
                       'd.version_id AS v, d.is_hosted_service AS hosted, '
-                      'd.draft_mode AS draft')
+                      'd.draft_mode AS draft, d.custom_domain AS domain, '
+                      'd.public_repo AS repo')
         self.assertEqual(len(rows), 1, f'expected 1 deployment, got {len(rows)}')
         r = rows[0]
-        self.assertEqual(r['url'], 'https://citation-needed.r-k-cook.workers.dev')
+        self.assertEqual(r['url'], 'https://anti-slop.ryancook.name')
+        self.assertEqual(r['domain'], 'anti-slop.ryancook.name')
+        self.assertEqual(r['repo'], 'https://github.com/roosiq/relate-anti-slop')
         self.assertFalse(r['hosted'], 'preview must not be labelled a hosted service')
         self.assertTrue(r['draft'])
         self.assertTrue(r['v'])
