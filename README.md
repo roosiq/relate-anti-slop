@@ -23,6 +23,8 @@ python3 diagnose.py --mode style --file ./copy.html
 
 A missing store is a hard error. The check prints to stdout and writes no files.
 The full install guide is at https://relatedb.ai/docs/get-started/install/.
+The graph model, the runtime query, measured counts and disclosures are on the
+technical detail page: https://anti-slop.ryancook.name/technical.
 
 ## Prerequisites
 

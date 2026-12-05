@@ -1,7 +1,7 @@
 // anti-slop — static documentation page on Workers Assets.
 // Wraps every response for security headers and gates the draft-only status
 // page from DRAFT_MODE. No injected banner, no client-side JS.
-import { STATUS_HTML, NOT_FOUND_HTML } from './fragments.js';
+import { STATUS_HTML, NOT_FOUND_HTML, TECHNICAL_HTML } from './fragments.js';
 
 const SECURITY = {
   'x-content-type-options': 'nosniff',
@@ -40,6 +40,12 @@ export default {
     if (isStatus) {
       if (!draft) return reply(NOT_FOUND_HTML, 404, { 'content-type': 'text/html; charset=utf-8' });
       return reply(STATUS_HTML.replaceAll('__SITE_ORIGIN__', origin), 200,
+        { 'content-type': 'text/html; charset=utf-8' });
+    }
+
+    const isTechnical = ['/technical', '/technical/', '/technical.html'].includes(url.pathname);
+    if (isTechnical) {
+      return reply(TECHNICAL_HTML.replaceAll('__SITE_ORIGIN__', origin), 200,
         { 'content-type': 'text/html; charset=utf-8' });
     }
 

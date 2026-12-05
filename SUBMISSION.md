@@ -24,6 +24,11 @@ Short version: **an editor for the page you are about to publish — it shows yo
 the lines that need your decision, backed by connected data rather than a style
 score.**
 
+Technical detail — the graph model, the Cypher query that runs on every check,
+measured counts, install and disclosures — is on the
+**[technical detail page](https://anti-slop.ryancook.name/technical)**. The
+meaning stays here; the machinery is there.
+
 ## Demo script (exact commands, all verified)
 
 ```bash
@@ -101,6 +106,7 @@ does not claim.
 | LICENSE | **DONE** — MIT |
 | Self-contained / reproducible bundle | **DONE** — no paths outside the checkout; `vendor/` ships all inputs |
 | Project description | **DONE**: draft above, plus `BUSINESS-CASE.md` |
+| Technical detail page | **DONE**: https://anti-slop.ryancook.name/technical |
 | Demo (video ≤2 min or working demo link) | **DONE**: `demo/anti-slop-demo.mp4` (80s), transcript `DEMO.md` |
 | Disclosures (AI use, reused code, capabilities) | **DONE**: README "Disclosures" |
 | Public GitHub repo tagged with topic `relate` | **DONE**: https://github.com/roosiq/relate-anti-slop; topics `relate`, `relate-neo4j-hackathon` |

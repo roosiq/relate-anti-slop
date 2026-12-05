@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" class="dark"><head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Technical detail &mdash; anti-slop</title>
+<link rel="canonical" href="__SITE_ORIGIN__/technical">
+<link rel="stylesheet" href="/styles.css">
+</head><body>
+<main class="wrap narrow">
+  <p class="eyebrow">Technical detail &middot; anti-slop</p>
+  <h1>How the check works</h1>
+  <p class="lede"><strong>In plain words:</strong> anti-slop checks the file you are writing, points at the filler &mdash; a bare "300% boost", "leverage", an empty slogan &mdash; and asks one plain question per line. It does not say who wrote the text, whether a claim is true, or whether anyone benefited. The short version is on the <a href="/">main page</a>; this page is for people who want to inspect the machinery.</p>
+
+  <h2>How Relate is used</h2>
+  <p>Two persistent stores ship. <code>store/</code> is a directory store, the build target and system of record. <code>anti-slop.rl</code> is a single-file bundle cloned from it, and answers the same named queries. In-memory mode is not used, because a judge could not inspect it after the process ends.</p>
+  <p>Every run opens the store read-only with <code>relate -d</code>. The command-line tool loads its detector rules, guidance rules and context from the graph at runtime; they are not hardcoded in the script. A missing store is a hard error. There is no server, no account and no network call.</p>
+
+  <h2>What the graph holds</h2>
+  <table class="ref-table">
+    <thead><tr><th>Measured</th><th>Value</th></tr></thead>
+    <tbody>
+      <tr><td>Nodes / relationships</td><td>825 / 880</td></tr>
+      <tr><td>Named Cypher queries</td><td>32</td></tr>
+      <tr><td>Detector rules / guidance rules</td><td>125 / 14</td></tr>
+      <tr><td>Methods / hashed documents</td><td>22 / 102</td></tr>
+      <tr><td>Uniqueness constraints</td><td>28</td></tr>
+      <tr><td>Cross-label id collisions / overloaded relationship types</td><td>0 / 0</td></tr>
+    </tbody>
+  </table>
+  <p>Node families include <code>Method</code>, <code>Construct</code>, <code>Source</code>, <code>Limit</code>, <code>GuidanceRule</code>, <code>DetectorRule</code>, <code>Query</code>, <code>PublishedPage</code>, <code>ClaimFinding</code>, <code>AuditFinding</code>, <code>Run</code> and <code>Document</code>. Relationship signatures, in the graph's own terms:</p>
+  <pre class="code"><code>(:Method)-[:USES_GUIDANCE]->(:GuidanceRule)
+(:Method)-[:MEASURES {claim_strength}]->(:Construct)
+(:Method)-[:MARKETED_AS]->(:Construct)
+(:Method)-[:LIMITED_BY]->(:Limit)
+(:Method)-[:REQUIRES]->(:Assumption)
+(:Method)-[:ABSTAINS_ON]->(:OutOfScope)</code></pre>
+
+  <h2>A query that actually runs</h2>
+  <p>This is <code>queries/21-published-copy-guidance.cypher</code>, one of the queries the tool executes on every published-copy check. It returns the ranked fixes in order:</p>
+  <pre class="code"><code>MATCH (m:Method {id: 'M17'})-[:USES_GUIDANCE]->(g:GuidanceRule)
+WHERE g.axis = 'published_copy'
+RETURN g.kind AS kind, g.axis AS axis, g.rank AS rank, g.fix AS fix,
+       g.why AS why, g.good_answer AS good_answer
+ORDER BY g.rank;</code></pre>
+
+  <h2>How a flagged line reaches its question</h2>
+  <p>The runtime queries are fixed-hop lookups: a method, its guidance rules, its limits and its sources. Query 24 walks a run finding to its guidance rule, construct, method, limits and sources. The ranked question comes from a <code>GuidanceRule</code> node; every detection rule comes from a <code>DetectorRule</code> node. Delete one rule node in a cloned store and the command-line output changes; <code>test_published_copy.py</code> checks this.</p>
+  <p><strong>The honest boundary:</strong> the graph is a queryable catalogue and audit trail, not a detector. The detectors are deterministic regular expressions loaded from the graph; no variable-length traversal computes the answer. An ablation in <code>research/relate-value-audit.md</code> removed 333 of 648 nodes with no output change. Saying the graph computes something a flat file cannot would be false.</p>
+
+  <h2>Install and reproduce</h2>
+  <pre class="code"><code>curl -sSfL https://relatedb.ai/install.sh | bash
+export PATH="$HOME/.local/bin:$PATH"
+relate --version
+git clone https://github.com/roosiq/relate-anti-slop.git
+cd relate-anti-slop
+python3 build.py &amp;&amp; python3 run.py &amp;&amp; python3 verify.py
+relate info -d ./anti-slop.rl --json
+relate clone ./store ./anti-slop.rl</code></pre>
+
+  <h2>Measured on 2026-12-05</h2>
+  <table class="ref-table">
+    <thead><tr><th>Check</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td>Test suites</td><td>26 / 26 pass</td></tr>
+      <tr><td>System-of-record verification</td><td>65 / 65</td></tr>
+      <tr><td>Fresh-process repeatability</td><td>10 / 10 on graph, info, parquet and results</td></tr>
+      <tr><td>Stale document hashes</td><td>0</td></tr>
+      <tr><td>Fresh public clone</td><td>builds, runs 32 queries and passes every suite</td></tr>
+    </tbody>
+  </table>
+  <p>These are dated build measurements, not product claims. They change when evidence is added; the current numbers live in <code>verification.json</code> and <code>repeatability.json</code>.</p>
+
+  <h2>Disclosures</h2>
+  <ul>
+    <li>Built with an AI coding agent (Hermes Agent, <code>tencent/hy4</code>) under the owner's direction. No model is called at runtime.</li>
+    <li>Reused earlier local work: <code>vendor/pipeline.py</code>, <code>vendor/fixtures.json</code> and the method review that seeded <code>sources.json</code>. Origins are listed in <code>vendor/README.md</code>.</li>
+    <li>MIT licence. No accounts, no hosted service, no network calls, no API keys.</li>
+  </ul>
+
+  <h2>What this page does not claim</h2>
+  <p>It does not say whether a flagged line was wrong, whether a suggested fix helped, or whether a reader benefited. No accuracy figure is given. The slop word lists are hand-written, not learned. No editor extension or live agent wiring ships; the contract is portable. The tool runs offline from a checkout.</p>
+
+  <p class="foot"><a href="/">Back to the plain-language page</a> &middot; <a href="https://github.com/roosiq/relate-anti-slop">Public repo</a></p>
+</main>
+</body></html>

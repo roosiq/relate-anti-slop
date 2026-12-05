@@ -1,5 +1,7 @@
 # Hackathon submission notes — Relate by Neo4j
 
+Technical detail: https://anti-slop.ryancook.name/technical
+
 Challenge: **Context, connected** — "Build a project that shows how connected
 data helps agents, apps, or people find and use the relationships that matter."
 

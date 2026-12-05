@@ -25,6 +25,19 @@ need(!/<(?:script|link|img|iframe|source)\b[^>]*\b(?:src|href)\s*=\s*["']https?:
 need(!/url\(\s*["']?https?:/i.test(css), 'external CSS url()');
 need(!/@import/i.test(css), 'CSS @import');
 
+// The technical detail page is served from a generated Worker fragment.
+const srcDir = path.join(SITE, 'src');
+const tech = fs.readFileSync(path.join(srcDir, 'technical.html'), 'utf8');
+need(tech.includes('In plain words'), 'technical page has no plain-words summary');
+need(tech.indexOf('In plain words') < tech.indexOf('<h2'),
+     'technical page must lead with the meaning');
+need(tech.includes('__SITE_ORIGIN__/technical'), 'technical page canonical missing');
+need((tech.match(/<pre\b/g) || []).length >= 2, 'technical page needs code blocks');
+need(!/<script\b/i.test(tech), 'script tag on technical page');
+need(!/\bstyle\s*=\s*["']/i.test(tech), 'inline style on technical page (CSP violation)');
+need(!/<(?:script|link|img|iframe|source)\b[^>]*\b(?:src|href)\s*=\s*["']https?:/i.test(tech),
+     'external runtime subresource on technical page');
+
 // Only deployable files in public/. No source, no manifests, no node_modules.
 const forbiddenExt = ['.js', '.mjs', '.py', '.json', '.jsonc', '.md', '.toml'];
 for (const f of fs.readdirSync(PUB, { recursive: true })) {
@@ -39,7 +52,7 @@ for (const f of fs.readdirSync(PUB, { recursive: true })) {
 const refs = new Set();
 for (const m of html.matchAll(/(?:src|href)\s*=\s*["'](\/[^"'#]+)/gi)) refs.add(m[1]);
 for (const m of css.matchAll(/url\(\s*["']?(\/[^)"']+)/gi)) refs.add(m[1]);
-const workerRoutes = new Set(['/status', '/_health']);
+const workerRoutes = new Set(['/status', '/_health', '/technical', '/technical/', '/technical.html']);
 for (const r of refs) {
   need(workerRoutes.has(r) || fs.existsSync(path.join(PUB, r)), `missing local asset: ${r}`);
 }

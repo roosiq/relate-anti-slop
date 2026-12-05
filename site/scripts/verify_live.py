@@ -90,6 +90,13 @@ try:
 except urllib.error.HTTPError as e:
     st404, b404 = e.code, e.read()
 check('unknown route branded 404', st404 == 404 and b'No claim here.' in b404, str(st404))
+stt, hdt, tb = get('/technical', 'text/html')
+check('technical detail page 200', stt == 200 and 'text/html' in hdt.get('Content-Type', ''), str(stt))
+check('technical detail page leads with the meaning',
+      b'In plain words' in tb and tb.find(b'In plain words') < tb.find(b'<h2'))
+check('technical detail page carries the real runtime query', b'MATCH (m:Method' in tb)
+check('technical detail page canonical resolves to this host', origin.encode() in tb)
+check('technical detail page states the honest boundary', b'not a detector' in tb)
 for p in ['/robots.txt', '/sitemap.xml']:
     stp, hdp, bp = get(p)
     check(f'{p} 200 and origin resolved', stp == 200 and b'__SITE_ORIGIN__' not in bp

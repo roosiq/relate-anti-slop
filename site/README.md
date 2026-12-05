@@ -60,7 +60,8 @@ domain; without it the Worker uses the request origin.
 triplets present in the CSS and in `brand/tokens.css`, no prohibited claims
 (examples inside `<code>` excluded), no external runtime refs, no inline styles,
 no scripts, and every referenced local asset exists (Worker routes `/status` and
-`/_health` are allowlisted). `verify_live.py` compares the SHA-256 of the raw
+`/_health`, `/technical`, `/technical/` and `/technical.html` are allowlisted).
+`verify_live.py` compares the SHA-256 of the raw
 response bytes to the expected body after the same token substitutions.
 
 ## Deployed preview
@@ -68,9 +69,12 @@ response bytes to the expected body after the same token substitutions.
 `https://anti-slop.ryancook.name` — custom domain on the `ryancook.name` zone,
 alongside `https://citation-needed.r-k-cook.workers.dev`. Both are served by the
 same Worker (`citation-needed`), Version ID
-`06fe5d3a-04be-4281-8e26-5aefe0cb7c60`. `verify_live.py` passes 46/46 live checks
-on both hosts; `site/qa/subdomain-desktop.png` and `subdomain-mobile.png` hold
-the browser evidence. `DRAFT_MODE=true` on this preview.
+`1d009a90-aa57-4d07-9c61-a3646fad6688`. `verify_live.py` passes 51/51 live checks
+on both hosts; `site/qa/tech-desktop.png`, `tech-mobile.png` and
+`subdomain-desktop.png` / `subdomain-mobile.png` hold the browser evidence.
+`DRAFT_MODE=true` on this preview. The `/technical` route serves the technical
+detail page from a generated Worker fragment (source `src/technical.html`), with
+`/technical/` and `/technical.html` aliases; it is public, not draft-gated.
 
 The `ryancook.name` zone auto-injects a Cloudflare Web Analytics beacon into
 custom-domain HTML. The Worker's CSP is `script-src 'none'`, so the beacon is
