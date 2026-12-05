@@ -2,70 +2,70 @@
   {
     "coverage": "EXCLUDED: build.py / run.py / diagnose.py (machinery, not anti-slop knowledge)",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   },
   {
     "coverage": "EXCLUDED: live capture of a real user draft at runtime (would mutate the judge-inspectable bundle and break hash reproducibility)",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   },
   {
     "coverage": "EXCLUDED: raw draft text and raw published-page text (privacy/retention; hashes only)",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   },
   {
     "coverage": "EXCLUDED: test_*.py, diagram_*.py, make_zip.py, assets (machinery)",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   },
   {
     "coverage": "NOTE: Document.sha256 for regenerated evidence files is a build-time snapshot; verify.py and test_repeat.py rewrite verification.json and repeatability.json after each build",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   },
   {
     "coverage": "REPRESENTED: 5 executed user-journey runs (findings, answers, revisions, improvement checks)",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   },
   {
     "coverage": "REPRESENTED: accuracy/value audits and their measured findings",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   },
   {
     "coverage": "REPRESENTED: named Cypher queries and row counts",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   },
   {
     "coverage": "REPRESENTED: project docs and spec records, as hashes",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   },
   {
     "coverage": "REPRESENTED: verification and repeatability evidence",
     "n_audits": 2,
-    "n_docs": 96,
+    "n_docs": 99,
     "n_queries": 32,
     "n_runs": 5
   }

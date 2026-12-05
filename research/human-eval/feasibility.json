@@ -1,0 +1,34 @@
+{
+ "adjudicated_records": 0,
+ "bar_min_provenance_backed_instances": 2000,
+ "can_any_subject_satisfy_bars": false,
+ "frame_records": 174,
+ "generated": "2026-12-04",
+ "held_out_source_diverse_calibration": false,
+ "human_adjudicator": null,
+ "inadmissible_existing_sources": [
+  "~/toslop-private-artifacts/qwen_weak_labels_20260702/ (model-generated silver labels)",
+  "vendor/fixtures.json (authored stand-ins)"
+ ],
+ "protected_final_adjudicated": 0,
+ "protected_final_records_available": 32,
+ "required_data": [
+  "A named human adjudicator for every record.",
+  "2000 provenance-backed adjudicated instances (currently 174 in frame, 0 adjudicated).",
+  "Verified control class with a declared denominator.",
+  "Held-out source-diverse calibration with at least two sources in dev.",
+  "A protected final set carrying both outcome classes.",
+  "At least 10 seeded stratified splits.",
+  "For world-level value: (draft, stated intent, resolved outcome) triples."
+ ],
+ "seeded_stratified_splits": 0,
+ "sources": [
+  "antemuse.com",
+  "concept.cooking",
+  "ryancook.name",
+  "toslop.com"
+ ],
+ "structural_gap": "No human adjudication exists. The frame is provenance-backed but no outcome has been resolved by an authority.",
+ "verified_controls_with_denominator": false,
+ "version": "human-eval-feasibility-v0.1"
+}

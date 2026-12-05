@@ -149,3 +149,17 @@ machine-measured (deterministic re-parse), NOT human-reviewed.
 - No independent reviewer was dispatched for this audit.
 - Nothing here upgrades the `value_created` correlation from `null` /
   `untested`, and nothing was deployed, published, pushed or submitted.
+
+
+## Human evaluation instrument (2026-12-04)
+
+`research/human-eval/` now holds a hash-only sampling frame built from real
+published pages in our own projects, blank human-adjudication records, a
+fail-closed assessor with named abstention states, the guidance intervention
+yardstick and a negative-control diagnostic. `build_frame.py` reconstructs the
+texts into a protected tree outside the repo; no raw page text is published.
+
+**The abstention verdict is unchanged.** No record has been resolved by a human;
+accuracy against resolved outcomes remains `null / untested`. The Qwen weak-label
+files are model-generated and inadmissible as ground truth. See
+`specs/changes/human-eval-instrument/proposal.md` for the predeclared bars.
