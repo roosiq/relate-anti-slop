@@ -200,9 +200,16 @@ def structural_claim_findings(text: str, rules: dict | None = None) -> list[dict
     """Extra findings derived from clause structure, mapped to existing kinds.
 
     A01: a figure is flagged wherever a change verb appears in the clause, not
-    only at sentence start. W06: unattributed trailing -ing analysis. W08:
-    vague authority attribution. Hedged/report-shaped figures are excluded.
-    Every regex here comes from a DetectorRule node in the Relate store.
+    only at sentence start. W08: vague authority attribution. Hedged/report-
+    shaped figures are excluded. Every regex here comes from a DetectorRule
+    node in the Relate store.
+
+    W06 (trailing -ing clause) is WITHDRAWN. It is an authorship-adjacent
+    triage cue, not benefit inflation, and its regex lost the POS/grammar
+    requirement: measured on 257 published research notes it produced 213
+    spurious findings on ordinary technical participial clauses. DR056/DR057
+    remain declared in the store with their partial-fidelity provenance; the
+    interpreter deliberately does not apply them.
     """
     S = (rules or get_rules())['structural']
     out = []
@@ -217,11 +224,8 @@ def structural_claim_findings(text: str, rules: dict | None = None) -> list[dict
                 out.append({'kind': 'unsupported', 'span': span,
                             'rule': 'claim:unsupported', 'status': 'hard_gap',
                             'axis': 'published_copy'})
-        pm = S['participle_clause'].search(sent.strip())
-        if pm and not S['finite_verb_exclusion'].search(pm.group(1)):
-            out.append({'kind': 'inflation', 'span': pm.group(1).strip()[:80],
-                        'rule': 'claim:inflation', 'status': 'hard_gap',
-                        'axis': 'published_copy'})
+        # W06 withdrawn: see the docstring. Do not re-add a participle rule
+        # here without a POS/dependency parser and a disclosed probe set.
         am = S['vague_authority'].search(sent)
         if am:
             out.append({'kind': 'vague_assertion', 'span': ' '.join(am.group(0).split())[:80],

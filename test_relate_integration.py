@@ -61,13 +61,20 @@ class RelateIntegration(unittest.TestCase):
         self.assertTrue(r['v'])
 
     def test_RI5_detectors_declare_graph_resident_boundary(self):
-        rows = cypher('MATCH (d:Detector) RETURN d.graph_sourced AS gs, '
+        rows = cypher('MATCH (d:Detector) RETURN d.id AS id, d.graph_sourced AS gs, '
                       'd.fix_graph_sourced AS fgs, d.implementation AS impl')
         self.assertEqual(len(rows), 3, f'expected 3 detectors, got {len(rows)}')
-        for r in rows:
-            self.assertTrue(r['gs'], 'detector must declare rules are graph-sourced')
-            self.assertTrue(r['fgs'], 'fix must still be graph-sourced')
-            self.assertIn('cypher', r['impl'])
+        by_id = {r['id']: r for r in rows}
+        self.assertEqual(set(by_id), {'DET01', 'DET02', 'DET03'})
+        # DET02 (W06) was withdrawn 2026-12-05 after 213 false positives on
+        # published research notes; it is no longer a graph-resident rule.
+        for did in ('DET01', 'DET03'):
+            self.assertTrue(by_id[did]['gs'])
+            self.assertTrue(by_id[did]['fgs'])
+            self.assertIn('cypher', by_id[did]['impl'])
+        self.assertEqual(by_id['DET02']['impl'], 'withdrawn')
+        self.assertFalse(by_id['DET02']['gs'])
+        self.assertFalse(by_id['DET02']['fgs'])
 
     def test_RI6_new_artifacts_are_hashed_as_documents(self):
         g = json.loads((ROOT / 'graph.json').read_text())

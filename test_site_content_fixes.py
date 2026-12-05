@@ -46,9 +46,13 @@ class SiteContentFixes(unittest.TestCase):
         fired = [s for s in CONTROLS if 'unsupported' in kinds(s)]
         self.assertEqual(fired, [], f'false positives on report prose: {fired}')
 
-    def test_SF3_trailing_participle_analysis_flagged(self):
+    def test_SF3_trailing_participle_analysis_withdrawn(self):
+        # W06 was withdrawn 2026-12-05: a legitimate participial clause is an
+        # authorship-adjacent cue, not benefit inflation. It produced 213
+        # spurious findings on 257 published research notes.
         s = 'The census recorded 56,998 inhabitants, creating a lively community within its borders.'
-        self.assertIn('inflation', kinds(s), 'trailing -ing analysis not detected')
+        self.assertNotIn('inflation', kinds(s),
+                         'W06 participle rule still active')
 
     def test_SF4_vague_authority_attribution_flagged(self):
         s = 'Industry experts argue the approach improves retention.'

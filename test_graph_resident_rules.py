@@ -148,14 +148,23 @@ class TestGraphResidentRules(unittest.TestCase):
     def test_GR10_detector_nodes_declare_the_new_boundary(self):
         rc, rows, err = cypher(
             ROOT / 'anti-slop.rl',
-            'MATCH (d:Detector) RETURN d.graph_sourced AS gs, '
+            'MATCH (d:Detector) RETURN d.id AS id, d.graph_sourced AS gs, '
             'd.implementation AS impl, d.fix_graph_sourced AS fgs')
         self.assertEqual(rc, 0, err)
         self.assertEqual(len(rows), 3)
-        for r in rows:
-            self.assertTrue(r['gs'], 'Detector still claims graph_sourced=false')
+        by_id = {r['id']: r for r in rows}
+        self.assertEqual(set(by_id), {'DET01', 'DET02', 'DET03'})
+        # W06 was withdrawn: it is an authorship-adjacent cue, not benefit
+        # inflation. A1 and W8 remain graph-resident rules.
+        for did in ('DET01', 'DET03'):
+            r = by_id[did]
+            self.assertTrue(r['gs'], f'{did} must declare graph-sourced rules')
             self.assertTrue(r['fgs'])
             self.assertIn('cypher', r['impl'])
+        w = by_id['DET02']
+        self.assertEqual(w['impl'], 'withdrawn')
+        self.assertFalse(w['gs'])
+        self.assertFalse(w['fgs'])
 
 
 if __name__ == '__main__':

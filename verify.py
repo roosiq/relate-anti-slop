@@ -213,10 +213,15 @@ check('INT1 93 declared patterns, 3 precedents, 3 detectors, 1 deployment',
 check('INT2 pattern probes and examples are hashed, never raw text',
       all('probe_sha256' in p and 'probe' not in p and 'example' not in p
           for p in _int['patterns']))
+_det = {d['id']: d for d in _int['detectors']}
 check('INT3 detectors declare the graph-resident boundary honestly',
-      len(_int['detectors']) == 3
-      and all(d['graph_sourced'] is True and d['fix_graph_sourced'] is True
-              and 'cypher' in d['implementation'] for d in _int['detectors']))
+      len(_det) == 3
+      and all(_det[i]['graph_sourced'] is True
+              and _det[i]['fix_graph_sourced'] is True
+              and 'cypher' in _det[i]['implementation'] for i in ('DET01', 'DET03'))
+      and _det['DET02']['implementation'] == 'withdrawn'
+      and _det['DET02']['graph_sourced'] is False
+      and _det['DET02']['fix_graph_sourced'] is False)
 check('INT4 the deployed preview is not recorded as a hosted service',
       len(_int['deployments']) == 1
       and _int['deployments'][0]['is_hosted_service'] is False

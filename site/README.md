@@ -69,7 +69,7 @@ response bytes to the expected body after the same token substitutions.
 `https://anti-slop.ryancook.name` — custom domain on the `ryancook.name` zone,
 alongside `https://citation-needed.r-k-cook.workers.dev`. Both are served by the
 same Worker (`citation-needed`), Version ID
-`1d009a90-aa57-4d07-9c61-a3646fad6688`. `verify_live.py` passes 51/51 live checks
+`78367422-11ee-4e77-93c9-5e53f891b498`. `verify_live.py` passes 51/51 live checks
 on both hosts; `site/qa/tech-desktop.png`, `tech-mobile.png` and
 `subdomain-desktop.png` / `subdomain-mobile.png` hold the browser evidence.
 `DRAFT_MODE=true` on this preview. The `/technical` route serves the technical

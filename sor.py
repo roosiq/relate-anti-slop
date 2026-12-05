@@ -114,13 +114,15 @@ DETECTORS = [
      'measured_before': '3/8', 'measured_after': '8/8',
      'note': 'Detection regexes are DetectorRule nodes loaded by read-only Cypher; '
      'the CLI is a deterministic interpreter. Fixes come from GuidanceRule nodes.'},
-    {'id': 'DET02', 'name': 'W06 trailing participle analysis', 'kind': 'inflation',
-     'implementation': 'cypher-loaded-regex', 'graph_sourced': True,
-     'fix_graph_sourced': True, 'source_file': 'diagnose.py',
+    {'id': 'DET02', 'name': 'W06 trailing participle analysis (WITHDRAWN)', 'kind': 'inflation',
+     'implementation': 'withdrawn', 'graph_sourced': False,
+     'fix_graph_sourced': False, 'source_file': 'diagnose.py',
      'function': 'structural_claim_findings',
-     'measured_before': '0', 'measured_after': '1',
-     'note': 'Detection regexes are DetectorRule nodes loaded by read-only Cypher; '
-     'the CLI is a deterministic interpreter. Fixes come from GuidanceRule nodes.'},
+     'measured_before': '0', 'measured_after': 'withdrawn 2026-12-05',
+     'note': 'W06 is an authorship-adjacent triage cue, not benefit inflation. Its regex '
+     'lost the POS/grammar requirement and fired 213 spurious findings on 257 '
+     'published research notes. Withdrawn from the claim lane; reimplementation '
+     'needs a POS/dependency parser and a disclosed probe set.'},
     {'id': 'DET03', 'name': 'W08 vague authority attribution',
      'kind': 'vague_assertion', 'implementation': 'cypher-loaded-regex',
      'graph_sourced': True, 'fix_graph_sourced': True,
@@ -134,9 +136,9 @@ DEPLOYMENT = {
     'id': 'DEP01',
     'url': 'https://anti-slop.ryancook.name',
     'workers_dev_url': 'https://citation-needed.r-k-cook.workers.dev',
-    'version_id': '1d009a90-aa57-4d07-9c61-a3646fad6688',
+    'version_id': '78367422-11ee-4e77-93c9-5e53f891b498',
     'platform': 'cloudflare-workers + custom-domain',
-    'deployed_at': '2026-12-05T02:46:15Z',
+    'deployed_at': '2026-12-05T05:30:09Z',
     'draft_mode': True,
     'is_hosted_service': False,
     'label': 'labelled preview; not a hosted service or publication',
@@ -246,9 +248,11 @@ def _gap_layer(doc_id):
     # Rule -> declared Pattern, with an honest fidelity note.
     for rid, pid, fidelity, note in [
         ('DR056', 'W06', 'partial',
-         'regex lost the POS/grammar requirement; a noun ending in -ing fires the rule'),
+         'regex lost the POS/grammar requirement; a noun ending in -ing fires the rule. '
+         'WITHDRAWN 2026-12-05 from the published-copy claim lane after 213 false positives '
+         'on 257 published research notes'),
         ('DR057', 'W06', 'partial',
-         'finite-verb guard does not exclude coordinated noun lists'),
+         'finite-verb guard does not exclude coordinated noun lists; withdrawn with DR056'),
         ('DR055', 'W08', 'partial',
          'phrase list instead of the indefinite-plural subject class'),
         ('DR053', 'A01', 'partial', 'sentence-initial change verb only'),
