@@ -18,7 +18,7 @@ full battery and re-audit the changed tree.
 
 ## Acceptance
 
-1. Zero absolute `/home/ryan/...` runtime dependencies in shipped Python.
+1. Zero absolute `/orig-host/...` runtime dependencies in shipped Python.
 2. A clean-room extraction of the zip can rebuild the graph and run the CLI
    without any host project directory.
 3. No `AuditFinding` with `status='ABSTAIN'` carries a numeric `value`; a

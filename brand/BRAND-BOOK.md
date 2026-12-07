@@ -209,7 +209,7 @@ internal DONE/STAND-IN/OPEN/CLOSED status table. shadcn surfaces: `bg-card`,
 
 ## 6. Asset manifest
 
-All paths relative to `/home/ryan/relate-anti-slop/brand/`. Lettering in every
+All paths relative to `/orig-host/relate-anti-slop/brand/`. Lettering in every
 SVG is editable `<text>`; PNG/WebP plates are text-free. Nothing makes an
 external request. [VERIFIED]
 

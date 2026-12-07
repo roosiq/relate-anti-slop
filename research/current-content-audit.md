@@ -15,7 +15,7 @@ blind spot, not the all-clear.
 **Source artifact (pulled first, 2026-12-04):** `https://citation-needed.r-k-cook.workers.dev/` —
 HTTP 200, `text/html`, 10,311 bytes, sha256 `cecc26a6015701dacd23…`, 4,020
 chars of prose in 99 text nodes, truth strip present, 3 `data-pending`
-placeholders. Source file: `/home/ryan/relate-anti-slop/site/src/index.html`
+placeholders. Source file: `/orig-host/relate-anti-slop/site/src/index.html`
 (line numbers below). Captured runs: `research/current-content-audit-evidence.txt`.
 
 ---

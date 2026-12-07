@@ -99,11 +99,11 @@ result.
 
 ## Sources (local paths)
 
-- `/home/ryan/relate-anti-slop/diagnose.py` — `load_graph_context`,
+- `/orig-host/relate-anti-slop/diagnose.py` — `load_graph_context`,
   `render_published`, `render`, `main`, `claim_audit`, `style_audit`.
-- `/home/ryan/relate-anti-slop/queries/17,19,20,21,23,27-*.cypher`.
-- `/home/ryan/relate-anti-slop/methods.json` — canonical flat parameter file.
-- `/home/ryan/relate-anti-slop/build.py` — `method_measures` / `method_limits` /
+- `/orig-host/relate-anti-slop/queries/17,19,20,21,23,27-*.cypher`.
+- `/orig-host/relate-anti-slop/methods.json` — canonical flat parameter file.
+- `/orig-host/relate-anti-slop/build.py` — `method_measures` / `method_limits` /
   `method_evidence` derived from `methods[].measures/limits/source_ids`.
-- `/home/ryan/.hermes/cache/scratch/graph-ablation/flat_shim.py` — flat baseline.
-- `/home/ryan/relate-anti-slop/test_graph_runtime.py::test_HG4` — edit-a-rule proof.
+- `/orig-host/.hermes/cache/scratch/graph-ablation/flat_shim.py` — flat baseline.
+- `/orig-host/relate-anti-slop/test_graph_runtime.py::test_HG4` — edit-a-rule proof.

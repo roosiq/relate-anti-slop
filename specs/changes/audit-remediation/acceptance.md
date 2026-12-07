@@ -10,7 +10,7 @@
 
 | AC | Result |
 |----|--------|
-| 1 | Zero `/home/ryan/...` runtime paths in shipped Python (excluding provenance comments). All inputs under `vendor/`. |
+| 1 | Zero `/orig-host/...` runtime paths in shipped Python (excluding provenance comments). All inputs under `vendor/`. |
 | 2 | Clean-room: an extracted zip rebuilds the graph with `build.rb.__file__` resolving **inside** the extracted tree; `python3 build.py` and the CLI run there. |
 | 3 | `AuditFinding` abstentions carry `value: null` and `abstains: true`; query 26 + `verify.py` gate enforce it. No numeric sentinel. |
 | 4 | Six of six bare-figure claims flagged, zero of five clean controls fired; disclosed in `claim-coverage.json`. Existing `test_published_copy.py` remains green. |

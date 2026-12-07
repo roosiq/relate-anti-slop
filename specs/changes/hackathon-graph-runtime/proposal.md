@@ -4,7 +4,7 @@ status: approved-for-implementation
 authorization: "We need to update this to make it relevant for the hackathon" (owner, 2026-12-03)
 date: 2026-12-03
 extends: specs/changes/user-facing-entry-point
-target: /home/ryan/relate-anti-slop
+target: /orig-host/relate-anti-slop
 ---
 
 # Make Relate load-bearing at runtime
@@ -70,7 +70,7 @@ python3 diagnose.py --text "x" --graph /nonexistent/path.rl   # must fail
 
 ## Must not change
 
-- `/home/ryan/antemuse/**`, `/home/ryan/reader-burden/**`, the 24 wiki pages,
+- `/orig-host/antemuse/**`, `/orig-host/reader-burden/**`, the 24 wiki pages,
   `fixtures.json`, `sources.json`, the ledger.
 - The existing 18 query results, 22 executed findings, 6 conflation rows,
   `value_created_correlation: null`, `accuracy_vs_resolved_outcomes: null`.

@@ -4,7 +4,7 @@ status: approved-for-implementation
 authorization: "I want a strong submission, so let's fix this and then we need to build the branding and business case" (owner, 2026-12-03)
 date: 2026-12-03
 extends: specs/changes/hackathon-graph-runtime
-target: /home/ryan/relate-anti-slop
+target: /orig-host/relate-anti-slop
 ---
 
 # Re-aim the runtime lane at published copy, then build the submission case
@@ -73,7 +73,7 @@ python3 test_published_copy.py        # RED first, then GREEN
 python3 build.py && python3 run.py && python3 verify.py && python3 test_repeat.py
 relate -d ./anti-slop.rl --json < queries/22-published-copy-findings.cypher
 python3 diagnose.py --mode published --text "<published copy>"
-python3 /home/ryan/.hermes/skills/research/grounded-citations/scripts/sources.py verify BUSINESS-CASE.md
+python3 /orig-host/.hermes/skills/research/grounded-citations/scripts/sources.py verify BUSINESS-CASE.md
 ```
 
 ## Part B — branding and business case
@@ -95,8 +95,8 @@ python3 /home/ryan/.hermes/skills/research/grounded-citations/scripts/sources.py
 
 ## Must not change
 
-- `/home/ryan/antemuse/**`, `/home/ryan/concept.cooking/**`,
-  `/home/ryan/atelier-memory/**`, `/home/ryan/reader-burden/**`, the wiki.
+- `/orig-host/antemuse/**`, `/orig-host/concept.cooking/**`,
+  `/orig-host/atelier-memory/**`, `/orig-host/reader-burden/**`, the wiki.
 - The 26 real examples, `fixtures.json`, `sources.json`, the wiki ledger.
 - The existing 22 executed findings, 6 conflation rows, C4 negative control,
   `value_created_correlation: null`, `accuracy_vs_resolved_outcomes: null`.

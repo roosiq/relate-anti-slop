@@ -2,7 +2,7 @@
 
 ## Goal
 
-Apply every finding from `/home/ryan/relate-lpg-schema-audit.md` (F01–F15) to
+Apply every finding from `/orig-host/relate-lpg-schema-audit.md` (F01–F15) to
 the anti-slop Relate store: declared uniqueness constraints and indexes, a
 globally unique identity key with no cross-label id collisions, one meaning per
 relationship type, homogeneous `:Method` schema, persisted source provenance,

@@ -16,7 +16,7 @@
 | Fresh public clone | builds and passes every suite |
 
 Exact command output and the 257-note before/after corpus comparison are in the
-external evidence report `/home/ryan/antislop-w06-fix-evidence.md` (not hashed,
+external evidence report `/orig-host/antislop-w06-fix-evidence.md` (not hashed,
 so it can carry the post-settle measurement without making the graph stale).
 
 ## What changed

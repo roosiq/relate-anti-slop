@@ -158,10 +158,10 @@ Sources for gate status: `SUBMISSION.md:97-98,105`; `HACKATHON.md:98`;
 
 ## Sources
 
-- `https://relate.devpost.com/rules` — `/home/ryan/.hermes/cache/web/relate.devpost.com-3a3ab12304.md`
-- `https://relate.devpost.com/` — `/home/ryan/.hermes/cache/web/relate.devpost.com-5436a69dea6e490a.cache.md`
-- `project-gallery` pages 1–8 — `/home/ryan/.hermes/cache/web/relate.devpost.com-*.cache.md`
-- `/home/ryan/relate-anti-slop/manifest.json`, `verification.json`,
+- `https://relate.devpost.com/rules` — `/orig-host/.hermes/cache/web/relate.devpost.com-3a3ab12304.md`
+- `https://relate.devpost.com/` — `/orig-host/.hermes/cache/web/relate.devpost.com-5436a69dea6e490a.cache.md`
+- `project-gallery` pages 1–8 — `/orig-host/.hermes/cache/web/relate.devpost.com-*.cache.md`
+- `/orig-host/relate-anti-slop/manifest.json`, `verification.json`,
   `repeatability.json`, `graph.json`
-- `/home/ryan/relate-anti-slop/SUBMISSION.md`, `HACKATHON.md`, `README.md`
-- `/home/ryan/relate-anti-slop/research/relate-value-audit.md`
+- `/orig-host/relate-anti-slop/SUBMISSION.md`, `HACKATHON.md`, `README.md`
+- `/orig-host/relate-anti-slop/research/relate-value-audit.md`

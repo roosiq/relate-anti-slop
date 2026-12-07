@@ -28,13 +28,18 @@ class HumanEvalInstrument(unittest.TestCase):
         for r in d['records']:
             self.assertRegex(r['content_sha256'], r'^[0-9a-f]{64}$')
             import hashlib
-            src = Path(r['source_path'])
-            if src.exists():
+            import os
+            # Provenance is repository-relative; resolve against a configured
+            # source root only when one is available. On a clean clone the
+            # frame must still carry recoverable https provenance.
+            self.assertFalse(Path(r['source_path']).is_absolute(),
+                             'host-absolute path in frame (RED)')
+            root = os.environ.get('ANTISLOP_SOURCE_ROOT')
+            src = (Path(root) / r['source_path']) if root else None
+            if src is not None and src.exists():
                 self.assertEqual(hashlib.sha256(src.read_bytes()).hexdigest(),
                                  r['content_sha256'], 'hash drift (RED)')
             else:
-                # On a clean clone the source pages live in our other repos;
-                # the frame must still carry recoverable https provenance.
                 self.assertTrue(r['source_url'].startswith('https://'),
                                 'external source has no https provenance (RED)')
             for k in ('page_text', 'body', 'html', 'raw_text'):
@@ -107,7 +112,10 @@ class HumanEvalInstrument(unittest.TestCase):
         self.assertEqual(assess.validate_corpus(good), [], 'restore not green (RED)')
 
     def test_intervention_fails_closed_on_identity(self):
-        page = load(HE / 'sampling-frame.json')['records'][0]['source_path']
+        # Use a vendored page that ships with the repo, so the identity probe
+        # never depends on a sibling checkout that only exists on one machine.
+        page = str(ROOT / 'vendor' / 'published-pages' /
+                   '2026-10-10-wordgate-digits' / 'index.html')
         out = subprocess.run([sys.executable, str(HE / 'intervention.py'), page, page],
                              text=True, capture_output=True, timeout=120)
         self.assertEqual(out.returncode, 0, out.stderr[:300])
@@ -122,6 +130,12 @@ class HumanEvalInstrument(unittest.TestCase):
         d = json.loads(out.stdout)
         self.assertFalse(d['admissible_as_human_ground_truth'])
         self.assertIn('confound', d['interpretation'].lower() + d['note'].lower())
+
+    def test_negative_control_is_machine_independent(self):
+        nc = (HE / 'negative_control.py').read_text()
+        self.assertNotIn("'toslop-private-artifacts/", nc,
+                         'negative control hardcodes a private home artifact')
+        self.assertIn('ANTISLOP_WEAK_LABELS', nc)
 
     def test_feasibility_ledger_names_the_gap(self):
         d = load(HE / 'feasibility.json')

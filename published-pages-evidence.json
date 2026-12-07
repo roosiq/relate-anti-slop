@@ -6,7 +6,7 @@
   "n_in_graph": 8,
   "pages": [
     {
-      "path": "/home/ryan/antemuse/public/lab/2026-10-11-clean-tier-label/index.html",
+      "path": "/orig-host/antemuse/public/lab/2026-10-11-clean-tier-label/index.html",
       "slug": "2026-10-11-clean-tier-label",
       "sha256": "114bd643468ffb1b040b72f8b7e0a9340ea63d98aaf71fc90b6ffa72a7cce554",
       "chars": 3736,
@@ -23,7 +23,7 @@
       "id": "P01"
     },
     {
-      "path": "/home/ryan/antemuse/public/lab/2026-10-11-edit-study-buzzwords/index.html",
+      "path": "/orig-host/antemuse/public/lab/2026-10-11-edit-study-buzzwords/index.html",
       "slug": "2026-10-11-edit-study-buzzwords",
       "sha256": "d65271a7cbb124839ca87cb8bfeb982795a32dcbb7b9fd6de4c34871cf0f4b92",
       "chars": 4864,
@@ -38,7 +38,7 @@
       "id": "P02"
     },
     {
-      "path": "/home/ryan/antemuse/public/lab/2026-10-11-edit-study-checklist/index.html",
+      "path": "/orig-host/antemuse/public/lab/2026-10-11-edit-study-checklist/index.html",
       "slug": "2026-10-11-edit-study-checklist",
       "sha256": "30175f74248b105090ab0618fc7d56d274d1189b1e918c9dbf5bad5d4297de9f",
       "chars": 3175,
@@ -53,7 +53,7 @@
       "id": "P03"
     },
     {
-      "path": "/home/ryan/antemuse/public/lab/2026-10-11-verdict-direction-gloss/index.html",
+      "path": "/orig-host/antemuse/public/lab/2026-10-11-verdict-direction-gloss/index.html",
       "slug": "2026-10-11-verdict-direction-gloss",
       "sha256": "c1420fa9f8fe532b70c02d3e4594191d84b8d268b99e710464ce3777931e5efd",
       "chars": 3534,
@@ -69,7 +69,7 @@
       "id": "P04"
     },
     {
-      "path": "/home/ryan/antemuse/public/lab/2026-10-10-slop-likeness-label/index.html",
+      "path": "/orig-host/antemuse/public/lab/2026-10-10-slop-likeness-label/index.html",
       "slug": "2026-10-10-slop-likeness-label",
       "sha256": "28ecc157f36506c2620876d5331a89358e6bed4ce3911b977ed0e47d13a1f721",
       "chars": 4268,
@@ -80,7 +80,7 @@
       "id": "P05"
     },
     {
-      "path": "/home/ryan/antemuse/public/lab/2026-10-10-wordgate-digits/index.html",
+      "path": "/orig-host/antemuse/public/lab/2026-10-10-wordgate-digits/index.html",
       "slug": "2026-10-10-wordgate-digits",
       "sha256": "c00afb4f2a8221c7ef2a149d1b21decc3669423dc6a94460f55920429c36be22",
       "chars": 2191,
@@ -91,7 +91,7 @@
       "id": "P06"
     },
     {
-      "path": "/home/ryan/antemuse/public/lab/2026-10-11-antemuse-assets-binding/index.html",
+      "path": "/orig-host/antemuse/public/lab/2026-10-11-antemuse-assets-binding/index.html",
       "slug": "2026-10-11-antemuse-assets-binding",
       "sha256": "d9b893deff26e418c7dd5588605166ba69f28422ea548981c99faccb292e1fa2",
       "chars": 5381,
@@ -102,7 +102,7 @@
       "id": "P07"
     },
     {
-      "path": "/home/ryan/antemuse/public/lab/2026-10-11-antemuse-assets-miss/index.html",
+      "path": "/orig-host/antemuse/public/lab/2026-10-11-antemuse-assets-miss/index.html",
       "slug": "2026-10-11-antemuse-assets-miss",
       "sha256": "bee23fe7c71b272d54f078e7e141f5390919bd6454451d96bf3ef131253b8c34",
       "chars": 5388,

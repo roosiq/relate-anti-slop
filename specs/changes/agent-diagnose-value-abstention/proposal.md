@@ -3,7 +3,7 @@ change-id: agent-diagnose-value-abstention
 status: implemented-and-verified
 authorization: "Spec then build and test" (owner, 2026-12-03)
 date: 2026-12-03
-target: /home/ryan/relate-anti-slop
+target: /orig-host/relate-anti-slop
 repo_status: standalone research artifact directory; NOT a git repository
 ---
 
@@ -69,7 +69,7 @@ It must never invent owners, dates, quantities or claims.
 | AC10 | Full battery green: py_compile, `test_diagnose.py`, `build.py`, all queries, `verify.py`, `test_repeat.py`. |
 | AC11 | No repo modified, nothing deployed. |
 
-## Affected paths (all under /home/ryan/relate-anti-slop)
+## Affected paths (all under /orig-host/relate-anti-slop)
 
 - `specs/changes/agent-diagnose-value-abstention/{proposal,design,tasks,acceptance}.md` (new)
 - `methods.json` — constructs C7/C8, out-of-scope O6, limits L20/L21, method M16
@@ -88,14 +88,14 @@ python3 build.py && python3 run.py && python3 verify.py && python3 test_repeat.p
 relate -d ./store --json < queries/17-value-created-coverage.cypher
 relate -d ./store --json < queries/18-ambiguity-coverage.cypher
 python3 diagnose.py --text "Several things need to be handled soon."
-cd /home/ryan/antemuse && git status --short --branch
-cd /home/ryan/reader-burden && git status --short --branch
+cd /orig-host/antemuse && git status --short --branch
+cd /orig-host/reader-burden && git status --short --branch
 ```
 
 ## Must not change
 
-- `/home/ryan/antemuse/**`, `/home/ryan/reader-burden/**`,
-  `/home/ryan/slop-wiki/wiki/**`, `/home/ryan/toslop/**`, any live repo.
+- `/orig-host/antemuse/**`, `/orig-host/reader-burden/**`,
+  `/orig-host/slop-wiki/wiki/**`, `/orig-host/toslop/**`, any live repo.
 - `fixtures.json` (the 26 real examples), `sources.json`, the wiki citation
   ledger, the 24 wiki pages.
 - The existing 16 queries' semantics, the 22 executed findings, the 6

@@ -17,7 +17,7 @@ unreviewed output, social/reputational cost, task mismatch) are declared as
 explicit `ABSTAINS_ON` nodes on the example, never scored as zero.
 
 Fixtures are the real examples collected 2026-12-02 in
-/home/ryan/reader-burden/wiki/35-workplace-slop-complaints.md plus the curated
+/orig-host/reader-burden/wiki/35-workplace-slop-complaints.md plus the curated
 reader_burden_challenge.v1.jsonl examples. Rules are pure functions of the
 input: no models, randomness, timestamps, or network.
 """
@@ -37,7 +37,7 @@ RELATE = os.environ.get("RELATE_BIN", "relate")
 HERE = Path(__file__).resolve().parent
 
 # --------------------------------------------------------------------------
-# Deterministic rules (mirrored in spirit from /home/ryan/antemuse/worker/
+# Deterministic rules (mirrored in spirit from /orig-host/antemuse/worker/
 # corporate-scorer.js; simplified on purpose and documented as a proxy).
 # --------------------------------------------------------------------------
 

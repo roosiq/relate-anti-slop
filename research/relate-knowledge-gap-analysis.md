@@ -208,20 +208,20 @@ at runtime.[13]
 
 ## Sources
 
-[1] file:///home/ryan/relate-anti-slop/anti-slop.rl — anti-slop.rl
-[2] file:///home/ryan/relate-anti-slop/graph.json — graph.json
-[3] file:///home/ryan/relate-anti-slop/research/pattern-registry.json — research/pattern-registry.json
-[4] file:///home/ryan/relate-anti-slop/research/pattern-registry.md — research/pattern-registry.md
-[5] file:///home/ryan/relate-anti-slop/research/wikipedia-ai-writing-patterns.md — research/wikipedia-ai-writing-patterns.md
-[6] file:///home/ryan/relate-anti-slop/accuracy-and-value-audit.md — accuracy-and-value-audit.md
-[7] file:///home/ryan/relate-anti-slop/research/content-fix-architecture.md — research/content-fix-architecture.md
-[8] file:///home/ryan/relate-anti-slop/research/unslop-skill-audit.md — research/unslop-skill-audit.md
-[9] file:///home/ryan/relate-anti-slop/research/relate-integration-state.md — research/relate-integration-state.md
-[10] file:///home/ryan/relate-anti-slop/research/score-levers.md — research/score-levers.md
-[11] file:///home/ryan/relate-anti-slop/research/hackathon-scorecard.md — research/hackathon-scorecard.md
-[12] file:///home/ryan/relate-anti-slop/queries/28-integration-overview.cypher — queries/28-integration-overview.cypher
-[13] file:///home/ryan/relate-anti-slop/queries/25-system-of-record-coverage.cypher — queries/25-system-of-record-coverage.cypher
-[14] file:///home/ryan/relate-anti-slop/UNSLOP.md — UNSLOP.md
-[15] file:///home/ryan/relate-anti-slop/SUBMISSION.md — SUBMISSION.md
-[17] file:///home/ryan/relate-anti-slop/research/relate-value-audit.md — research/relate-value-audit.md
-[18] file:///home/ryan/reader-burden/graph/commitment-slots.rl — reader-burden commitment-slots.rl
+[1] file:///orig-host/relate-anti-slop/anti-slop.rl — anti-slop.rl
+[2] file:///orig-host/relate-anti-slop/graph.json — graph.json
+[3] file:///orig-host/relate-anti-slop/research/pattern-registry.json — research/pattern-registry.json
+[4] file:///orig-host/relate-anti-slop/research/pattern-registry.md — research/pattern-registry.md
+[5] file:///orig-host/relate-anti-slop/research/wikipedia-ai-writing-patterns.md — research/wikipedia-ai-writing-patterns.md
+[6] file:///orig-host/relate-anti-slop/accuracy-and-value-audit.md — accuracy-and-value-audit.md
+[7] file:///orig-host/relate-anti-slop/research/content-fix-architecture.md — research/content-fix-architecture.md
+[8] file:///orig-host/relate-anti-slop/research/unslop-skill-audit.md — research/unslop-skill-audit.md
+[9] file:///orig-host/relate-anti-slop/research/relate-integration-state.md — research/relate-integration-state.md
+[10] file:///orig-host/relate-anti-slop/research/score-levers.md — research/score-levers.md
+[11] file:///orig-host/relate-anti-slop/research/hackathon-scorecard.md — research/hackathon-scorecard.md
+[12] file:///orig-host/relate-anti-slop/queries/28-integration-overview.cypher — queries/28-integration-overview.cypher
+[13] file:///orig-host/relate-anti-slop/queries/25-system-of-record-coverage.cypher — queries/25-system-of-record-coverage.cypher
+[14] file:///orig-host/relate-anti-slop/UNSLOP.md — UNSLOP.md
+[15] file:///orig-host/relate-anti-slop/SUBMISSION.md — SUBMISSION.md
+[17] file:///orig-host/relate-anti-slop/research/relate-value-audit.md — research/relate-value-audit.md
+[18] file:///orig-host/reader-burden/graph/commitment-slots.rl — reader-burden commitment-slots.rl

@@ -4,7 +4,7 @@ status: approved-for-implementation
 authorization: "We want to guide the user to make improvements based on the results of our parsing. Please revisit." (owner, 2026-12-03)
 date: 2026-12-03
 extends: specs/changes/agent-diagnose-value-abstention
-target: /home/ryan/relate-anti-slop
+target: /orig-host/relate-anti-slop
 ---
 
 # Guidance loop: from parsing results to a better draft

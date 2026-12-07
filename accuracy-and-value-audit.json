@@ -9,25 +9,25 @@
     "boundary": "durable research artifact",
     "content": "complaint excerpts + authored challenge sentences",
     "n": 26,
-    "path": "/home/ryan/relate-reader-burden/fixtures.json"
+    "path": "/orig-host/relate-reader-burden/fixtures.json"
    },
    {
     "adjudication": "no per-draft outcomes",
     "boundary": "durable research artifact",
     "content": "method/claim source URLs",
     "n": 245,
-    "path": "/home/ryan/slop-wiki/ledger.json"
+    "path": "/orig-host/slop-wiki/ledger.json"
    },
    {
     "adjudication": "null / untested",
     "boundary": "durable research artifact",
     "content": "the abstention record itself",
     "n": 1,
-    "path": "/home/ryan/relate-anti-slop/value-created-diagnostic.json"
+    "path": "/orig-host/relate-anti-slop/value-created-diagnostic.json"
    }
   ],
   "resolved_outcome_corpus_exists": false,
-  "search_performed": "find /home/ryan for *challenge*.jsonl, *verdict*.json, *gold*.json \u2014 only unrelated worktree-merge and ontology-swarm gold files exist",
+  "search_performed": "find /orig-host for *challenge*.jsonl, *verdict*.json, *gold*.json \u2014 only unrelated worktree-merge and ontology-swarm gold files exist",
   "structural_gap": "No locally available corpus resolves value created or reader burden per draft. Further retrieval lanes will not change the abstention state."
  },
  "data_required": [

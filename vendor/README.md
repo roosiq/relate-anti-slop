@@ -6,9 +6,9 @@ bundle.
 
 | Path | Origin | Used by |
 |---|---|---|
-| `pipeline.py`, `fixtures.json` | `/home/ryan/relate-reader-burden` | `build.py`, `diagnose.py`, `test_diagnose.py` |
-| `wiki-pages.json` | 24 filenames from `/home/ryan/slop-wiki/wiki` | `build.py` (WikiPage nodes) |
-| `published-pages/*/index.html` | 22 real LLM-generated lab pages from `/home/ryan/antemuse/public/lab` | `test_published_copy.py` PC3, `SUBMISSION.md` demo, `build_published_evidence.py` |
+| `pipeline.py`, `fixtures.json` | `/orig-host/relate-reader-burden` | `build.py`, `diagnose.py`, `test_diagnose.py` |
+| `wiki-pages.json` | 24 filenames from `/orig-host/slop-wiki/wiki` | `build.py` (WikiPage nodes) |
+| `published-pages/*/index.html` | 22 real LLM-generated lab pages from `/orig-host/antemuse/public/lab` | `test_published_copy.py` PC3, `SUBMISSION.md` demo, `build_published_evidence.py` |
 | `sources.py`, `_hermes_home.py` | grounded-citations skill scripts | `test_published_copy.py` PC7 citation verification |
 | `diagram_primitives.py` | technical-diagram-delivery skill | `diagram_bundle.py`, `diagram_workflow.py` |
 

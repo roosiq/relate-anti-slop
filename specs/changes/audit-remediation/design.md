@@ -12,7 +12,7 @@ resolves these via `ROOT / 'vendor'` where `ROOT = Path(__file__).resolve().pare
 - `diagnose.py`, `test_diagnose.py`: `sys.path.insert(0, str(ROOT/'vendor'))`.
 - `test_published_copy.py`: `SOURCES_PY = ROOT/'vendor'/'sources.py'`; PC3 globs
   `vendor/published-pages/*/index.html`; `tempfile.mkdtemp` uses the default
-  temp dir, not `/home/ryan/.hermes/cache/scratch`.
+  temp dir, not `/orig-host/.hermes/cache/scratch`.
 - `test_graph_runtime.py`: same temp-dir change.
 - `diagram_bundle.py`, `diagram_workflow.py`: import primitives from `vendor/`.
 - `build_published_evidence.py`: `--roots` defaults to `vendor/published-pages`;
@@ -24,7 +24,7 @@ resolves these via `ROOT / 'vendor'` where `ROOT = Path(__file__).resolve().pare
 
 Verification: extract the zip to scratch, assert `build.rb.__file__` resolves
 inside the extracted tree, and run build + CLI there. A static check asserts no
-`/home/ryan/` runtime path remains in shipped Python.
+`/orig-host/` runtime path remains in shipped Python.
 
 ## I1 abstention integrity
 

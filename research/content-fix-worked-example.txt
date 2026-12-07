@@ -1,5 +1,5 @@
 WORKED EXAMPLE — current-state gap, captured 2026-12-04
-Working directory: /home/ryan/relate-anti-slop
+Working directory: /orig-host/relate-anti-slop
 
 === INPUT (verbatim, single line) ===
 Industry experts argue our platform leverages a robust framework, boosting productivity by 300%.

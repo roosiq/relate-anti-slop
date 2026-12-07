@@ -1,19 +1,22 @@
-# Generated / local-only artifacts -- not published
+# Local-only working artifacts — never part of the submission bundle.
+relate-anti-slop.zip
 __pycache__/
 *.pyc
-*.pyo
-.DS_Store
-.env
-*.zip
 repeats/
+store-copy/
+.hermes/
+.hermes-cache/
+*.tmp
+.DS_Store
 
-# Video/music trial artifacts are not part of the submission. The text-only
-# share copies and composition HTML under these trees ARE tracked deliberately.
-brag-output/*.mp4
-brag-output/*.jpg
-brag-output/*.png
-brag-output/work/
-brag-output-full/*/composition/assets/
-brag-output-full/*/frames/
-brag-output-full/*/render*.mp4
-brag-output-full/work/
+# Generated local runtime state — machine-specific, never commit.
+# Miniflare / Wrangler emulator state (SQLite + WAL + SHM).
+site/.wrangler/
+# Relate directory-store write-ahead log and lock/writer marker files.
+store/wal/
+store/.relate.lock
+store/.relate.writer
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log

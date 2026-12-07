@@ -142,9 +142,9 @@ Levers 4 and 5 overlap with 1 and may not add cleanly.
 ## Sources
 
 - `https://relate.devpost.com/rules`, `https://relate.devpost.com/` — cached
-  under `/home/ryan/.hermes/cache/web/relate.devpost.com-*.md`
-- `/home/ryan/relate-anti-slop/research/hackathon-scorecard.md`,
+  under `/orig-host/.hermes/cache/web/relate.devpost.com-*.md`
+- `/orig-host/relate-anti-slop/research/hackathon-scorecard.md`,
   `research/relate-value-audit.md`
-- `/home/ryan/relate-anti-slop/diagnose.py` (`CLAIM_PATTERNS`, regexes),
+- `/orig-host/relate-anti-slop/diagnose.py` (`CLAIM_PATTERNS`, regexes),
   `graph.json` (`patterns`, `guidance_rules`), `accuracy-and-value-audit.json`
-- `/home/ryan/relate-anti-slop/SUBMISSION.md`, `HACKATHON.md`, `README.md`
+- `/orig-host/relate-anti-slop/SUBMISSION.md`, `HACKATHON.md`, `README.md`

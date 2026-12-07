@@ -23,7 +23,7 @@ verdicts, no (draft, stated intent, resolved outcome) triples, no held-out
 source-diverse calibration, no protected final set, no ≥2,000
 provenance-backed instances. A numeric placeholder would fabricate evidence.
 
-A search of `/home/ryan` for `*challenge*.jsonl`, `*verdict*.json` and
+A search of `/orig-host` for `*challenge*.jsonl`, `*verdict*.json` and
 `*gold*.json*` returned only unrelated worktree-merge and ontology-swarm gold
 files. **No locally available corpus resolves value created or reader burden
 per draft** — this is a structural gap; further retrieval lanes will not change

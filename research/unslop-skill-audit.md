@@ -28,9 +28,9 @@ which is the gap this research turn exposes.
 
 | Artifact | Path | State |
 |---|---|---|
-| Installed skill | `/home/ryan/.hermes/skills/unslop-draft/SKILL.md` | 168 lines, plain file (not a symlink, not a git repo), mtime 2026-12-03 20:26 |
-| Skill reference | `/home/ryan/.hermes/skills/unslop-draft/references/build-and-verify-pipeline.md` | 66 lines |
-| Portable contract | `/home/ryan/relate-anti-slop/UNSLOP.md` | 125 lines, hashed as a `Document` by `sor.py` |
+| Installed skill | `/orig-host/.hermes/skills/unslop-draft/SKILL.md` | 168 lines, plain file (not a symlink, not a git repo), mtime 2026-12-03 20:26 |
+| Skill reference | `/orig-host/.hermes/skills/unslop-draft/references/build-and-verify-pipeline.md` | 66 lines |
+| Portable contract | `/orig-host/relate-anti-slop/UNSLOP.md` | 125 lines, hashed as a `Document` by `sor.py` |
 | Graph | `anti-slop-method-graph-v0.6` | `relate info`: 522 nodes / 552 relationships |
 | Query files | `queries/*.cypher` | 27; `results/_run_summary.json`: 27 ok, 0 failed |
 | Runtime queries | `diagnose.py::load_graph_context()` | 5 (`19`, `21`, `20`, `23`, `17`), plus `27` in style mode |
@@ -81,7 +81,7 @@ ABSTAIN remains, explained).
 
 ## Installed skill — current [VERIFIED]
 
-`/home/ryan/.hermes/skills/unslop-draft/SKILL.md` already documents `--mode
+`/orig-host/.hermes/skills/unslop-draft/SKILL.md` already documents `--mode
 style`, `C10`-equivalent writing plainness, five separate constructs, the
 plain-language mandate, `test_writing_style.py`, the transcript-parser
 regression ("before changing any emitted string, grep the repo…"), the

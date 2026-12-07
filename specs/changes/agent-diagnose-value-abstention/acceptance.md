@@ -1,6 +1,6 @@
 # Acceptance — exact commands and expected output
 
-All commands run from `/home/ryan/relate-anti-slop`.
+All commands run from `/orig-host/relate-anti-slop`.
 
 | AC | Command | Expected |
 |----|---------|----------|
@@ -14,7 +14,7 @@ All commands run from `/home/ryan/relate-anti-slop`.
 | AC8 | `python3 test_diagnose.py` | 10/10 byte-identical outputs; no files created |
 | AC9 | `python3 test_diagnose.py` | clear control yields 0 ambiguity findings, abstention still present |
 | AC10 | full battery | `verify.py` all pass; `test_repeat.py` 10/10; 18/18 queries |
-| AC11 | `git status` in `/home/ryan/antemuse`, `/home/ryan/reader-burden` | unchanged from baseline |
+| AC11 | `git status` in `/orig-host/antemuse`, `/orig-host/reader-burden` | unchanged from baseline |
 
 Baseline (measured before this change): store 372 nodes / 397 relationships,
 16/16 queries, 16/16 checks, 10/10 repeatability, 22 executed findings,
@@ -36,7 +36,7 @@ No command in this file deploys, publishes, pushes, merges or submits anything.
 | AC8 | 10/10 byte-identical; no files created. |
 | AC9 | clear control: 0 findings, `No ambiguity findings`, abstention present. |
 | AC10 | py_compile OK; `test_diagnose.py` 8/8; 18/18 queries; `verify.py` 25/25 (3 added by the accuracy-and-value audit); `test_repeat.py` 10/10 on graph/info/parquet/results; bundle match True; negative control True. |
-| AC11 | `/home/ryan/antemuse` and `/home/ryan/reader-burden` working trees unchanged. |
+| AC11 | `/orig-host/antemuse` and `/orig-host/reader-burden` working trees unchanged. |
 
 **Post-implementation accuracy-and-value audit** (owner request: "Test the
 accuracy and value of what we're making here. Not just the code validity"):

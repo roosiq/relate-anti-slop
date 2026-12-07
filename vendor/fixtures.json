@@ -1,7 +1,7 @@
 {
   "version": 2,
   "collected": "2026-12-02",
-  "source_of_truth": "/home/ryan/reader-burden/wiki/35-workplace-slop-complaints.md",
+  "source_of_truth": "/orig-host/reader-burden/wiki/35-workplace-slop-complaints.md",
   "note": "These are verbatim or paraphrased COMPLAINT EXCERPTS and curated example texts from the 2026-12-02 sweep. They are evidence about the problem, not a human-resolved detector validation set. Reported-but-not-verbatim slop documents (e.g. the 2,000-word missive) are deliberately NOT reproduced.",
   "axes": {
     "reader_burden": "effort transferred from writer to reader; unstated obligations, wrong format, rework, re-distillation",

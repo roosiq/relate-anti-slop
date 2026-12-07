@@ -23,9 +23,45 @@ class CleanRoom(unittest.TestCase):
             if 'vendor' in p.relative_to(ROOT).parts or '__pycache__' in p.parts:
                 continue
             for i, line in enumerate(p.read_text().splitlines(), 1):
-                if re.search(r"""['"]/home/ryan/""", line):
+                if re.search(r"""['"]/home/[A-Za-z0-9._-]+/""", line):
                     offenders.append(f'{p.relative_to(ROOT)}:{i}')
         self.assertEqual(offenders, [], f'host-only paths: {offenders}')
+
+    def test_CR7_no_loopback_or_local_model_in_shipped_python(self):
+        import re
+        bad = re.compile(r'127\.0\.0\.1|localhost|Qwen4|CONSTRUCT_URL|ANTISLOP_LLM_URL|8094')
+        offenders = []
+        # Shipped runtime = repo-root modules + the installable skill package.
+        # views/, brand/, site/, assets/ and research/ are local-only build,
+        # demo and research tooling, not part of what a dev installs.
+        shipped = list(ROOT.glob('*.py'))
+        for pkg in ('antislop-package', 'antislop'):
+            d = ROOT / pkg
+            if d.is_dir():
+                shipped += list(d.glob('*.py'))
+        for p in sorted(shipped):
+            if p.name.startswith('test_'):   # guards legitimately name the literals
+                continue
+            for i, line in enumerate(p.read_text().splitlines(), 1):
+                if bad.search(line):
+                    offenders.append(f'{p.relative_to(ROOT)}:{i}')
+        self.assertEqual(offenders, [], f'local-only dependencies: {offenders}')
+
+    def test_CR8_no_absolute_host_paths_in_data_or_docs(self):
+        import re
+        bad = re.compile(rb'/home/[A-Za-z0-9._-]+')
+        offenders = []
+        for p in sorted(ROOT.rglob('*')):
+            rel = p.relative_to(ROOT).as_posix()
+            if not p.is_file() or rel.startswith('.git/') or '__pycache__' in p.parts:
+                continue
+            if p.suffix in ('.pyc', '.parquet', '.png', '.jpg', '.woff', '.woff2'):
+                continue
+            if p.name.startswith('test_') or p.name in ('install.py', 'PORTABILITY-AUDIT.md'):
+                continue  # detectors and the audit narrative legitimately name the shape
+            if bad.search(p.read_bytes()):
+                offenders.append(rel)
+        self.assertEqual(offenders, [], f'host paths in shipped artifacts: {offenders}')
 
     def test_CR2_pipeline_resolves_inside_the_bundle(self):
         import build

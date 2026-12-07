@@ -4,7 +4,7 @@ status: approved-for-implementation
 authorization: "Build it and test it as a user" (owner, 2026-12-03)
 date: 2026-12-03
 extends: specs/changes/guidance-loop
-target: /home/ryan/relate-anti-slop
+target: /orig-host/relate-anti-slop
 ---
 
 # Build the user-facing entry point and test the real user journey
@@ -73,7 +73,7 @@ python3 build.py && python3 run.py && python3 verify.py && python3 test_repeat.p
 
 ## Must not change
 
-- `/home/ryan/antemuse/**`, `/home/ryan/reader-burden/**`, the wiki, the 26
+- `/orig-host/antemuse/**`, `/orig-host/reader-burden/**`, the wiki, the 26
   examples, `diagnose.py` behavior verified by prior suites, the graph counts,
   the audit's `accuracy_vs_resolved_outcomes: null`.
 - No deploy, publish, push, merge or submission.

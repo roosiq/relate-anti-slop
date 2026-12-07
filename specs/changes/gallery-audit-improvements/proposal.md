@@ -57,7 +57,7 @@ UNSLOP.md and handoff docs lacked those.
 - `python3 build.py` and `python3 run.py` succeed; named-query count is 32.
 - The published GitHub repo is updated and a fresh clone builds and verifies
   green.
-- No `/home/ryan/` host path in `UNSLOP.md`; no "29 named queries" anywhere in
+- No `/orig-host/` host path in `UNSLOP.md`; no "29 named queries" anywhere in
   the handoff docs.
 
 ## Verification commands

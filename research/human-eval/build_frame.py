@@ -1,32 +1,41 @@
 #!/usr/bin/env python3
-"""Regenerate the hash-only human-evaluation sampling frame.
+"""Regenerate the hash-only human-evaluation sampling frame (portable).
 
-Reads real published pages from our own projects. Writes NO raw text into the
-repo. Reconstructs the texts by hash into a protected tree outside the repo.
-Deterministic: no timestamps, no randomness.
+Reads real published pages from local checkouts pointed at by
+ANTISLOP_SOURCE_ROOT (default: the user's home dir, matching the four project
+names below). It stores REPOSITORY-RELATIVE provenance, never an absolute host
+path, and writes NO raw text into the repo. The protected text tree is local
+scratch and is intentionally NOT shipped; the frame is hash-only.
+
+Deterministic: no timestamps, no randomness. Generation date is a fixed
+constant so a clean clone reproduces the same bytes.
 """
-import hashlib, json, shutil
+import hashlib, json, os
 from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[2]
 HE = ROOT / 'research' / 'human-eval'
-PROTECTED = Path.home() / '.hermes/cache/scratch/human-eval-protected'
+SOURCE_ROOT = Path(os.environ.get('ANTISLOP_SOURCE_ROOT', str(Path.home())))
+PROTECTED = Path(os.environ.get(
+    'ANTISLOP_PROTECTED_DIR',
+    str(Path.home() / '.hermes/cache/scratch/human-eval-protected')))
 GENERATED = '2026-12-04'
 
 SOURCES = {
-    'antemuse': (str(Path.home() / 'antemuse/public'), 'https://antemuse.com/'),
-    'toslop': (str(Path.home() / 'toslop/public'), 'https://toslop.com/'),
-    'concept.cooking': (str(Path.home() / 'concept.cooking/public'), 'https://concept.cooking/'),
-    'ryancook.name': (str(Path.home() / 'ryancook.name/public'), 'https://ryancook.name/'),
+    'antemuse': ('antemuse/public', 'https://antemuse.com/'),
+    'toslop': ('toslop/public', 'https://toslop.com/'),
+    'concept.cooking': ('concept.cooking/public', 'https://concept.cooking/'),
+    'ryancook.name': ('ryancook.name/public', 'https://ryancook.name/'),
 }
 FROZEN_EVAL_HASHES = set()  # none declared; printed count must be zero
 
+
 def main():
-    PROTECTED.mkdir(parents=True, exist_ok=True)
+    Path(PROTECTED).mkdir(parents=True, exist_ok=True)
     raw = []
-    for repo, (base, url) in SOURCES.items():
-        b = Path(base)
+    for repo, (relbase, url) in SOURCES.items():
+        b = Path(SOURCE_ROOT) / relbase
         if not b.exists():
             continue
         for p in sorted(b.rglob('index.html')):
@@ -39,20 +48,27 @@ def main():
             rel = p.relative_to(b)
             doc_type = 'lab_note' if 'lab' in rel.parts else 'published_page'
             src_url = url + (str(rel.parent) + '/' if str(rel.parent) != '.' else '')
+            # Repository-relative provenance: portable to any machine. The
+            # https source_url is the recoverable authority; no absolute host
+            # path is ever written into a committed artifact.
             raw.append({
                 'record_id': f'{repo}-{h[:12]}',
                 'source_repo': repo,
-                'source_path': str(p),
+                'source_path': f'{repo}/public/{rel.as_posix()}',
                 'source_url': src_url,
                 'source_key': urlparse(url).netloc,
                 'doc_type': doc_type,
                 'content_sha256': h,
                 'construct_axis': 'published_copy_claims',
                 'published_boundary': 'hash_only',
-                'text_location': str(PROTECTED / (h + '.html')),
-                'verbatim_source_available': True,
+                'text_location': f'protected/{h}.html',
+                'verbatim_source_available': False,
+                'verbatim_text_shipped': False,
+                'note': ('Verbatim text is excluded from the repository by '
+                         'design (hash-only frame); regenerate locally with '
+                         'ANTISLOP_SOURCE_ROOT to rebuild the protected tree.'),
             })
-            (PROTECTED / (h + '.html')).write_bytes(data)
+            (Path(PROTECTED) / (h + '.html')).write_bytes(data)
 
     # Round-robin within (source, doc-type) groups so both splits are source-diverse
     groups = {}
@@ -70,7 +86,9 @@ def main():
     (HE / 'sampling-frame.json').write_text(json.dumps({
         'version': 'human-eval-frame-v0.1',
         'generated': GENERATED,
-        'note': 'Hash-only sampling frame from real published pages in our own projects. No raw text stored.',
+        'note': ('Hash-only sampling frame from real published pages in our '
+                 'own projects. No raw text stored. Paths are repository-'
+                 'relative; https source_url is the authority.'),
         'frozen_eval_hashes_excluded': len(FROZEN_EVAL_HASHES),
         'n_records': len(records),
         'sources': sources,
@@ -129,13 +147,14 @@ def main():
             'For world-level value: (draft, stated intent, resolved outcome) triples.',
         ],
         'inadmissible_existing_sources': [
-            '~/toslop-private-artifacts/qwen_weak_labels_20260702/ (model-generated silver labels)',
+            'model-generated silver / weak labels (private artifact, not shipped)',
             'vendor/fixtures.json (authored stand-ins)',
         ],
     }, indent=1, sort_keys=True) + '\n')
     print(json.dumps({'records': len(records), 'sources': sources,
                       'dev': len(dev), 'protected_final': len(fin),
                       'frozen_excluded': len(FROZEN_EVAL_HASHES)}, indent=1))
+
 
 if __name__ == '__main__':
     main()

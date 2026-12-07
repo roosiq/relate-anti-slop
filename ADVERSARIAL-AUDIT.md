@@ -5,7 +5,7 @@
 > docs are served at https://anti-slop.ryancook.name. The Devpost submission is
 > still open. Findings below are kept as the historical audit record. — full submission and the v0.5 extension
 
-Date: 2026-12-03 · Scope: `/home/ryan/relate-anti-slop` as shipped, plus the
+Date: 2026-12-03 · Scope: `/orig-host/relate-anti-slop` as shipped, plus the
 v0.5 "graph as system of record" extension.
 
 **Snapshot audited** (unchanged by this audit — the bundle hash was taken again
@@ -54,8 +54,8 @@ Tags: **[VERIFIED]** reproduced with tool output in this audit ·
 **C1 — The shipped zip cannot rebuild the graph on a clean machine. [VERIFIED]**
 
 Six Python files reference three absolute external paths:
-`/home/ryan/relate-reader-burden`, `/home/ryan/slop-wiki/wiki`,
-`/home/ryan/antemuse/public`. The zip contains 120 files and **none** of
+`/orig-host/relate-reader-burden`, `/orig-host/slop-wiki/wiki`,
+`/orig-host/antemuse/public`. The zip contains 120 files and **none** of
 those trees. `build.py:16-18` sets `READER_BURDEN` and does
 `import pipeline as rb` from that unshipped directory; `build.py:167` globs the
 unshipped wiki for `WikiPage` nodes; `diagnose.py:25` and several tests do the
@@ -68,7 +68,7 @@ extracted files: 120
 contains relate-reader-burden: False
 contains slop-wiki: False
 contains antemuse: False
-build.rb.__file__ = /home/ryan/relate-reader-burden/pipeline.py   # OUTSIDE the zip
+build.rb.__file__ = /orig-host/relate-reader-burden/pipeline.py   # OUTSIDE the zip
 wiki files present: 24                                             # from the host, not the zip
 ```
 
@@ -226,7 +226,7 @@ say "logical outputs and parquet payloads", not "the store".
 1. **Make the zip self-contained.** Vendor `pipeline.py` + `fixtures.json` from
    `relate-reader-burden`, the 24 wiki filenames from `slop-wiki`, and the
    published-page evidence already in `published-pages-evidence.json` into the
-   bundle; replace all `/home/ryan/...` absolutes with paths relative to
+   bundle; replace all `/orig-host/...` absolutes with paths relative to
    `__file__`. Add a `relate` install/version line to README and a LICENSE.
    Then prove it by rebuilding from an extracted zip with the host paths hidden.
    This is the only change that lets a judge reproduce the graph.
@@ -253,7 +253,7 @@ dir; temp dirs use the default temp location; `build_published_evidence.py
 --roots` defaults to the vendored pages; `SUBMISSION.md` demo #4 points at the
 vendored page. README gained a Prerequisites section (Relate v1.5.0, Python 3
 stdlib only, no network) and the project gained an MIT `LICENSE`.
-`test_clean_room.py` (6 tests) guards regression. **Zero** `/home/ryan/...`
+`test_clean_room.py` (6 tests) guards regression. **Zero** `/orig-host/...`
 runtime paths remain in shipped Python.
 
 **I1 — graph-level abstention. RESOLVED.** Abstention `AuditFinding` rows now
@@ -292,7 +292,7 @@ fixture comment, M4 product name.
   real CLI runs.
 - Citation QA exit 0 on `BUSINESS-CASE.md` and `BRAND.md` using the vendored
   `sources.py`; image paths resolve.
-- Abstention gates unchanged in JSON; `/home/ryan/antemuse` working tree
+- Abstention gates unchanged in JSON; `/orig-host/antemuse` working tree
   untouched; nothing pushed, published, tagged, submitted or deployed.
 
 ## Honest limits of this audit
