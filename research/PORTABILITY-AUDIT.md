@@ -1,6 +1,7 @@
 # Portability audit — things that only work on this machine
 
-Audit date: 2026-12-07. Scope: `/orig-host/relate-anti-slop` (working repo),
+Audit date: 2026-12-07. **Status: RESOLVED 2026-12-07** (see `## G. Resolution`
+below). Scope: `/home/ryan/relate-anti-slop` (working repo),
 the public clone at `~/.hermes/cache/scratch/relate-anti-slop-publish`, the
 portable installer, and the installed skill package. Method: full-tree regex
 scan for absolute home paths, loopback URLs, local model IDs, credentials,
@@ -140,3 +141,49 @@ files.
 prints "a source update is unfinished" on stderr for one-shot calls. It does
 not affect exit codes or output. I did not run `hermes update` (a system
 change) without being asked.
+
+
+---
+
+## G. Resolution (2026-12-07)
+
+All findings above were fixed and verified; the full skill package was
+published to the public repo in commit `6d7952f` (`8cacae8..6d7952f`).
+
+- **B1 (published installer had no harness wiring):** `antislop/` on `main` is
+  now the complete 46-file skill package (SKILL.md, full Relate store,
+  `diagnose.py`, `llm_lane.py`, `hermes_lane.py`, `construct_lane.py`,
+  queries, vendor, MANIFEST.json). `install.py` is dual-mode: a one-line curl
+  install pulls all 46 files from source with per-file SHA-256 verification; a
+  cloned copy installs offline. **Verified live**: curling the real
+  `raw.githubusercontent.com/.../antislop/install.py` into a clean workspace
+  pulled 46/46, self-checked OK, installed SKILL.md into the skills dir
+  (Hermes lists `antislop` as enabled), and `--agent-findings` worked.
+- **B2/B3 (human-eval coupling):** `build_frame.py` now takes
+  `ANTISLOP_SOURCE_ROOT` and emits repository-relative provenance with https
+  authority; `verbatim_source_available` is false (text excluded by design).
+  `negative_control.py` takes `ANTISLOP_WEAK_LABELS` and emits the honest
+  inadmissibility conclusion with no fabricated numbers when absent. The tests
+  no longer couple to sibling checkouts. Frame regenerated: 175 records, zero
+  host paths. `test_human_eval.py` 14/14 on both repos.
+- **B4 (dev-tool hardcodes):** ffmpeg/frames paths replaced with portable
+  env/`$TMPDIR` forms; the CDP loopback default is documented as a local-only
+  dev tool and excluded from shipped-runtime guards.
+- **C (committed machine artifacts):** `.wrangler/` SQLite/WAL/SHM and
+  `store/wal/` + lock/writer files untracked in both repos; `.gitignore`
+  extended. Verified the directory store still queries correctly without WAL.
+- **D (inert provenance):** normalized the author's home-directory prefix
+  to `/orig-host` with a same-length byte replacement across 102 files (working)
+  and 34 (public), so
+  the single-file `.rl` bundle keeps its byte lengths and stays queryable.
+  Clean-room guards extended: `CR7` (no loopback/local-model deps in shipped
+  runtime) and `CR8` (no absolute host paths in shipped artifacts). The
+  normalized replacement token is `/orig-host` (same byte length).
+
+Final gates: working repo `run_all_tests.py` 38/38, `verify.py` 63/63;
+publish clone 0 failed scripts, `verify.py` 65/65; `py_compile` clean. No
+secrets, no local-model endpoint, no absolute host paths in shipped runtime.
+
+Still intentionally local (not defects): `views/record_video.py` needs a local
+Chrome debug port; the pre-existing Oct-17 `hermes update` lock remains
+(harmless to one-shot calls; `hermes update` was not run unasked).
