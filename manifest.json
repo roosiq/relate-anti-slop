@@ -699,7 +699,7 @@
     "node_count": 828,
     "rel_count": 880,
     "superblock_version": null,
-    "total_bytes": 142289,
+    "total_bytes": 142313,
     "wal_segments": 1
   }
 }
