@@ -11,11 +11,11 @@ or people find and use the relationships that matter.
 yet made; it remains an explicit owner decision.
 
 > You are writing a page and it reads like generic AI slop. Run the check on
-> the file. anti-slop points at the filler — a "300% boost" with nothing behind it,
-> "leverage" and "seamless", an empty slogan — and asks one plain question per
+> the file. anti-slop names the flagged phrases — a "300% boost" with nothing behind it,
+> "leverage" and "seamless", an empty slogan — and asks one question per
 > line, so you can cut the slop or put a fact behind it before anyone reads it.
 > You keep final cut; the tool never fills in a fact for you. The questions it
-> asks come from a queryable graph, so an agent can
+> asks come from a saved graph of detection and guidance rules, so an agent can
 > show you why a line was flagged. The rules are hand-curated and their partial
 > coverage is disclosed in `claim-coverage.json`. It runs locally, offline,
 > from a checkout you can inspect.
@@ -120,7 +120,7 @@ does not claim.
 2. **Publication.** The public repo and `relate` topic were published on
    2026-12-04. The Devpost submission still requires explicit authorization.
 3. **Live agent wiring.** No MCP server or Copilot/Claude Code runtime install;
-   the contract is portable.
+   the command files are plain text.
 
 ## Honest limitations
 

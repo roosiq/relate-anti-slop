@@ -151,10 +151,10 @@ in `SUBMISSION.md`; the captured transcript is `DEMO.md` and the 80-second
 video is `demo/anti-slop-demo.mp4`. Both store forms are inspectable with
 `relate info -d <path> --json`.
 
-## A worked example (real output)
+## A worked example (captured output)
 
-The single most useful query in the store is `queries/02-marketed-vs-measured.cypher`.
-It asks a question a flat list cannot: **which methods are sold as measuring one
+One query in the store is `queries/02-marketed-vs-measured.cypher`.
+It asks: **which methods are sold as measuring one
 construct but actually measure another?**
 
 ```bash
@@ -174,7 +174,7 @@ Real rows (`results/02-marketed-vs-measured.json`):
 
 M14 is the exact conflation corrected earlier in this project: jargon/style
 signals were being counted as reader burden until the axes were split. The graph
-now makes that mismatch a first-class, queryable fact rather than a note.
+now makes that mismatch a node you can query rather than a note.
 
 A second query (`04-unmeasured-constructs.cypher`) returns one row:
 `C4 factual_accuracy — "Is the content true?"` has **no method** in the whole
@@ -211,7 +211,7 @@ bias against non-native English writers".
 - `specs/changes/*/` — proposal, design, tasks, acceptance per change
 - `brand/` — brand book, website brief, `brand.json` (replaceable name token),
   `tokens.css` (shadcn dark), deterministic generators and all art assets.
-  Visual direction: shadcn dark + distorted flowing imagery; dark is the brand.
+  Visual direction: shadcn dark + distorted flowing imagery.
 - `manifest.json`, `graph.json` — build manifest and canonical parameter file
 
 ## Hackathon relevance — Relate is load-bearing (2026-12-03)

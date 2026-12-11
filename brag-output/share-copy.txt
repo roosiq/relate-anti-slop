@@ -1,1 +1,1 @@
-Run anti-slop on the file you're writing. It points at the slop - inflated numbers, 'leverage', 'seamless', empty slogans - and asks one plain question per line. You cut the filler; the facts stay yours.
+Run anti-slop on the file you're writing. It points at the slop - inflated numbers, 'leverage', 'seamless', empty slogans - and asks one question per line. You cut the filler; the facts stay yours.

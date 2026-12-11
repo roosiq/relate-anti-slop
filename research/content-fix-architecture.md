@@ -121,7 +121,7 @@ everything else is an input to it.
 | Published-copy lane | evidence questions for claim shapes; never revises into a stronger claim |
 | Style lane | fixed word/phrase swaps; already has the "what changed" proof to reuse |
 | Graph / `GuidanceRule` | system of record for rules, limits, sources and now fix outcomes |
-| Plain-language rule | exactly one plain question per Fix |
+| Plain-language rule | exactly one question per Fix |
 | Abstentions | `abstained` fixes carry no numeric value, ever |
 | Wikipedia claim-support tier | new candidate rules (vague attributions, superficial analyses, hallucinated citations) with cited precedents, a RED test and a disclosed probe set — **adoption is an open decision** |
 | Wikipedia AI-vocabulary tier | **negative-control set only**, recorded as out of scope; never a detector feature. Wikipedia itself calls these probabilistic triage cues |

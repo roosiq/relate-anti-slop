@@ -77,7 +77,7 @@ Remove: "transform", "unlock", "seamless", "effortless", "game-changing",
               no hosted service, no data leaves the checkout.
 [Subhead] Run the check on the file you are writing. anti-slop points at the
           filler: inflated numbers,
-          stock buzzwords, empty slogans. It asks one plain question per line.
+          stock buzzwords, empty slogans. It asks one question per line.
           You keep final cut. It does not guess who wrote the text or score its
           value.
 [CTA] Run the check

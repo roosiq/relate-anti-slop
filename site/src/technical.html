@@ -9,7 +9,7 @@
 <main class="wrap narrow">
   <p class="eyebrow">Technical detail &middot; anti-slop</p>
   <h1>How the check works</h1>
-  <p class="lede"><strong>In plain words:</strong> anti-slop checks the file you are writing, points at the filler &mdash; a bare "300% boost", "leverage", an empty slogan &mdash; and asks one plain question per line. It does not say who wrote the text, whether a claim is true, or whether anyone benefited. The short version is on the <a href="/">main page</a>; this page is for people who want to inspect the machinery.</p>
+  <p class="lede"><strong>In plain words:</strong> anti-slop checks the file you are writing, names the flagged phrases &mdash; a bare "300% boost", "leverage", an empty slogan &mdash; and asks one question per line. It does not say who wrote the text, whether a claim is true, or whether anyone benefited. The short version is on the <a href="/">main page</a>; this page is for people who want to inspect the machinery.</p>
 
   <h2>How Relate is used</h2>
   <p>Two persistent stores ship. <code>store/</code> is a directory store, the build target and system of record. <code>anti-slop.rl</code> is a single-file bundle cloned from it, and answers the same named queries. In-memory mode is not used, because a judge could not inspect it after the process ends.</p>
@@ -78,7 +78,7 @@ relate clone ./store ./anti-slop.rl</code></pre>
   </ul>
 
   <h2>What this page does not claim</h2>
-  <p>It does not say whether a flagged line was wrong, whether a suggested fix helped, or whether a reader benefited. No accuracy figure is given. The slop word lists are hand-written, not learned. No editor extension or live agent wiring ships; the contract is portable. The tool runs offline from a checkout.</p>
+  <p>It does not say whether a flagged line was wrong, whether a suggested fix helped, or whether a reader benefited. No accuracy figure is given. The slop word lists are hand-written, not learned. No editor extension or live agent wiring ships; the command files are plain text. The tool runs offline from a checkout.</p>
 
   <p class="foot"><a href="/">Back to the plain-language page</a> &middot; <a href="https://github.com/roosiq/relate-anti-slop">Public repo</a></p>
 </main>

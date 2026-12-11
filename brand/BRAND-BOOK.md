@@ -49,7 +49,7 @@ open.
 **One-liner:** Your draft came back sounding like everyone else. Run the
 check on the file you are writing, from an agent command or skill contract,
 and anti-slop points at the slop: inflated numbers, buzzwords like "leverage"
-and "seamless", and empty slogans. It asks one plain question per line. You cut
+and "seamless", and empty slogans. It asks one question per line. You cut
 the filler; the facts stay yours. It runs offline from a checkout and never
 fills in facts for you.
 

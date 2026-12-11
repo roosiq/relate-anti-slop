@@ -107,7 +107,7 @@ are labelled OPEN deliberately.
 - **Evidence risk.** No human-resolved verdicts exist. A green test suite is
   code validity, not construct validity.
 - **Adoption risk.** No live Copilot/Claude Code/MCP integration is built;
-  the contract is portable, not wired.
+  the command files are plain text, not wired.
 - **Overclaim risk.** Claiming "detects AI" or quoting an accuracy figure
   would break the truth boundary and the product's own rules.
 

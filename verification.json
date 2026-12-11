@@ -308,7 +308,7 @@
     {
       "check": "SLOP4 public prose stays short (<=480 words)",
       "pass": true,
-      "detail": "465 words"
+      "detail": "464 words"
     },
     {
       "check": "SLOP5 the lede says what the tool does",
